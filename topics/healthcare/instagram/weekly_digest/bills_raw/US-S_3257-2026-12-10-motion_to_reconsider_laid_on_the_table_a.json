@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 3257",
+    "legislative_session": "119",
+    "title": "John A. Hauser Mental Health in Aviation Act"
+  },
+  "id": "S 3257",
+  "log": {
+    "action": {
+      "description": "Motion to reconsider laid on the table Agreed to without objection.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-10T00:01:12+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3257.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/3257"
+        }
+      ]
+    },
+    "bill_id": "S 3257"
+  },
+  "sources": {
+    "bill": "usa-legislation/country:us/state:usa/sessions/119/bills/S3257/metadata.json",
+    "log": "usa-legislation/country:us/state:usa/sessions/119/bills/S3257/action_logs.jsonl#20261210T000112Z_motion_to_reconsider_laid_on_the_table_agreed_to_without_objection"
+  },
+  "timestamp": "20261210T000112Z"
+}
