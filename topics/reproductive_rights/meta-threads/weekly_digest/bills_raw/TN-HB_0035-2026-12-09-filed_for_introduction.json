@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0035",
+    "legislative_session": "115",
+    "subject": [
+      "Sales",
+      "Taxes"
+    ],
+    "title": "Taxes, Sales - As introduced, requires dealers of abortion-inducing drugs with no physical presence in this state to register with the department of revenue to collect and remit sales and use tax if the dealer makes any sale in any amount to a consumer in Tennessee through any means during the previous 12-month period; makes other related revisions. - Amends TCA Title 67, Chapter 6."
+  },
+  "id": "HB 0035",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-09",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0035&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0035"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0035/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0035/action_logs.jsonl#20261209T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261209T000000Z"
+}
