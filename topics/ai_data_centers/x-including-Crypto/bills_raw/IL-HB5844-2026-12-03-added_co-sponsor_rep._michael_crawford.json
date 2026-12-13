@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB5844",
+    "legislative_session": "104th",
+    "title": "DATA CENTER MORATORIUM ACT"
+  },
+  "id": "HB5844",
+  "log": {
+    "action": {
+      "description": "Added Co-Sponsor Rep. Michael Crawford",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=5844&GAID=18&DocTypeID=HB&LegId=169293&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "HB5844"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/HB5844/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/HB5844/action_logs.jsonl#20261203T000000Z_added_cosponsor_rep_michael_crawford"
+  },
+  "timestamp": "20261203T000000Z",
+  "posted_text": "🏢 IL HB5844 — Illinois Pauses New Data Centers – Here’s What It Means For You\n\nIllinois is putting a hold on new data centers and expansions. Starting immediately, no company can begin building a new data center or increasing the size of an existing one until the Illinois Commerce Commission approves a specific plan. This plan has to protect other ratepayers from increased costs and ensure data center customers contribute to clean energy solutions. ...\n...",
+  "posted_link": "https://ilga.gov/Legislation/BillStatus?DocNum=5844&GAID=18&DocTypeID=HB&LegId=169293&SessionID=114",
+  "posted_url": "https://x.com/i/web/status/2132113261265035689"
+}

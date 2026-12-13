@@ -1,0 +1,368 @@
+Creates the Data Center Moratorium Act. Provides that no person may
+commence the construction of a new data center in the State or undertake an
+expansion of any existing data center in the State until the Illinois
+Commerce Commission has approved a qualifying data center tariff for the
+utility territory in which the construction or expansion would occur or
+until each municipal utility and electric cooperative has approved a
+qualifying data center tariff for their respective territories. Provides
+that a public utility may not take certain actions until the Commission
+approves a qualifying data center tariff for the public utility. Provides
+that a person who violates those provisions is subject to a civil penalty
+not to exceed $100,000 for the violation and an additional civil penalty
+not to exceed $25,000 for each day that the violation continues. Provides
+that the State's Attorney of the county in which a violation of those
+provisions occurred, or the Attorney General, may, on his or her own
+motion, institute a civil action for an injunction, prohibitory or
+mandatory, to restrain violations of certain provisions of the Act.
+Provides that a data center developer shall not enter into a nondisclosure
+agreement regarding the siting, planning, construction, or operation of a
+data center with any public body or any staff member of a public body and
+that a violation of that requirement constitutes an unlawful practice
+under the Consumer Fraud and Deceptive Business Practices Act. Amends the
+Consumer Fraud and Deceptive Business Practices Act to make a conforming
+change. Effective immediately.
+
+LRB104 24009 AAS 40591 b
+
+A BILL FOR
+
+LRB104 24009 AAS 40591 b
+
+AN ACT concerning regulation.
+
+Be it enacted by the People of the State of Illinois,
+
+represented in the General Assembly:
+
+Section 1. Short title. This Act may be cited as the Data
+Center Moratorium Act.
+
+Section 5. Definitions. As used in this Act:
+
+"Commission" means the Illinois Commerce Commission.
+
+"Data
+
+center"
+
+has
+
+the
+
+meaning
+
+given
+
+that
+
+term
+
+in
+
+Section 605-1115 of the Department of Commerce and Economic
+
+Opportunity Law of the Civil Administrative Code of Illinois.
+
+"Large load customer" means an electric utility customer
+with a requested peak load of 50 megawatts or greater.
+"Public
+
+body"
+
+has
+
+the
+
+meaning
+
+given
+
+that
+
+term
+
+in
+
+Section 11-12-4.1 of the Illinois Municipal Code.
+
+"Qualifying data center tariff" means an electric utility
+
+tariff, approved by the Commission pursuant to its existing
+
+authority under the Public Utilities Act or by a municipal
+
+utility or electric cooperative for its respective territory,
+
+that
+
+customers and that, at a minimum:
+
+applies
+
+specifically
+
+data
+
+centers
+
+or
+
+large
+
+load
+
+(1) ensures that the costs and financial risks that
+
+are attributable to serving a data center are isolated and
+
+assigned only to the data center and that other ratepayers
+
+LRB104 24009 AAS 40591 b
+
+are protected from such costs and financial risks;
+(2) does not subsidize any increased costs that result
+
+from
+
+an
+
+increased
+
+centers; and
+
+(3)
+
+requires
+
+electricity
+
+data
+
+demand
+
+centers
+
+caused
+
+promote
+
+by
+
+data
+
+demand
+
+flexibility and requires data center customers to develop
+
+or procure the data center customer's own new clean energy
+
+resources.
+
+Section 10. Moratorium on the construction and expansion
+
+of new data centers.
+
+(a) No person may commence the construction of a new data
+
+center in this State or undertake an expansion of any existing
+
+data center in this State until the Commission has approved a
+
+qualifying data center tariff for the utility territory in
+
+which the construction or expansion would occur or until each
+
+municipal utility and electric cooperative has approved a
+
+qualifying
+
+territories.
+
+data
+
+center
+
+tariff
+
+their
+
+respective
+
+(b) A public utility may not take any of the following
+
+actions until the Commission approves a qualifying data center
+
+tariff for the public utility:
+
+(1) conduct transmission or distribution studies of
+
+data
+
+applications;
+
+center
+
+customer
+
+or
+
+large
+
+load
+
+customer
+
+service
+
+(2) review new service applications from data center
+
+customers or large load customers;
+
+(3)
+
+interconnect
+
+customers; and
+
+LRB104 24009 AAS 40591 b
+
+(4)
+
+construct
+
+or
+
+plan
+
+distribution
+
+facilities
+
+data
+
+center
+
+customers
+
+or
+
+any
+
+other
+
+steps
+
+advance
+
+take
+
+large
+
+load
+
+service
+
+applications from data center customers or large load
+
+customers.
+
+Section 15. Violations; civil penalties. A person who
+
+violates Section 10 of this Act is subject to a civil penalty
+
+not to exceed $100,000 for the violation and an additional
+
+civil penalty not to exceed $25,000 for each day that the
+
+violation continues.
+
+Section
+
+20.
+
+Enforcement.
+
+The
+
+State's
+
+Attorney
+
+of
+
+the
+
+county in which a violation of Section 10 of this Act occurred,
+
+or the Attorney General, may, on his or her own motion,
+
+institute a civil action for an injunction, prohibitory or
+
+mandatory, to restrain violations of Section 10 of this Act.
+
+Section 25. Nondisclosure agreements.
+
+(a) Notwithstanding any provision of law to the contrary,
+
+a data center developer shall not enter into a nondisclosure
+
+agreement regarding the siting, planning, construction, or
+
+operation of a data center with any public body or any staff
+
+member of a public body.
+
+(b) A violation of this Section constitutes an unlawful
+
+practice
+
+Practices Act.
+
+under
+
+the
+
+Consumer
+
+Fraud
+
+and
+
+Deceptive
+
+Business
+
+Section 90. The Consumer Fraud and Deceptive Business
+
+LRB104 24009 AAS 40591 b
+
+Practices Act is amended by adding Section 2TTTT as follows:
+
+(815 ILCS 505/2TTTT new)
+
+Sec. 2TTTT. Violations of the Data Center Moratorium Act.
+
+Any
+
+Moratorium Act commits an unlawful practice within the meaning
+
+of this Act.
+
+person
+
+who
+
+violates
+
+Section
+
+of
+
+the
+
+Data
+
+Center
+
+Section 99. Effective date. This Act takes effect upon
+becoming law.
