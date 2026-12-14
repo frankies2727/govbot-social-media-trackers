@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HJRCA5",
+    "legislative_session": "104th",
+    "title": "CON AMEND-REDISTRICTING"
+  },
+  "id": "HJRCA5",
+  "log": {
+    "action": {
+      "description": "Added Co-Sponsor Rep. Regan Deering",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-23",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=5&GAID=18&DocTypeID=HJRCA&LegId=157213&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "HJRCA5"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/HJRCA5/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/HJRCA5/action_logs.jsonl#20261123T000000Z_added_cosponsor_rep_regan_deering"
+  },
+  "timestamp": "20261123T000000Z",
+  "posted_text": "🗺️ IL HJRCA5 — Illinois Could Redraw Its Maps – Here's How\n\nIllinois could soon change how its legislative districts are drawn.\n\nThis proposal creates a 16-member commission, appointed by the Supreme Court, to oversee the process.\n\nThe commission will hold public hearings across the state, allowing residents to submit their own redistricting plans.\n\nThey’ll also consider plans submitted by the General Assembly.\n\nThe commission must ensure any new district plan complies with the U.S.\n\nConstitution and federal voting rights laws, while also promoting equal opportunities for racial and language minorities.\n\nThe commission’s work will be public, with all hearings and data made available online.\n\nThe plan would take effect in 2031, impacting the election of Illinois’s state senators and representatives.\n\nNov. 23, 2026: Added Co-Sponsor Rep. Regan Deering.\n\n🔗 Read the full bill: https://ilga.gov/Legislation/BillStatus?DocNum=5&GAID=18&DocTypeID=HJRCA&LegId=157213&SessionID=114\n\n#ElectionsVotingRights #Illinois #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://ilga.gov/Legislation/BillStatus?DocNum=5&GAID=18&DocTypeID=HJRCA&LegId=157213&SessionID=114",
+  "posted_url": "https://www.instagram.com/p/Dg8FhWII-Fp/"
+}

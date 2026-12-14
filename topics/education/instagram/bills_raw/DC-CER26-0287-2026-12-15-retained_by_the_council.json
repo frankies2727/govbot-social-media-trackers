@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "CER26-0287",
+    "legislative_session": "26",
+    "title": "Carlos Rosario International Public Charter School Recognition Resolution of 2026"
+  },
+  "id": "CER26-0287",
+  "log": {
+    "action": {
+      "description": "Retained by the Council",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-15T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/CER26-0287"
+        }
+      ]
+    },
+    "bill_id": "CER26-0287"
+  },
+  "sources": {
+    "bill": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0287/metadata.json",
+    "log": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0287/action_logs.jsonl#20261215T050000Z_retained_by_the_council"
+  },
+  "timestamp": "20261215T050000Z",
+  "posted_text": "🏫 DC CER26-0287 — D.C. Honors Charter School's Decade of Support\n\nThe D.C.\n\nCouncil is proposing to formally recognize the Carlos Rosario International Public Charter School for its work helping thousands of residents – including new arrivals and adult learners – gain skills and find jobs.\n\nThe resolution highlights the school’s decades-long commitment to providing English language instruction, workforce training, and educational opportunities, particularly for immigrant and adult learners.\n\nIt specifically praises the school’s leadership under Principal Kokkoros and acknowledges the contributions of its founder and President Emeritus, Sonia Gutiérrez.\n\nThe resolution also notes the school’s impact on the community, educating thousands annually and supporting students in pursuing economic opportunity and a better quality of life.\n\nDec. 15, 2026: Retained by the Council.\n\n🔗 Read the full bill: https://lims.dccouncil.gov/\n\n#Education #WashingtonDC #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://lims.dccouncil.gov/",
+  "posted_url": "https://www.instagram.com/p/Dg8E3UMI1Ug/"
+}
