@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB1299",
+    "legislative_session": "2026",
+    "title": "permitting classification of individuals based on biological sex under certain limited circumstances and establishing that certain biological sex distinctions do not qualify as discrimination."
+  },
+  "id": "HB1299",
+  "log": {
+    "action": {
+      "classifications": [
+        "failure"
+      ],
+      "description": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "2026",
+      "sources": [
+        {
+          "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=2042&inflect=2"
+        }
+      ]
+    },
+    "bill_id": "HB1299"
+  },
+  "sources": {
+    "bill": "nh-2026/country:us/state:nh/sessions/2026/bills/HB1299/metadata.json",
+    "log": "nh-2026/country:us/state:nh/sessions/2026/bills/HB1299/action_logs.jsonl#20261202T000000Z_inexpedient_to_legislate_senate_rule_323_adjournment_12022026"
+  },
+  "timestamp": "20261202T000000Z"
+}
