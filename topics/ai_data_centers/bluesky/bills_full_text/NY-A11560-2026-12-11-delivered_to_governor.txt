@@ -1,0 +1,558 @@
+AN
+
+ACT to amend the environmental conservation law, the public service
+law, the public authorities law, the energy law and the labor law, in
+relation to enacting the responsible data center development act
+
+The People of the State of New York, represented in Senate and Assembly, do enact as follows:
+
+Section 1. Short title. This act shall be known and may be cited as
+the "responsible data center development act".
+§ 2. The environmental conservation law is amended by adding a new
+article 31 to read as follows:
+ARTICLE 31
+MORATORIUM ON DATA CENTER PERMIT ISSUANCE
+Section 31-0101. Definitions.
+31-0103. Moratorium on large data center permit issuance.
+31-0105. Hearing requirement.
+31-0107. Environmental impact report.
+§ 31-0101. Definitions.
+For the purposes of this article, the following terms shall have the
+following meanings:
+1. a. "Data center" shall mean all facilities, or combination of
+facilities under common ownership or control at the same site, that:
+i. Receive electric, gas, or water service from an electric corporation, gas corporation, water-works corporation, or municipality, have
+applied or requested to receive such service, or have otherwise caused
+an electric corporation, gas corporation, water-works corporation, or
+municipality to incur an expense in relation to the provision of service
+pursuant to the public service law; and
+ii. Have a peak demand of one megawatt or more that is used for:
+(1) Computing infrastructure, not including manufacturing;
+(2) Data processing services;
+(3) Web hosting services, not including software publishing;
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD16039-04-6
+
+(4) Streaming support services, not including streaming distribution;
+and
+(5) Other related services and functions as defined by the public
+service commission.
+b. The term "data center" shall not include facilities majority-owned,
+operated, or otherwise controlled by a public research institution and
+used for research purposes.
+2. "Control", including the terms "controlled by" and "under common
+control with", means the possession, direct or indirect, of the power to
+direct or cause the direction of the management and policies of an entity, whether through the ownership of voting securities, by contract, or
+otherwise.
+3. "Electric corporation" shall have the same meaning given to such
+term in subdivision thirteen of section two of the public service law.
+4. "Gas corporation" shall have the same meaning given to such term in
+subdivision eleven of section two of the public service law.
+5. "Water-works corporation" shall have the same meaning given to such
+term in subdivision twenty-seven of section two of the public service
+law.
+6. "Disadvantaged communities" shall have the same meaning given to
+such term in section 75-0101 of this chapter.
+7. "Large data center" shall mean a data center that has a peak demand
+of twenty megawatts or more.
+§ 31-0103. Moratorium on large data center permit issuance.
+1. No permit, certificate, registration, license, or other form of
+approval may be issued by the department to a large data center prior to
+one year after the effective date of this section.
+2. This section shall not apply to:
+a. the modification, renewal, reissuance, or recertification of any
+previously issued permit, certificate, registration, license, or other
+form of approval; or
+b. large data centers commencing construction on or before the effective date of this section.
+§ 31-0105. Hearing requirement.
+1. The department shall not issue any permit, certificate, registration, license, or other form of approval for a large data center unless,
+not less than three months before the issuance of such permit, certificate, registration, license, or other form of approval, the data
+center, in coordination with the public service commission and the
+department, and subject to such requirements as the public service
+commission and the department shall stipulate, has held at least one
+in-person public hearing in at least one host community where the
+proposed large data center is to be constructed.
+2. The data center operator shall provide at least thirty days advance
+notice to residents of host communities of any planned public hearing.
+Notice of public hearings shall include the time, place, and location of
+the public hearing, a summary of the large data center project, the
+specific location of the large data center, a detailed explanation of
+the projected energy use and energy system impacts, a detailed explanation of the projected water use and wastewater impacts, and a detailed
+explanation of the state and local economic incentives the large data
+center is applying for and those it has already been awarded. Methods of
+providing notice to a host community shall include, but shall not be
+limited to, coverage in print or digital publications of general circulation in the community, and such other publications as the department
+may require. The hearing shall be held at a reasonable time and place,
+
+and meaningful opportunity for public comment shall be provided at such
+hearing.
+3. At the hearing, the large data center shall address the efforts it
+will make to reduce any negative impacts to the host community and its
+environment that the large data center may cause.
+4. The large data center shall pay all expenses for such hearing
+including the costs of the department and the department of public
+service.
+§ 31-0107. Environmental impact report.
+1. The department of environmental conservation, in consultation with
+the department of public service, department of health, environmental
+facilities corporation, and the federally designated bulk system operator, shall prepare an environmental impact report on data center development in this state.
+2. The environmental impact report shall address matters including,
+but not limited to:
+a. The number, size in acreage, average and peak electric load, and
+location of current data centers in the state, active proposals for new
+data centers, and projections for future growth of data centers.
+b. Electricity consumption by data centers, including:
+i. the amount of electricity used by data centers within the state;
+ii. identification of the generation sources for such electricity;
+iii. projections for the changes to the amount under subparagraph i of
+this paragraph for both the proposed and projected growth of data
+centers in the state; and
+iv. the amount of discounted or subsidized electricity used by data
+centers within the state and the amounts of such discounts and subsidies.
+c. Water consumption and discharge by data centers, including:
+i. the amount of water used by data centers for cooling, including the
+sources of such water;
+ii. the daily rate of consumption of water from such sources;
+iii. the amount of water withdrawn and discharged from data centers
+back into the state's water resources, the temperature of the water both
+at point of withdrawal and discharge, locations of withdrawal and
+discharge points, and the local impacts of the discharge;
+iv. the amount of water consumed by cooling systems, lost to evaporation, or in any way not returned to the waters of the state;
+v. projections for the changes to the amounts under subparagraphs i,
+ii, iii, and iv of this paragraph for both the proposed and projected
+growth of data centers in the state; and
+vi. the impact of data center development on the management of the
+state's water resources, including any impacts related to capital planning, spending, and maintenance needs of water-works corporations or
+municipal water systems and of any water authorities, water boards, or
+sewer authorities established under article five of the public authorities law, including billing impacts.
+d. Land use for data centers, including:
+i. the total acreage used for existing data centers;
+ii. projections for the changes to the amounts under subparagraph i of
+this paragraph for both the proposed and projected growth of data
+centers in the state;
+iii. impacts on farmland, including an analysis of impacts on prime
+farmland mineral soil types 1-4; and
+iv. whether data centers are locating on and redeveloping existing
+previously-developed and under-utilized publicly-owned lands, facili-
+
+ties, and other infrastructure that may be available for repurposing,
+redevelopment, or adaptive reuse, and the availability thereof.
+e. Pollution from data centers, including, but not limited to:
+i. the amount of greenhouse gases emitted by each existing data center
+and the cumulative total for the state emitted or projected to be emitted by existing, proposed, and projected data centers, expressed in
+metric tons of carbon dioxide equivalent, as defined in section 75-0101
+of this chapter;
+ii. the types and quantity of air pollutants emitted by each data
+center and the cumulative total for the state emitted by existing,
+proposed, and projected data centers;
+iii. the types and quantity of water pollution produced by each data
+center, including thermal pollution from water discharges, and the cumulative total for the state produced by existing, proposed, and projected
+data centers;
+iv. potential public health impacts, if any, due to reduced air and
+water quality in communities near data centers; and
+v. the level of noise pollution produced by each data center, with
+projections for proposed and projected data centers, at regular intervals beginning at the property line of the data center and extending
+half a mile.
+f. Electronic waste from data centers, including:
+i. the current volume of electronic waste produced by data centers, by
+waste type;
+ii. the current methods being used to dispose of or recycle electronic
+waste produced by data centers; and
+iii. projections for the changes to the amounts under subparagraph i
+of this paragraph for both the proposed and projected growth of data
+centers in the state.
+g. The impacts, including health impacts and air, water, and noise
+pollution impacts, of current, proposed, and projected data centers on
+disadvantaged communities and federally or state recognized indigenous
+nations located within a ten-mile radius of such data centers.
+h. A review of current statutes and regulations addressing the environmental impact of data centers.
+i. In consultation with the empire state development corporation and
+the authorities budget office, the amount of public funds received by
+data centers, including in the form of state and local tax incentives,
+including but not limited to payments in lieu of tax arrangements, sales
+and use tax incentives, property tax incentives, mortgage recording tax
+incentives, and real estate transfer tax incentives.
+3. The environmental impact report shall recommend new legislation and
+regulations as appropriate to mitigate the impacts of data centers identified by the environmental impact report including, but not limited to:
+a. minimize air, water, soil, and noise pollution;
+b. minimize water consumption; and
+c. avoid new burdens on disadvantaged communities and avoid contributing to existing burdens on disadvantaged communities.
+4. A draft environmental impact report shall be posted on the department's website and shall be subject to at least one hundred twenty days
+of public comment from the date of posting. The department shall conduct
+at least one in-person public hearing in at least five of the following
+regions of the state: western New York, the Finger Lakes, the southern
+tier, central New York, the Mohawk valley, the north country, the capital region/Hudson valley, the city of New York, and Long Island, as
+
+defined by the empire state development corporation, and provide meaningful opportunity for comment at such hearings.
+5. The department shall issue a final environmental impact report
+after the public comment and public hearing period and no later than
+eighteen months after this article shall have become a law.
+§ 3. Subdivision 5 of section 65 of the public service law, as amended
+by chapter 134 of the laws of 1921, is amended to read as follows:
+5. (a) Nothing in this chapter shall be taken to prohibit a gas corporation or [electrical] electric corporation from establishing classifications of service based upon the quantity used, the time when used,
+the purpose for which used, the duration of use or upon any other
+reasonable consideration, and providing schedules of just and reasonable
+graduated rates applicable thereto. No such classification, schedule,
+rate or charge shall be lawful unless it shall be filed with and
+approved by the commission, and every such classification, rate or
+charge shall be subject to change, alteration and modification by the
+commission.
+(b) (i) The commission shall require each electric corporation, gas
+corporation, and municipality to establish, and file with the commission
+for approval or modification, an independent classification of service
+for large data centers that is separate and distinct from other classifications of service. The commission shall also require each electric
+corporation, gas corporation, and municipality to file updates, if
+applicable, to existing classifications of service to exclude large data
+centers and to update any other filings, documents, or components thereof necessary to effectuate the reclassification of large data centers.
+Each such service classification for large data centers shall at a minimum, in a manner that is just and reasonable, establish a rate, charge,
+or schedule of rates, and additional terms of service, to:
+(A) assign the costs incurred by the electric corporation, gas corporation, or municipality to serve large data centers, including, but not
+limited to, the costs of any infrastructure upgrades, administrative
+expenses, improvements, or additions and operational costs, necessary to
+facilitate and maintain service to such facilities, entirely among such
+classification;
+(B) assign all costs related to the recovery of any rate of return
+attributable to large data centers entirely among such classification;
+(C) assign all costs of the department, the commission, and affected
+municipalities related to the requirements of this paragraph entirely
+among such classification;
+(D) assign all costs of the department and the commission for the
+implementation of the requirements of section eight of the chapter of
+the laws of two thousand twenty-six that added this paragraph entirely
+among such classification; and
+(E) mitigate risks and impacts to other service classifications from
+large data centers, including ensuring there are no increases to
+surcharges, basic service or other fixed charges not directly related to
+actual energy usage;
+(ii) The commission, in coordination with the federally designated
+bulk system operator, shall establish, implement, and annually update an
+adjustment mechanism to ensure that all costs from any increases in
+commodity prices after the effective date of the chapter of the laws of
+two thousand twenty-six that amended this subdivision, including, but
+not limited to, transmission service fees, attributable to large data
+centers are borne by such facilities.
+
+(iii) The department may promulgate regulations regarding financial
+surety requirements, between an electric corporation, gas corporation,
+or municipality and a large data center, for the provision of service to
+large data centers which may include one, or any combination, of the
+following:
+insurance, guarantee, surety bond, letter of credit, or
+qualification as a self-insurer. In promulgating requirements under this
+section, the commission shall be authorized to specify policy or other
+contractual terms, conditions, or defenses which are necessary or are
+unacceptable in establishing such evidence of financial surety.
+(iv) For purposes of this paragraph, "large data center" shall have
+the meaning given to such term by section 31-0101 of the environmental
+conservation law.
+§ 4. Subdivision 5 of section 89-b of the public service law, as added
+by chapter 715 of the laws of 1931, is amended to read as follows:
+5. (a) Nothing in this chapter shall be taken to prohibit a waterworks corporation from establishing classifications of service based
+upon the quantity of water used, times when used, purpose for which
+used, duration of use, or upon any other reasonable consideration, and
+providing schedules of just and reasonable graduated rates applicable
+thereto. No such classification, schedule, rate or charge shall be
+lawful unless it shall be filed with and approved by the commission, and
+every such classification, rate or charge shall be subject to change,
+alteration and modification by the commission.
+(b) (i) The commission shall require each water-works corporation or
+municipal water system to establish, and file with the commission for
+approval or modification, an independent classification of service for
+large data centers that is separate and distinct from other classifications of service.
+The commission shall also require each water-works
+corporation to file updates, if applicable, to existing classifications
+of service to exclude large data centers and to update any other
+filings, documents, or components thereof necessary to effectuate the
+reclassification of large data centers. Each such service classification for large data centers shall at a minimum, in a manner that is just
+and reasonable, establish a rate, charge, or schedule of rates, and
+additional terms of service, to:
+(A) assign the costs incurred by the water-works corporation or municipal water system to serve large data centers, including, but not limited
+to, the costs of any infrastructure upgrades, administrative
+expenses, improvements, or additions and operational costs, necessary to
+facilitate and maintain service to such large data center facilities,
+entirely among such classification;
+(B) assign all costs related to the recovery of any rate of return
+attributable to large data centers entirely among such classification;
+(C) assign all costs of the department, the commission, and municipalities related to the requirements of this paragraph entirely among
+such classification; and
+(D) mitigate risks and impacts to other service classifications from
+data centers, including ensuring there are no increases to surcharges,
+basic service or other fixed charges not directly related to actual
+water usage.
+(ii) The commission shall establish, implement, and annually update an
+adjustment mechanism to ensure that all costs from any increases in
+commodity prices after the effective date of the chapter of the laws of
+two thousand twenty-six that amended this subdivision, including, but
+not limited to, water service fees, attributable to large data centers
+are borne by such facilities.
+
+(iii) The department may promulgate regulations regarding financial
+surety requirements, between a water-works corporation or municipal
+water system and a large data center, for the provision of service to
+large data centers which may include one, or any combination, of the
+following:
+insurance, guarantee, surety bond, letter of credit, or
+qualification as a self-insurer. In promulgating requirements under this
+section, the commission shall be authorized to specify policy or other
+contractual terms, conditions, or defenses which are necessary or are
+unacceptable in establishing such evidence of financial surety.
+(iv) For purposes of this paragraph, "large data center" shall have
+the meaning given to such term by section 31-0101 of the environmental
+conservation law.
+§ 5. The public service law is amended by adding a new section 114-b
+to read as follows:
+§ 114-b. Service classification for large data centers. 1. The commission shall:
+a. not approve any change of rates or related updates to a tariff
+requested by an electric corporation, gas corporation, water-works
+corporation, or municipality after the effective date of this section
+unless such proposal includes a service classification for large data
+centers and an adjustment mechanism in compliance with the provisions of
+paragraph (b) of subdivision five of section sixty-five or paragraph (b)
+of subdivision five of section eighty-nine-b of this chapter, as applicable; and
+b. ensure that all new or modified service classifications and adjustment mechanisms required by paragraph (b) of subdivision five of section
+sixty-five or paragraph (b) of subdivision five of section eighty-nine-b
+of this chapter are fully implemented by electric corporations, gas
+corporations, water-works corporations, or municipalities no later than
+June first, two thousand thirty.
+2. For purposes of this section, "large data center" shall have the
+meaning given to such term by section 31-0101 of the environmental
+conservation law.
+§ 6. The public authorities law is amended by adding a new section
+1854-e to read as follows:
+§ 1854-e. Energy consumption efficiency goals. 1. No later than one
+year after the effective date of this section, the authority, in
+conjunction with the federally designed bulk system operator, the public
+service commission, and the New York state climate action council shall
+determine reasonable energy consumption efficiency goals for the design
+and operation of data centers as defined in section 31-0101 of the environmental conservation law, including, but not limited to, recycling of
+waste heat emitted from data centers into an energy source. Such goals
+shall align with the benchmarks set forth in the climate leadership and
+community protection act enacted by chapter one hundred six of the laws
+of two thousand nineteen and shall be reviewed and updated accordingly,
+annually.
+2. A data center operator that has commenced operation prior to the
+effective date of this section shall have two years to comply with the
+energy consumption efficiency goals developed pursuant to this section.
+A data center operator that has commenced operation within one year of
+the effective date of this section shall have one year to comply with
+such energy consumption efficiency goals.
+§ 7. The energy law is amended by adding a new article 19 to read as
+follows:
+
+ARTICLE 19
+DATA CENTERS
+
+Section 19-101. Definitions.
+19-103. Renewable energy use standards.
+19-105. Renewable energy production standards.
+§ 19-101. Definitions. For purposes of this article, the following
+terms shall have the following meanings:
+1. "Data center" shall have the meaning given to such term in section
+31-0101 of the environmental conservation law.
+2. "Renewable energy systems" shall have the meaning given to such
+term in section sixty-six-p of the public service law.
+§ 19-103. Renewable energy use standards. Every data center with a
+peak load of five megawatts or more shall demonstrate through annual
+third-party independent verification acceptable to the public service
+commission that it is procuring, whether through contract or on-site
+generation, that:
+1. at least one third of its electricity consumption is derived from
+renewable energy systems for the years two thousand thirty through two
+thousand thirty-four,
+2. at least two-thirds of its electricity consumption is derived from
+renewable energy systems for the years two thousand thirty-five through
+two thousand thirty-nine, and
+3. at least ninety percent of its electricity consumption is derived
+from renewable energy systems in two thousand forty and thereafter.
+§ 19-105. Renewable energy production standards. Every data center
+with a peak load of five megawatts or more shall demonstrate through
+annual third-party independent verification acceptable to the public
+service commission that it is deriving as much of its energy needs as is
+technologically, environmentally, and practically feasible from on-site
+generation from renewable energy systems.
+§ 8. Host community benefits. 1. For the purposes of this section, the
+following terms shall have the following meanings:
+(a) "Host community" shall mean any city, town or village within which
+a large data center, or any portion thereof, has been proposed for
+development.
+(b) "Eligible residential technologies" means:
+(i) cold-climate air-source heat pumps and ground-source heat pumps
+for space heating and cooling, including but not limited to geothermal
+ground source heat pumps and thermal energy networks;
+(ii) heat pump water heaters;
+(iii) distributed solar photovoltaic systems; and
+(iv) behind-the-meter battery storage systems.
+(c) "Community infrastructure" means:
+(i) local broadband infrastructure;
+(ii) large data center noise mitigation measures;
+(iii) municipal drinking water infrastructure;
+(iv) municipal- and community-owned renewable energy systems, as
+defined in section 66-p of the public service law;
+(v) energy transmission infrastructure; and
+(vi) large data center pollution mitigation.
+(d) "Large data center" shall have the meaning given to such term by
+section 31-0101 of the environmental conservation law.
+(e) "Waters" shall have the meaning given to such term by subdivision
+of section 15-0107 of the environmental conservation law.
+
+(f) "Closed-loop cooling system" means a system in which the same
+water or other coolant is recirculated, with only make-up and blow-down
+losses, and minimal fresh water intake.
+2. Each new large data center, or any existing large data center
+undergoing a major expansion that will meet or exceed 20 megawatts of
+additional load, shall, pursuant to subdivision 3 of this section, fund
+a program to:
+(a) install eligible residential technologies for host community residents;
+(b) develop community infrastructure in the host community or communities; and
+(c) implement measures to prevent increased levels of water pollution,
+strains on wastewater infrastructure, water scarcity, and other adverse
+impacts to waters in the host community or communities, which may
+include but shall not be limited to the adoption of efficient large data
+center cooling technology, such as closed-loop
+cooling
+systems;
+provided, however, such measures shall not be required with respect to
+adverse impacts which are addressed pursuant to paragraph (b) of subdivision 5 of section 89-b of the public service law.
+3. (a) The public service commission shall, within ninety days from
+the effective date of this subdivision, commence a proceeding to establish a program under which large data center owners would be required to
+fund the program described in subdivision 2 of this section.
+Such
+proceeding shall establish a process for large data centers to notify
+host communities of the program and the process for implementation,
+including meaningful community engagement.
+(b) With respect to the program components contemplated by paragraphs
+(a) and (b) of subdivision 2 of this section, the program shall allow
+such communities to indicate preferences for the installation of any
+eligible residential technologies or community infrastructure.
+The
+proceeding shall further determine the amount of such eligible residential technologies and/or community infrastructure to be installed based
+on community input and all other factors deemed appropriate by the
+commission, including the expected average electric and water demand of
+the facility, the average number of electric and water utility customers
+within the large data center host community, and the expected aggregate
+annual electric and water consumption within such host community or
+communities, and shall include prioritization of low- and moderate-income households and disadvantaged communities, and the role of utilities, if any, in implementing any aspect of such program. The public
+service commission shall consult with the New York state energy research
+and development authority, the federally designated bulk system operator, and the empire state development corporation in fulfilling its
+responsibilities pursuant to this paragraph, and may also consult with
+the affected utilities in fulfilling its responsibilities.
+(c) With respect to the program components contemplated by paragraph
+(c) of subdivision 2 of this section, the data center shall fund all
+appropriate measures necessary to fully prevent the adverse impacts set
+forth in such paragraph. The proceeding shall determine what measures
+are appropriate to satisfy such requirements based on input from the
+host community and all other factors deemed appropriate by the commission in consultation with the department of environmental conservation
+and the environmental facilities corporation, including the number of
+wastewater customers within the large data center host community and the
+expected aggregate annual wastewater volumes within such large data
+center host community and the role of wastewater management entities and
+
+local natural resource management entities, if any, in implementing any
+aspect of the program. The public service commission shall consult with
+the department of environmental conservation and the environmental
+facilities corporation in fulfilling its responsibilities pursuant to
+this paragraph.
+(d) The large data center shall annually submit independently audited
+financial reports to the public service commission for such fund.
+4. The data center, in coordination with the public service commission
+and the department of environmental conservation, shall hold at least
+one hearing in at least one host community to inform the proceeding
+contemplated by subdivision 3 of this section. Reasonable notice shall
+be given in advance of such hearing, the hearing shall be held at a
+reasonable time and place, and meaningful opportunity for public comment
+shall be provided at such hearing.
+The data center shall pay all
+expenses for such hearing including the costs of the department of
+public service and the department of environmental conservation.
+5. All community infrastructure projects as defined in subdivision 1
+of this section with a total construction cost of not less than 1
+million dollars shall be subject to prevailing wage requirements in
+accordance with sections 220, 220-a, 220-b, 220-i, 223, and 224-b of the
+labor law, provided that the requirements of this subdivision shall not
+apply to:
+(a) a project conducted under a pre-hire collective bargaining agreement between an owner or developer and a bona fide building and
+construction trades labor organization which has established itself,
+and/or its affiliates, as the collective bargaining representative for
+all persons who will perform work on such a project, and which provides
+that only contractors and subcontractors who sign a pre-negotiated
+agreement with the labor organization can perform work on such project;
+(b) construction work on one- or two-family dwellings where the property is the owner's primary residence, or construction work performed on
+property where the owner of the property owns no more than four dwelling
+units; or
+(c) construction work performed on a multiple residence and/or ancillary amenities or installations that is wholly privately owned in any of
+the following circumstances:
+(i) where more than twenty-five percent of the residential units are
+affordable and shall be retained subject to an anticipated regulatory
+agreement with a local, state, or federal governmental entity, or a
+not-for-profit entity with an anticipated formal agreement with a local,
+state, or federal governmental entity for purposes of providing affordable housing in a given locality or region provided that the period of
+affordability for a residential unit deemed affordable under the
+provisions of this paragraph shall be for no less than fifteen years
+from the date of construction; or
+(ii) where no less than thirty-five percent of the residential units
+involves the provision of supportive housing services for vulnerable
+populations provided that such units are subject to an anticipated regulatory agreement with a local, state, or federal governmental entity.
+§ 9. The Long Island Power Authority shall establish a program for
+large data centers within its service territory to achieve the same
+objectives and in the same manner as set forth and described in section
+eight of this act.
+§ 10. The labor law is amended by adding a new section 224-g to read
+as follows:
+
+§ 224-g. Labor standards for construction of data centers. 1. For the
+purposes of this section:
+a. "Data center" shall have the same meaning given to such term in
+section 31-0101 of the environmental conservation law.
+b. "Covered data center" shall mean a data center with a peak demand
+capacity of five megawatts or more.
+c. "Fiscal officer" shall mean the commissioner; except for projects
+performed pursuant to a permit issued by a city with a population in
+excess of one million, in which case the "fiscal officer" shall mean the
+comptroller or other analogous officer of such city.
+2. The construction of a covered data center or expansion of an existing data center which will be a covered data center after such expansion
+shall be subject to prevailing wage requirements in accordance with
+sections two hundred twenty, two hundred twenty-a, two hundred twenty-b,
+two hundred twenty-i, two hundred twenty-three, and two hundred twentyfour-b of this article, provided that such requirement shall not apply
+to construction or expansion of a covered data center conducted under a
+pre-hire collective bargaining agreement between an owner or developer
+and a bona fide building and construction trades labor organization
+which has established itself, and/or its affiliates, as the collective
+bargaining representative for all persons who will perform work on such
+a project, and which provides that only contractors and subcontractors
+who sign a pre-negotiated agreement with the labor organization can
+perform work on such project.
+3. The owner or developer of such covered data center shall require
+the use of apprenticeship agreements as defined by article twenty-three
+of this chapter; or for industries without apprenticeship programs,
+require the use of workforce training, preferably in conjunction with a
+bona fide labor organization; and consider use of registered pre-apprenticeship direct entry programs for the recruitment of local and/or
+disadvantaged workers.
+4. The enforcement of any construction under this section shall be
+subject to the requirements of sections two hundred twenty, two hundred
+twenty-a, two hundred twenty-b, two hundred twenty-i, two hundred twenty-three, two hundred twenty-four-b of this article, and section two
+hundred twenty-seven of this chapter and within the jurisdiction of the
+fiscal officer; provided, however, nothing contained in this section
+shall be deemed to construe any project covered this section as otherwise being considered public work pursuant to this article.
+5. The fiscal officer may issue rules and regulations governing the
+provisions of this section. Violations of this section shall be grounds
+for determinations and orders pursuant to section two hundred twenty-b
+of this article.
+6. For any building service work on a project covered by this section,
+prevailing wage shall be paid consistent with article nine of this chapter.
+7. The owner or developer of such covered data center shall require
+that the iron or steel used or supplied for construction, including by
+any contractor or subcontractor, shall be produced or made in whole or
+substantial part in the United States, its territories or possessions.
+In the case of an iron or steel product all manufacturing must take
+place in the United States, from the initial melting stage through the
+application of coatings, except metallurgical processes involving the
+refinement of steel additives.
+§ 11. Severability. If any clause, sentence, paragraph, section or
+part of this article shall be adjudged by any court of competent juris-
+
+diction to be invalid and after exhaustion of all further judicial
+review, the judgment shall not affect, impair or invalidate the remainder thereof, but shall be confined in its operation to the clause,
+sentence, paragraph, section or part of this article directly involved
+in the controversy in which the judgment shall have been rendered.
+§ 12. This act shall take effect immediately.
