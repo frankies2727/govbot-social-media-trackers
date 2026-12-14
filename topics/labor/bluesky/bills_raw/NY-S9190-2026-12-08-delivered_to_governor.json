@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Authorizes an optional 20-year retirement plan for traffic officers employed by the town of Elmira, who submit an application therefor within one year of the effective date of such provisions, or within one year of start of employment."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S9190",
+    "legislative_session": "2025-2026",
+    "title": "Authorizes an optional 20-year retirement benefits plan for Elmira traffic officers"
+  },
+  "id": "S9190",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-receipt"
+      ],
+      "description": "DELIVERED TO GOVERNOR",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9190?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/S9190"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=S09190&term=2025"
+        }
+      ]
+    },
+    "bill_id": "S9190"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S9190/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S9190/action_logs.jsonl#20261208T000000Z.classification.executive-receipt.upper"
+  },
+  "timestamp": "20261208T000000Z"
+}
