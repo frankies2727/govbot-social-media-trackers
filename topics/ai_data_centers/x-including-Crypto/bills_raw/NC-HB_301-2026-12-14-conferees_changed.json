@@ -1,0 +1,37 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 301",
+    "legislative_session": "2025",
+    "subject": [
+      "BOARDS; CHARTER SCHOOLS; COMMERCE; COMPUTERS; CONSUMER PROTECTION; COUNCIL OF STATE; CURRICULUM; DATA & RECORDS SYSTEMS; EDUCATION; EDUCATION BOARDS; EDUCATION CABINET; EDUCATION",
+      "STATE BOARD OF; ELEMENTARY EDUCATION; EMERGING TECHNOLOGIES; FINES & PENALTIES; ID SYSTEMS; INFORMATION TECHNOLOGY; INTERNET; KINDERGARTEN; LOCAL GOVERNMENT; MEDIA; MINORS; PRIVACY; PUBLIC; PUBLIC INSTRUCTION DEPT.; PUBLIC INSTRUCTION",
+      "SUPT. OF; PUBLIC OFFICIALS; PURCHASING; STEM; SECONDARY EDUCATION; TELECOMMUNICATIONS; TELESERVICES; TITLE CHANGE; UNC; RECORDS; SOCIAL MEDIA; FRIDAY INSTITUTE; ARTIFICIAL INTELLIGENCE"
+    ],
+    "title": "Social Media and Artificial Intelligence (AI) Safety."
+  },
+  "id": "HB 301",
+  "log": {
+    "action": {
+      "description": "Conferees Changed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-14",
+      "session_id": "2025",
+      "sources": [
+        {
+          "url": "https://www.ncleg.gov/BillLookUp/2025/H301"
+        }
+      ]
+    },
+    "bill_id": "HB 301"
+  },
+  "sources": {
+    "bill": "nc-2025/country:us/state:nc/sessions/2025/bills/HB301/metadata.json",
+    "log": "nc-2025/country:us/state:nc/sessions/2025/bills/HB301/action_logs.jsonl#20261214T000000Z_conferees_changed"
+  },
+  "timestamp": "20261214T000000Z",
+  "posted_text": "🧠 NC HB 301 — North Carolina Wants Schools to Teach Kids About AI – Here's What It Would Do\n\nNorth Carolina is proposing to require schools across the state – from kindergarten through 12th grade – to teach students about artificial intelligence. The bill would task the State Board of Education with creating age-appropriate standards for AI literacy, covering topics like ethical use, data privacy, and the limitations of AI tools. ...\n...",
+  "posted_link": "https://www.ncleg.gov/BillLookUp/2025/HB301",
+  "posted_url": "https://x.com/i/web/status/2132838733133275622"
+}

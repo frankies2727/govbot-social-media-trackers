@@ -1,0 +1,1407 @@
+An Act Relative to Justice, Equity and Accountability in Law
+Enforcement in the Commonwealth” (the Act), was signed into law. The Act created G.L. c. 6, §
+220, which became effective on July 1, 2021, and imposes limitations and requirements on law
+enforcement agencies requesting or performing facial recognition searches and establishes
+reporting requirements for law enforcement agencies and the Executive Office of Public Safety
+and Security (EOPSS).
+A “facial recognition search” is defined in the statute as “a computer search using facial
+recognition to attempt to identify an unidentified person by comparing an image containing the
+face of the unidentified person to a set of images of identified persons; provided, however, that a
+set of images shall not include moving images or video data.” G.L. c. 6, § 220(a). As of July 1,
+2021, law enforcement agencies requesting or performing a facial recognition search may only do
+so via written request and only based on two statutory justifications: court order or emergency.
+G.L. c. 6, § 220(b). This requirement of a written request for limited purposes does not apply “to
+the department of state police when performing investigatory functions related to the issuance of
+identification documents by the registrar of motor vehicles.” G.L. c. 6, § 220(b).
+Beginning July 1, 2021, law enforcement agencies were required to document certain
+information about facial recognition searches requested by law enforcement agencies, and report
+
+that information to EOPSS on a quarterly basis. G.L. c. 6, § 220(c). The Act requires law
+enforcement agencies to provide the following information1:
+(i)
+
+a copy of any written request made for a facial recognition search;
+
+(ii)
+
+the date and time of the request;
+
+(iii)
+
+the number of matches returned, if any;
+
+(iv)
+
+the database searched;
+
+(v)
+
+the name and position of the requesting individual and employing law enforcement
+agency;
+
+(vi)
+
+the reason for the request, including, but not limited to any underlying suspected
+crime;
+
+(vii)
+
+the entity to which the request was submitted; and
+
+(viii)
+
+data detailing the individual characteristics included in the facial recognition request.
+
+The Act requires EOPSS to publish on its website annually the documentation provided to EOPSS
+on a quarterly basis by law enforcement agencies and the following information:
+(i)
+
+the total number of facial recognition search requests made by other law
+enforcement agencies to the department of state police, disaggregated by law
+enforcement agency;
+
+(ii)
+
+the total number of facial recognition searches performed by the department of state
+police, disaggregated by law enforcement agency on whose behalf the search was
+performed; and
+
+(iii)
+
+the total number of facial recognition searches requested and performed by the state
+police;
+
+Such documentation shall not be a public record. G.L. c. 6, § 220(c).
+
+(iv)
+
+the total number of facial recognition search requests made by the department of
+state police to the Federal Bureau of Investigation, disaggregated by law
+enforcement agency on whose behalf the requests were made; and
+
+(v)
+
+the total number of facial recognition searches performed by the Federal Bureau of
+Investigation on behalf of Massachusetts law enforcement agencies.
+
+Quarterly Documentation and Information About Facial Recognition Searches Requested
+and Performed by Law Enforcement Agencies Between September 1, 2024, and October 1,
+2025, Pursuant to G.L. c. 6, § 220(c) & (d).
+The Department of State Police received a total of 68 requests to utilize facial recognition
+technology between September 1, 2024, and October 1, 2025. Of the 68 requests, forty-three were
+pursuant to a court order. Photographs were submitted with all of the requests received and the
+department’s database, Issuance 360, was used to perform all of the searches. Thirty of the searches
+yielded at least one potential match. The department of state police did not make any facial
+recognition requests of any type to the Federal Bureau of Investigation between September 1, 2024
+and October 1, 2025.
+The table below includes the information required by G.L. c. 6, § 220(c) & (d) broken down
+by category.
+
+Copy of
+Written
+Request
+
+Yes,
+2418FR002
+No, MA
+Documents
+Yes,
+202415SW
+09092024
+No,
+Deceased
+Person
+Yes,
+2457SW40
+Yes,
+2401SW22
+Yes,
+24535SW0
+
+Date of
+Request
+
+9/4/2024
+
+9/5/2024
+
+9/10/2024
+
+9/18/2024
+
+9/19/2024
+
+9/19/2024
+
+10/9/2024
+
+Yes,
+2418FR003
+
+10/10/202
+
+Yes,
+2418FR004
+
+10/29/202
+
+Number Database Name/Position/Department
+of
+Searched
+Potential
+Matches
+Returned
+
+Issuance
+
+Issuance
+
+Requesting Reason/Suspected Entity to
+Data Detailing
+Case/File # Crime
+Which
+Individual
+Submitted Characteristics
+
+Detective Frank Daly, Lawrence
+PD
+
+24004848
+
+Officer Bruce Hamm, Webster PD
+
+24WEB23762-OF
+
+Issuance
+
+Trooper Jeremy Young, MSP
+
+Issuance
+
+Sergeant Leonard Imbracsio, FBI
+TFO (JTTF)
+
+2024-0D4005302
+
+985285
+
+ATM Skimming
+
+Check Fraud
+MV Theft/94C
+Investigation
+
+Deceased Person
+
+Issuance
+
+Detective Paul Politosopoulos,
+Foxborough PD
+
+24FOX-574OF
+
+Issuance
+
+Deputy Mason Krieger,
+Rockingham County Sheriff's
+Office, NH
+
+2401-334AR
+
+False Name
+
+Issuance
+
+Officer Nick Wojtkielo, West
+Tisbury PD
+
+2024002832
+
+MV Theft/Identity
+Fraud
+
+Issuance
+
+Detective Charles DeJesus,
+Methuen PD
+
+2024-1342/116
+
+Issuance
+
+Officer Henry Carssow, Manheim
+Township PD, PA
+
+MIT-2423837
+
+Identity
+Fraud/Uttering
+
+Kidnapping/Strangul
+ation/ABDW
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+Yes,
+2457SW51
+
+Yes
+
+11/4/2024
+
+12/6/2024
+
+12/6/2024
+
+Yes,
+24SW737
+
+12/11/202
+
+Yes,
+2401SW25
+
+12/10/202
+
+Yes,
+24SW759
+
+12/18/202
+
+No,
+Deceased
+Person
+Yes,
+25SW0013
+Yes,
+2501SW1
+Yes,
+2518SW26
+Yes,
+2518SW27
+
+12/31/202
+
+1/7/2025
+
+1/9/2025
+
+1/22/2025
+
+1/22/2025
+
+Issuance
+
+Officer Alexandra Cebula, South
+Hadley PD
+
+24-479-OF
+
+Shoplifting
+
+Issuance
+
+Detective Paul Politosopoulos,
+Foxborough PD
+
+24FOX1341-OF
+
+Organized Retail
+Crime
+
+Issuance
+
+Detective Garrett Strout,
+Scarborough, ME
+
+Issuance
+
+Trooper Michael Barrera, MSP
+
+Issuance
+
+Detective Arthur Harvey, Salem,
+NH
+
+Issuance
+
+Detective Paul Donnelly,
+Weymouth PD
+
+Issuance
+
+Trooper Alex Boswell, MSP
+
+Issuance
+
+Detective Paul Donnelly,
+Weymouth PD
+
+2024-38480
+2024-112332
+
+24-2296-OF
+
+24-57232
+2024-104668
+
+24-57232
+
+Issuance
+
+Trooper Matthew McCarthy, MSP
+
+2025-134-6
+
+Issuance
+
+Officer Zachary Brandt,
+Portsmouth PD, NH
+
+24-41873OF
+
+Issuance
+
+Detective Alexander Wright,
+Readington Township, NJ
+
+24180899
+
+Theft
+
+94C Investigation
+
+Larceny
+
+Bank Fraud
+
+Deceased Person
+
+Larceny
+
+Check Fraud
+
+Account Fraud
+
+Bank Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+No, MA
+Documents
+Yes,
+2025FR1
+Yes,
+2559SW17
+Yes,
+2514SW00
+Yes,
+25SW58
+Yes,
+2568SW00
+Yes,
+2540SW00
+Yes,
+2520SW22
+Yes,
+2505SW00
+
+Yes
+Yes,
+2560SW00
+
+1/29/2025
+
+1/29/2025
+
+1/31/2025
+
+2/10/2025
+
+2/18/2025
+
+2/28/2025
+
+3/5/2025
+
+3/10/2025
+
+3/19/2025
+
+3/21/2025
+
+3/27/2025
+
+Issuance
+
+Sergeant Aanton Lynch, Abington
+PD
+
+Issuance
+
+Detective Emmanuel Avril,
+Maynard PD
+
+Issuance
+
+Issuance
+
+Trooper Timothy Martin, MSP
+
+MA Crime
+Net Bulletin
+
+25-21-OF
+
+Financial Crime
+
+25-500-1
+
+Organized Retail
+Crime
+
+Trooper Derek Brozowski, MSP
+
+2025-121233
+
+Issuance
+
+Trooper Matthew Cote, MSP
+
+2002-102202
+
+Issuance
+
+Trooper Mark Disalvatore,
+Pennsylvania State Police
+
+2025-13220
+
+Issuance
+
+Issuance
+
+Check Fraud
+
+Identity Fraud
+
+Homicide
+
+Identity Fraud
+
+Detective Edward Gallivan,
+Ipswich PD
+
+25IPS-214OF
+
+Identity Fraud
+
+Trooper Jonathan Foley, MSP
+
+2025-BTRP1035
+
+Failure to Stop for
+Police
+
+2025-FTRP890/891
+
+Malicious
+Destruction of
+Property
+
+Issuance
+
+Trooper Eric Choi, MSP
+
+Issuance
+
+Detective Peter Gallagher,
+Ludlow PD
+
+25-235-OF
+
+Check Fraud
+
+Issuance
+
+Detective Justin Andreozzi, RISP
+
+2025101800
+
+Identity/Check
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+Yes,
+2521SW17
+Yes,
+2501SW78
+No, Exigent
+Circumstan
+ces (Auth.
+Major
+Benson)
+Yes,
+25SW0257
+Yes,
+25SW121
+Yes,
+25SW120
+Yes,
+2560SW00
+Yes,
+2554SW22
+Yes,
+2573SW00
+09-2
+
+4/4/2025
+
+4/7/2025
+
+4/14/2025
+
+4/21/2025
+
+5/1/2025
+
+5/19/2025
+
+5/19/2025
+
+5/22/2025
+
+5/29/2025
+
+5/30/2025
+
+Issuance
+
+Trooper Christopher Langley,
+MSP
+
+2020-10457
+
+Issuance
+
+Officer Michael Donnelly,
+Marlborough PD
+
+25-851-OF
+
+Shoplifting
+
+Issuance
+
+Trooper Rayshawn SantosFuentes, MSP
+
+2025-13440
+
+Fugitive From
+Justice
+
+Issuance
+
+Lieutenant Andrew DaSilva, MSP
+(Authorized Major Benson)
+
+2025-13441
+
+Public Safety
+Event/Suspicious
+Persons
+
+Missing Person
+
+Issuance
+
+Officer James Cassidy, Quincy PD
+
+25022608
+
+94C Investigation
+
+Issuance
+
+Trooper Rayshawn SantosFuentes, MSP
+
+2025-13456
+
+Fugitive From
+Justice
+
+Issuance
+
+Trooper Rayshawn SantosFuentes, MSP
+
+2025-13457
+
+Issuance
+
+Trooper Dan Lawlor, MSP
+
+2022-113555
+
+Issuance
+
+Officer Sunyub Hwang, Norwood
+PD
+
+25NWD482-OF
+
+Issuance
+
+Trooper Thomas Shruhan, MSP
+
+2025-132281
+
+Larceny
+
+MV Homicide
+
+Credit Card Fraud
+
+Firearms Trafficking
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+25SW376
+Yes,
+2514SW00
+
+Yes
+
+Yes
+No,
+Deceased
+Person
+Yes,
+2554SW02
+
+Yes
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+
+6/10/2025
+
+6/17/2025
+
+6/18/2025
+
+6/18/2025
+
+6/25/2025
+
+6/30/2025
+
+6/30/2025
+
+7/2/2025
+
+Issuance
+
+Trooper Derek Brozowski, MSP
+
+2025-121742
+
+Issuance
+
+Trooper Timothy Burns, MSP
+
+2025-114112
+
+Issuance
+
+Detective Joseph Chenell,
+Westford PD
+
+Issuance
+
+Issuance
+
+Issuance
+
+Issuance
+
+Issuance
+
+Issuance
+
+Issuance
+
+Issuance
+
+25-1082-OF
+
+SA Ariel Kirschbaum, Dept. of
+State
+
+PF-202500344
+
+Trooper Brett Johnson, MSP
+
+2024-104322
+
+Trooper Ryan Palmer, MSP
+
+2025-112424
+
+Officer Karl Kapinos, South
+Hadley PD
+
+Trooper Alex Boswell, MSP
+
+25-304-OF
+
+2025-104-1
+
+Fugitive From
+Justice
+
+ICAC Invest
+
+Identity Fraud
+
+Identity Fraud
+
+Unattended Death
+
+Homicide
+
+Identity Fraud
+
+Unattended Death
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+No,
+Deceased
+Person
+Yes,
+2544SW46
+Yes,
+2557SW31
+Yes,
+2557SW32
+
+Yes
+Yes,
+2513FR001
+No, Exigent
+Circumstan
+ces (Auth.
+Major
+Benson)
+
+7/16/2025
+
+7/29/2025
+
+8/1/2025
+
+8/4/2025
+
+8/13/2025
+
+8/22/2025
+
+Issuance
+
+Issuance
+
+Issuance
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Issuance
+
+Trooper Jeremy Dellecese, MSP
+
+Fatal Fire
+Investigation
+
+Issuance
+
+Detective Jason Williams,
+Westfield PD
+
+25WES-653OF
+
+Larceny/Identity
+Fraud
+
+Issuance
+
+Officer Jack Flynn, Franklin PD
+
+2025-I01320
+
+Issuance
+
+Detective Christopher Bullen,
+Medway PD
+
+Issuance
+
+Detective Tyler Drewnowski,
+North Adams PD
+
+Larceny
+
+25-8269
+
+Larceny
+
+25-1214-OF
+
+B&E Nighttime to
+Commit Felony
+
+Issuance
+
+Detective Daniel Keough, Lynn PD 25051145
+
+Shooting
+
+Issuance
+
+Detective Luis Adames,
+Springfield PD/MD Benjamin
+Barnes, Baystate Health
+
+Unidentified,
+Unresponsive
+Female in Critical
+Emergency Care
+
+N/A
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+Yes,
+2511SW02
+Yes,
+2501SW22
+Yes,
+2501SW22
+Yes,
+2559SW01
+
+Yes
+
+9/14/2025
+
+9/16/2025
+
+9/18/2025
+
+9/18/2025
+
+9/24/2025
+
+9/26/2025
+
+Issuance
+
+Trooper Brett Johnson, MSP
+
+Issuance
+
+Detective Christopher Devito,
+Billerica PD
+
+Issuance
+
+Officer Ethan Cohen,
+Mashantucket Pequot Tribal
+Nation PD
+
+2025-104477
+
+25-2017
+
+2500023928
+
+Issuance
+
+Detective Jeffrey Munoz, Rhode
+Island State Police
+
+2025-125323
+
+Issuance
+
+Detective Kim Jones, Marshfield
+PD
+
+25-6145-OF
+
+Issuance
+
+Trooper Jason Abramoski, MSP
+
+2025-FINV335
+
+Deceased Person
+
+Brank Fraud
+
+MV Larceny
+
+Identity Fraud
+
+Credit Card Fraud
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request
+
+MSP
+
+Photos were
+submitted with
+request

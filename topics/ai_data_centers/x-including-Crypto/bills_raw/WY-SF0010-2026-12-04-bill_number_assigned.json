@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "AN ACT relating to trade and commerce; reconstituting the Wyoming stable token commission as the Wyoming digital asset authority; specifying powers and duties of the authority; transferring funding and employees from the Wyoming stable token commission to the Wyoming digital asset authority as specified; providing definitions; repealing obsolete provisions; making conforming amendments; specifying applicability; requiring reporting; and providing for an effective date.",
+        "note": "digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SF0010",
+    "legislative_session": "2027",
+    "title": "Wyoming Digital Asset Authority."
+  },
+  "id": "SF0010",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1"
+      ],
+      "description": "Bill Number Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"executive\"}",
+      "occurred_at": "2026-12-04T01:44:22+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://wyoleg.gov/Legislation/2027/SF0010"
+        }
+      ]
+    },
+    "bill_id": "SF0010"
+  },
+  "sources": {
+    "bill": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0010/metadata.json",
+    "log": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0010/action_logs.jsonl#20261204T014422Z_bill_number_assigned"
+  },
+  "timestamp": "20261204T014422Z",
+  "posted_text": "💱 WY SF0010 — Wyoming Creates New Digital Asset Authority\n\nWyoming is establishing a new authority focused on trade and commerce related to digital assets. The Wyoming Stable Token Commission will be reconstituted as the Wyoming Digital Asset Authority, taking effect July 1, 2027. This new authority will oversee the state’s digital assets, including managing existing contracts and obligations, establishing a budget, and appointing a seven-member board. ...\n...",
+  "posted_link": "https://www.wyoleg.gov/Legislation/2027/SF0010",
+  "posted_url": "https://x.com/i/web/status/2132836742445371563"
+}

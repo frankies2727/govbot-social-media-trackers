@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "A communication from the Executive Office of Public Safety and Security (see Section 220 of Chapter 6 of the General Laws) submitting its Facial Recognition report for September 1, 2024 through October 1, 2025",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HD6607",
+    "legislative_session": "194th",
+    "title": "Facial Recognition Report 2024-2025"
+  },
+  "id": "HD6607",
+  "log": {
+    "action": {
+      "description": "Scheduled for the House Journal Addenda",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-23",
+      "session_id": "194th",
+      "sources": [
+        {
+          "url": "https://malegislature.gov/Bills/194/HD6607"
+        }
+      ]
+    },
+    "bill_id": "HD6607"
+  },
+  "sources": {
+    "bill": "ma-194th/country:us/state:ma/sessions/194th/bills/HD6607/metadata.json",
+    "log": "ma-194th/country:us/state:ma/sessions/194th/bills/HD6607/action_logs.jsonl#20261123T000000Z_scheduled_for_the_house_journal_addenda"
+  },
+  "timestamp": "20261123T000000Z",
+  "posted_text": "👁️ MA HD6607 — Massachusetts Tracks Facial Recognition Searches – Here’s What Happened\n\nMassachusetts is now closely monitoring how law enforcement uses facial recognition technology. This new law, signed into effect in 2021, requires police departments to document every facial recognition search, detailing the justification (like a court order), the database used, and the results – including how many ‘matches’ were found. ...\n...",
+  "posted_link": "https://malegislature.gov/Bills/194/HD6607",
+  "posted_url": "https://x.com/i/web/status/2132837711132434481"
+}
