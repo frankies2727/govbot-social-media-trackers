@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6540",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Mental health: other"
+    ],
+    "title": "Mental health: other; guidelines for conversion therapy; provide for."
+  },
+  "id": "HB 6540",
+  "log": {
+    "action": {
+      "description": "bill electronically reproduced 12/15/2026",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-16",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6540"
+        }
+      ]
+    },
+    "bill_id": "HB 6540"
+  },
+  "sources": {
+    "bill": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6540/metadata.json",
+    "log": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6540/action_logs.jsonl#20261216T000000Z_bill_electronically_reproduced_12152026"
+  },
+  "timestamp": "20261216T000000Z"
+}

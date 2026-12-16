@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires the department of environmental conservation, after consultation with the environmental facilities corporation and the department of state, to submit an annual agency stormwater expenditure report containing a comprehensive estimate and summary of funds needed and funds spent on stormwater projects under the department of environmental conservation, the environmental facilities corporation, the department of state and other applicable agencies or state authorities."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S1609",
+    "legislative_session": "2025-2026",
+    "title": "Requires the department of environmental conservation, after consultation with the environmental facilities corporation and the department of state, to submit an annual agency stormwater expenditure report"
+  },
+  "id": "S1609",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-veto"
+      ],
+      "description": "VETOED MEMO.73",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-14",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S1609?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/S1609"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=S01609&term=2025"
+        }
+      ]
+    },
+    "bill_id": "S1609"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S1609/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S1609/action_logs.jsonl#20261214T000000Z_vetoed_memo73"
+  },
+  "timestamp": "20261214T000000Z"
+}

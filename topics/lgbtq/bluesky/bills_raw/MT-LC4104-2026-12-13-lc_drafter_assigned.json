@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC4104",
+    "legislative_session": "2027",
+    "subject": [
+      "Discrimination",
+      "Human Rights"
+    ],
+    "title": "Repeal discriminatory laws targeting transgender Montanans"
+  },
+  "id": "LC4104",
+  "log": {
+    "action": {
+      "description": "(LC) Drafter Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-13T23:27:37+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC4104"
+        }
+      ]
+    },
+    "bill_id": "LC4104"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC4104/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC4104/action_logs.jsonl#20261213T232737Z_lc_drafter_assigned"
+  },
+  "timestamp": "20261213T232737Z"
+}
