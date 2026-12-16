@@ -154,6 +154,14 @@ def feed_item(path: Path, folder: str, topic_key: str) -> dict | None:
         if len(cand) >= 60:           # skip one-word subject tags like "Consumer Protection"
             abstract = cand
             break
+    posted = (d.get("posted_text") or "").strip()
+    # The page shows the summary only on older posts saved without their posted
+    # text, clamped to three lines, so a posted item carries none and the rest
+    # carry the first 500 characters (some abstracts run to many thousands).
+    if posted:
+        abstract = ""
+    elif len(abstract) > 500:
+        abstract = abstract[:500].rsplit(" ", 1)[0] + "…"
     return {
         "platform": folder,
         "topic": topic_key,
@@ -165,7 +173,7 @@ def feed_item(path: Path, folder: str, topic_key: str) -> dict | None:
         "date": date,
         # Present only for posts made after the "save exactly as posted" change:
         # the verbatim post text, the bill link, and the URL of the live post.
-        "posted": (d.get("posted_text") or "").strip(),
+        "posted": posted,
         "link": (d.get("posted_link") or "").strip(),
         "post_url": (d.get("posted_url") or "").strip(),
     }
@@ -274,7 +282,6 @@ def main() -> None:
     posted_platforms = {r["platform"] for r in records}
     platforms = [p for p in platforms if p["key"] in posted_platforms]
 
-    records.sort(key=lambda r: r["date"], reverse=True)
 
     # De-duplicate feed items (same bill+date+action can be saved under both the
     # per-topic aggregate and the platform folder). Order by real post day
@@ -307,14 +314,14 @@ def main() -> None:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "platforms": platforms,
         "topics": topics,
-        "records": records,
         "feed": feed,
         "bluesky": bluesky_accounts,
     }
 
     DOCS_DIR.mkdir(exist_ok=True)
     out = DOCS_DIR / "data.json"
-    out.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+    # Compact: the dashboard downloads this on every visit.
+    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Wrote {out.relative_to(REPO)} — {len(records)} posts across "
           f"{len(platforms)} platform(s): "
           f"{', '.join(p['name'] for p in platforms)}; {len(topics)} topics; "
