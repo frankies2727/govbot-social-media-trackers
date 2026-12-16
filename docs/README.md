@@ -11,10 +11,17 @@ all social platforms — how many posts, which topics, which states, and when.
 The page reads top to bottom as: a summary row of numbers, then one feed per
 platform:
 
-1. **Summary numbers** — total posts, platforms, topics, states, unique bills.
-2. **Bluesky feeds** (live).
-3. **Meta Threads posts**, then **X posts**, then **Instagram posts** (from saved
+1. **Header** with a scratch-art hero: black "scratch paper" over a rainbow. Drag across
+   it (mouse or finger) to scratch it away, or press **Reveal it all**. Decorative only;
+   the words under it are real text.
+2. **Jump to** pills (pinned under the header): one per platform, with its post count;
+   the one for the section on screen is highlighted.
+3. **Bluesky posts** (live).
+4. **Meta Threads posts**, then **X posts**, then **Instagram posts** (from saved
    bill data).
+
+Each section is a short scroll box that shows 20 posts at first; **Show 20 more**
+at the bottom adds the next ones, so no section scrolls on forever.
 
 ## Filtering
 
@@ -31,7 +38,7 @@ The Bluesky section has its own controls too: the account list on the left and a
 state/bill-code search box. Platforms are detected automatically from the repo, so
 any platform the bot starts posting to shows up as its own section — no edits needed.
 
-## Bluesky feeds (live, exactly as posted)
+## Bluesky posts (live)
 
 Pick an account on the left and its posts load **live from Bluesky's public API**
 — the real headline, summary, action, the "Read the full bill" link, and an
