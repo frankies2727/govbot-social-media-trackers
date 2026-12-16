@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires state and county boards of elections to post sample ballots online at least twelve days prior to the first day of early voting; requires such ballots to be posted in a searchable database."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A6741",
+    "legislative_session": "2025-2026",
+    "title": "Requires state and county boards of elections to post sample ballots online at least twelve days prior to the first day of early voting"
+  },
+  "id": "A6741",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-receipt"
+      ],
+      "description": "DELIVERED TO GOVERNOR",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A6741?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/A6741"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=A06741&term=2025"
+        }
+      ]
+    },
+    "bill_id": "A6741"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A6741/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A6741/action_logs.jsonl#20261208T000000Z.classification.executive-receipt.lower"
+  },
+  "timestamp": "20261208T000000Z"
+}

@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB81",
+    "legislative_session": "84",
+    "title": "Revises provisions relating to health care during pregnancy. (BDR 38-530)"
+  },
+  "id": "SB81",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Prefiled. Referred to Committee on Health and Human Services. To printer.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-11-18T08:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Health and Human Services",
+          "organization_id": "~{\"name\": \"Health and Human Services\"}"
+        }
+      ],
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13264/Overview"
+        }
+      ]
+    },
+    "bill_id": "SB81"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/SB81/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/SB81/action_logs.jsonl#20261118T080000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261118T080000Z",
+  "posted_text": "🏥 NV SB81 — Nevada Could Expand Care for Pregnant Women\n\nNevada is exploring new ways to support pregnant women accessing Medicaid.\n\nThis bill would create a program to use different payment methods for comprehensive maternity care delivered through a ‘pregnancy medical home’ – a place where pregnant or postpartum recipients of Medicaid receive care.\n\nThe program would prioritize pregnant women with serious mental health issues, substance use disorders, or those most at risk for pregnancy complications.\n\nThe Director of the Health Authority would establish the criteria for these ‘pregnancy medical homes’ and how they’d be reimbursed, potentially using innovative payment models like tiered rates or shared-savings arrangements.\n\nThe goal is to improve maternal and infant health outcomes and reduce preventable complications.\n\nNov. 18, 2026: Prefiled. Referred to Committee on Health and Human Services. To printer.\n\n🔗 Read the full bill: https://www.leg.state.nv.us/\n\n#Healthcare #Nevada #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.leg.state.nv.us/",
+  "posted_url": "https://www.instagram.com/p/Dg8G0uSo3EF/"
+}

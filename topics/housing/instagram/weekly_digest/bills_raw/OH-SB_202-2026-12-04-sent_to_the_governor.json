@@ -1,0 +1,59 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To amend sections 4781.40, 5301.072, 5311.191, and 5321.131 of the Revised Code  to prohibit manufactured home park operators, condominium associations, neighborhood associations, and landlords from restricting the display of the thin blue line flag and to name this act the Chief Steven DiSario Act.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 202",
+    "legislative_session": "136",
+    "subject": [
+      "Housing and Real Property"
+    ],
+    "title": "Enact the Chief Steven DiSario Act"
+  },
+  "id": "SB 202",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "Sent To The Governor",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-04T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb202"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb202/"
+        }
+      ]
+    },
+    "bill_id": "SB 202"
+  },
+  "sources": {
+    "bill": "oh-legislation/country:us/state:oh/sessions/136/bills/SB202/metadata.json",
+    "log": "oh-legislation/country:us/state:oh/sessions/136/bills/SB202/action_logs.jsonl#20261204T050000Z.classification.passage.legislature"
+  },
+  "timestamp": "20261204T050000Z"
+}

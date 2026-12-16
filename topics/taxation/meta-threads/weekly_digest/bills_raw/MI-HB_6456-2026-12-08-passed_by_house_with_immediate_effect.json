@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6456",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Individual income tax: other"
+    ],
+    "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011)."
+  },
+  "id": "HB 6456",
+  "log": {
+    "action": {
+      "description": "PASSED BY HOUSE WITH IMMEDIATE EFFECT",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456"
+        }
+      ]
+    },
+    "bill_id": "HB 6456"
+  },
+  "sources": {
+    "bill": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6456/metadata.json",
+    "log": "mi-legislation/country:us/state:mi/sessions/2025-2026/bills/HB6456/action_logs.jsonl#20261208T000000Z_passed_by_house_with_immediate_effect"
+  },
+  "timestamp": "20261208T000000Z"
+}

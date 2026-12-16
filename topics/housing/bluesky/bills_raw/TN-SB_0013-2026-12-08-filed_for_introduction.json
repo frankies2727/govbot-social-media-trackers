@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 0013",
+    "legislative_session": "115",
+    "subject": [
+      "Landlord and Tenant"
+    ],
+    "title": "Landlord and Tenant - As introduced, requires, in order to recover attorney's fees in an action for noncompliance by a tenant under the Uniform Residential Landlord and Tenant Act, a court to enter an order imposing the attorney's fees and finding that the amount imposed is reasonable; prohibits imposition of attorney's fees in such circumstances without a court order. - Amends TCA Title 18; Title 29 and Title 66."
+  },
+  "id": "SB 0013",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0013&ga=115"
+        }
+      ]
+    },
+    "bill_id": "SB 0013"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/SB0013/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/SB0013/action_logs.jsonl#20261208T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261208T000000Z"
+}

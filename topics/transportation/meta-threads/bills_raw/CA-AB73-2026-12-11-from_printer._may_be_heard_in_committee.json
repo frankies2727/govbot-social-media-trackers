@@ -1,0 +1,42 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law, the Motor Vehicle Fuel Tax Law, imposes a tax upon each gallon of motor vehicle fuel removed from a refinery or terminal rack in this state, entered into this state, or sold in this state, at a specified rate per gallon.\n\nExisting law regulates oil refineries, including the California Refinery and Chemical Plant Worker Safety Act of 1990 which requires among other things, every petroleum refinery employer to submit to the Division of Occupational Safety and Health a full schedule of planned turnarounds, as provided, and the Petroleum Industry Information Reporting Act of 1980 which requires refiners to report monthly to the State Energy Resources Conservation and Development Commission, for each of their refineries.\n\nExisting law requires a registration fee to be paid to the Department of Motor Vehicles for the registration of each vehicle or trailer coach of a type subject to registration under the Vehicle Code, except those vehicles that are expressly exempted from the payment of registration fees.\n\nThis bill would state is the intent of the Legislature to enact legislation that would prohibit the imposition of a mileage tax on California drivers, suspend tax collection under the Motor Vehicle Fuel Tax Law and modify the allocation of those tax revenues, reduce personal vehicle registration fees, and ease regulations on oil refineries under certain conditions.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB73",
+    "legislative_session": "20272028",
+    "subject": [
+      "Vehiclesandfuel",
+      "taxesandfees"
+    ],
+    "title": "Vehicles and fuel: taxes and fees."
+  },
+  "id": "AB73",
+  "log": {
+    "action": {
+      "description": "From printer. May be heard in committee January 10.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB73"
+        }
+      ]
+    },
+    "bill_id": "AB73"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB73/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB73/action_logs.jsonl#20261211T000000Z_from_printer_may_be_heard_in_committee_january_10"
+  },
+  "timestamp": "20261211T000000Z",
+  "posted_text": "🚆 Transportation\nCA AB73 — California Could Block Mileage Tax, Lower Vehicle Fees\n\nCalifornia lawmakers intend to stop the state from charging drivers a mileage tax. The bill also proposes suspending current fuel tax collection and changing how those funds are used. Furthermore, the bill would lower the fees you pay to register your car or trailer. Finally, the bill seeks to loosen regulations on oil refineries, subject to specific conditions. ...\n...",
+  "posted_link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB73",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/Dg_WogzmBfJ"
+}

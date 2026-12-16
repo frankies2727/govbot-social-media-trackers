@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB1007",
+    "legislative_session": "2027",
+    "title": "Abortion-inducing drugs; Protecting Moms and Babies Act; terms; exclusions; manufacture or distribute; mail, transport, deliver, prescribe, or provide; exception; qui tam actions; enforcement of prohibitions; defenses; statute of limitation; remedies; personal jurisdiction and applicability of state law; jurisdiction of appeals; protections from counteractions; severability clause; effective date."
+  },
+  "id": "HB1007",
+  "log": {
+    "action": {
+      "description": "Authored by Representative Olsen",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2027-02-01",
+      "related_entities": [
+        {
+          "entity_type": "person",
+          "name": "Olsen",
+          "person_id": "~{\"name\": \"Olsen\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=HB1007&session=2700"
+        }
+      ]
+    },
+    "bill_id": "HB1007"
+  },
+  "sources": {
+    "bill": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1007/metadata.json",
+    "log": "ok-2027/country:us/state:ok/sessions/2027/bills/HB1007/action_logs.jsonl#20270201T000000Z_authored_by_representative_olsen"
+  },
+  "timestamp": "20270201T000000Z"
+}

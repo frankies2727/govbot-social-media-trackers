@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 80",
+    "legislative_session": "2027",
+    "subject": [
+      "Fires and Fire Protection",
+      "State Government"
+    ],
+    "title": "Create Montana wildfire resiliency task force"
+  },
+  "id": "SB 80",
+  "log": {
+    "action": {
+      "description": "(S) Introduced",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-10T16:19:19+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/laws/bill/3/LC0702?open_tab=sum"
+        }
+      ]
+    },
+    "bill_id": "SB 80"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/SB80/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/SB80/action_logs.jsonl#20261210T161919Z_s_introduced"
+  },
+  "timestamp": "20261210T161919Z"
+}

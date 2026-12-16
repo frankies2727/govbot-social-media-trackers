@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR 54-784",
+    "legislative_session": "84",
+    "title": "Enacts a shield law relating to gender-affirming care."
+  },
+  "id": "BDR 54-784",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR 54-784"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDR54-784/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDR54-784/action_logs.jsonl#20261208T000000Z_filed"
+  },
+  "timestamp": "20261208T000000Z",
+  "posted_text": "🏥 LGBTQ\nNV BDR 54-784 — Enacts a shield law relating to gender-affirming care. ...\n...",
+  "posted_link": "https://www.leg.state.nv.us/",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/Dg6NKyrDmmM"
+}
