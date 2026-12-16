@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S5023",
+    "legislative_session": "222",
+    "subject": [
+      "SCH BOARDS"
+    ],
+    "title": "Concerns school district finances regarding unanticipated cost increases and unused leave liabilities."
+  },
+  "id": "S5023",
+  "log": {
+    "action": {
+      "classifications": [
+        "committee-passage"
+      ],
+      "description": "Reported out of Senate Committee, 2nd Reading",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-14T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S5023"
+        },
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S5023"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "S5023"
+  },
+  "sources": {
+    "bill": "nj-222/country:us/state:nj/sessions/222/bills/S5023/metadata.json",
+    "log": "nj-222/country:us/state:nj/sessions/222/bills/S5023/action_logs.jsonl#20261214T050000Z_reported_out_of_senate_committee_2nd_reading"
+  },
+  "timestamp": "20261214T050000Z"
+}

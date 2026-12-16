@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB112",
+    "legislative_session": "2026",
+    "title": "requiring students in the university and community college systems of New Hampshire to pass the United States Citizenship and Immigration Services civics naturalization test, take a course that covers fundamental American documents as part of the general education curriculum, or pass a civics course competency test."
+  },
+  "id": "HB112",
+  "log": {
+    "action": {
+      "classifications": [
+        "failure"
+      ],
+      "description": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "2026",
+      "sources": [
+        {
+          "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=54&inflect=2"
+        }
+      ]
+    },
+    "bill_id": "HB112"
+  },
+  "sources": {
+    "bill": "nh-2026/country:us/state:nh/sessions/2026/bills/HB112/metadata.json",
+    "log": "nh-2026/country:us/state:nh/sessions/2026/bills/HB112/action_logs.jsonl#20261202T000000Z_inexpedient_to_legislate_senate_rule_323_adjournment_12022026"
+  },
+  "timestamp": "20261202T000000Z"
+}

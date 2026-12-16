@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing federal law provides funding and other resources for various low-income housing programs, including Section 8 of the United States Housing Act of 1937, which provides for housing assistance payments pursuant to contract to aid low-income families. Existing law provides that local public housing agencies administer those programs and requires the local public housing agencies to provide specified information to the United States Department of Housing and Urban Development.\n\nThis bill would require the Department of Housing and Community Development to consult with local public housing agencies to enure that no personal information is being collected or shared beyond what is strictly legally required, including any information relating to citizenship or immigration status. The bill would also require the department, to the extent feasible, to prohibit private vendors or other third parties managing government databases from publishing, releasing, or otherwise making available any personal information beyond what is strictly required. The bill would require the department, in consultation with the Attorney General, to assist local public housing agencies in evaluating and challenging any unlawful or improper requests for personal information made by the United States Department of Housing and Urban Development or the United States Department of Homeland Security.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB38",
+    "legislative_session": "20272028",
+    "subject": [
+      "Housing",
+      "citizenshipandimmigrationinformation"
+    ],
+    "title": "Housing: citizenship and immigration information."
+  },
+  "id": "SB38",
+  "log": {
+    "action": {
+      "description": "From printer. May be acted upon on or after January 8.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-09",
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB38"
+        }
+      ]
+    },
+    "bill_id": "SB38"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB38/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/SB38/action_logs.jsonl#20261209T000000Z_from_printer_may_be_acted_upon_on_or_after_january_8"
+  },
+  "timestamp": "20261209T000000Z"
+}
