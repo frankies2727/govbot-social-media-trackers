@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6489",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Property: conveyances"
+    ],
+    "title": "Property: conveyances; conveyance of Asylum Lake Preserve to Kalamazoo County; provide for. Creates land transfer act."
+  },
+  "id": "HB 6489",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "REFERRED TO COMMITTEE ON APPROPRIATIONS",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489"
+        }
+      ]
+    },
+    "bill_id": "HB 6489"
+  },
+  "sources": {
+    "bill": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6489/metadata.json",
+    "log": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6489/action_logs.jsonl#20261203T000000Z_referred_to_committee_on_appropriations"
+  },
+  "timestamp": "20261203T000000Z",
+  "posted_text": "🌎 MI HB 6489 — Kalamazoo County Gets a Big Gift: Asylum Lake Preserve\n\nThe state of Michigan is considering giving Kalamazoo County the Asylum Lake Preserve, a 274-acre property in southwest Michigan.\n\nThe state administrative board could transfer the land – currently owned by the state – to the county for just $1.00.\n\nThis transfer would require a quitclaim deed approved by the attorney general and is subject to several conditions, including restrictions on private use, a requirement that the land be used for public purposes like parks, education, or conservation, and a provision for the county to share half of any revenue generated from oil, gas, or mineral development on the property.\n\nThe state will also retain ownership of any aboriginal antiquities found on the land.\n\nDec. 3, 2026: Referred to Committee on Appropriations.\n\n🔗 Read the full bill: https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489\n\n#Immigration #Michigan #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489",
+  "posted_url": "https://www.instagram.com/p/DhBOwGYibLg/"
+}

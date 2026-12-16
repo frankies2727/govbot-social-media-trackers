@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1459",
+    "legislative_session": "90R",
+    "subject": [
+      "Property Interests--Landlord & Tenant (I0610)"
+    ],
+    "title": "Relating to the disclosure of certain fees by a landlord."
+  },
+  "id": "HB 1459",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1459.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1459"
+        }
+      ]
+    },
+    "bill_id": "HB 1459"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1459/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1459/action_logs.jsonl#20261211T000000Z_filed"
+  },
+  "timestamp": "20261211T000000Z",
+  "posted_text": "🔑 TX HB 1459 — Landlords Must Tell You About Extra Fees Before Signing\n\nStarting September 1, 2027, Texas landlords will have to clearly state any fixed, recurring fees – besides rent – they plan to charge tenants before a lease is signed.\n\nThis includes disclosing the amount in a written lease.\n\nTenants aren't obligated to pay fees not disclosed in advance, but landlords and tenants can still agree on recurring fees for goods or services during the lease term.\n\nThis change applies only to leases started or renewed on or after September 1, 2027.\n\nDec. 11, 2026: Filed.\n\n🔗 Read the full bill: https://capitol.texas.gov/\n\n#Housing #Texas #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://capitol.texas.gov/",
+  "posted_url": "https://www.instagram.com/p/DhBOBFgCcdS/"
+}

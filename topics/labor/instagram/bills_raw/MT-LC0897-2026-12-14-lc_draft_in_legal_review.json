@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC0897",
+    "legislative_session": "2027",
+    "subject": [
+      "Labor and Employment",
+      "Wages and Salaries"
+    ],
+    "title": "Revise minimum wage exclusion relating to seasonal volunteers"
+  },
+  "id": "LC0897",
+  "log": {
+    "action": {
+      "description": "(LC) Draft in Legal Review",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-14T17:46:17+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC0897"
+        }
+      ]
+    },
+    "bill_id": "LC0897"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0897/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0897/action_logs.jsonl#20261214T174617Z_lc_draft_in_legal_review"
+  },
+  "timestamp": "20261214T174617Z",
+  "posted_text": "💵 MT LC0897 — Revise minimum wage exclusion relating to seasonal volunteers\n\nDec. 14, 2026: (LC) Draft in Legal Review.\n\n🔗 Read the full bill: https://leg.mt.gov/\n\n#LaborWorkersRights #Montana #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://leg.mt.gov/",
+  "posted_url": "https://www.instagram.com/p/DhBOyldiYsM/"
+}
