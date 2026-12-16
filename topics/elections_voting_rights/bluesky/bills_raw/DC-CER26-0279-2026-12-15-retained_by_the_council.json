@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "CER26-0279",
+    "legislative_session": "26",
+    "title": "Board of Elections and Office of Campaign Finance Recognition Resolution of 2026"
+  },
+  "id": "CER26-0279",
+  "log": {
+    "action": {
+      "description": "Retained by the Council",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-15T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/CER26-0279"
+        }
+      ]
+    },
+    "bill_id": "CER26-0279"
+  },
+  "sources": {
+    "bill": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0279/metadata.json",
+    "log": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0279/action_logs.jsonl#20261215T050000Z_retained_by_the_council"
+  },
+  "timestamp": "20261215T050000Z"
+}
