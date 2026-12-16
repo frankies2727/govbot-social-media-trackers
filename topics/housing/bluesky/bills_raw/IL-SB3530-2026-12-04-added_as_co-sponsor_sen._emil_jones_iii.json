@@ -1,0 +1,29 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB3530",
+    "legislative_session": "104th",
+    "title": "RENT-SECURITY DEPOSITS"
+  },
+  "id": "SB3530",
+  "log": {
+    "action": {
+      "description": "Added as Co-Sponsor Sen. Emil Jones, III",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-04",
+      "session_id": "104th",
+      "sources": [
+        {
+          "url": "https://ilga.gov/Legislation/BillStatus?DocNum=3530&GAID=18&DocTypeID=SB&LegId=166564&SessionID=114"
+        }
+      ]
+    },
+    "bill_id": "SB3530"
+  },
+  "sources": {
+    "bill": "il-104th/country:us/state:il/sessions/104th/bills/SB3530/metadata.json",
+    "log": "il-104th/country:us/state:il/sessions/104th/bills/SB3530/action_logs.jsonl#20261204T000000Z_added_as_cosponsor_sen_emil_jones_iii"
+  },
+  "timestamp": "20261204T000000Z"
+}

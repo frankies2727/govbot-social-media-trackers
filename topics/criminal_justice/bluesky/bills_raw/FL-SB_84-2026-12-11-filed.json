@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Relief of the Estate of Michael Keen by the Hillsborough County Sheriff’s Office;  Providing for the relief of the Estate of Michael Keen by the Hillsborough County Sheriff’s Office; providing for an appropriation to compensate the Estate of Michael Keen for injuries sustained by Mr. Keen and his subsequent death as a result of the negligence of the Hillsborough County Sheriff’s Office; providing a limitation on the payment of compensation and attorney fees, etc.\r\n        \r\nCLAIM:\r\n$1,104,233",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 84",
+    "legislative_session": "2027",
+    "title": "Relief of the Estate of Michael Keen by the Hillsborough County Sheriff’s Office"
+  },
+  "id": "SB 84",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2027/84/ByCategory"
+        }
+      ]
+    },
+    "bill_id": "SB 84"
+  },
+  "sources": {
+    "bill": "fl-2027/country:us/state:fl/sessions/2027/bills/SB84/metadata.json",
+    "log": "fl-2027/country:us/state:fl/sessions/2027/bills/SB84/action_logs.jsonl#20261211T000000Z_filed"
+  },
+  "timestamp": "20261211T000000Z"
+}

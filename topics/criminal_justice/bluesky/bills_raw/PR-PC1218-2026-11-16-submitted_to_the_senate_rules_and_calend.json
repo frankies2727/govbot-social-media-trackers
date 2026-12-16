@@ -1,0 +1,29 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "PC1218",
+    "legislative_session": "2025-2028",
+    "title": "Para enmendar los Artículos 1.05 y 6.03 de la Ley 20-2017, según enmendada, conocida como “Ley del Departamento de Seguridad Pública de Puerto Rico”; a los fines de facultar y ordenar al Secretario de dicho Departamento a expedir una identificación oficial para los miembros retirados honrosamente del Negociado de Investigaciones Especiales (NIE); armonizar dicha identificación con los requisitos de la ley federal “Law Enforcement Officers Safety Act” (LEOSA); y para otros fines para relacionados."
+  },
+  "id": "PC1218",
+  "log": {
+    "action": {
+      "description": "Remitido a la Comisión de Reglas y Calendario del Senado",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-11-16T04:00:00+00:00",
+      "session_id": "2025-2028",
+      "sources": [
+        {
+          "url": "https://sutra.oslpr.org/medidas/160961"
+        }
+      ]
+    },
+    "bill_id": "PC1218"
+  },
+  "sources": {
+    "bill": "pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/PC1218/metadata.json",
+    "log": "pr-2025-2028/country:us/state:pr/sessions/2025-2028/bills/PC1218/action_logs.jsonl#20261116T040000Z_remitido_a_la_comisión_de_reglas_y_calendario_del_senado"
+  },
+  "timestamp": "20261116T040000Z"
+}
