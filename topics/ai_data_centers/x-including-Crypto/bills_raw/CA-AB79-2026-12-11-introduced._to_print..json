@@ -1,0 +1,46 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law establishes the Department of Technology within the Government Operations Agency and requires the Director of Technology to supervise the Department of Technology and report directly to the Governor on issues relating to information technology.\n\nExisting law requires the department, in coordination with other interagency bodies, to conduct, on or before September 1, 2024, a comprehensive inventory of all high-risk automated decision systems, as defined, that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, state agencies, as defined. Existing law requires the comprehensive inventory to include a description of, among other things, the categories of data and personal information the automated decision system uses to make its decisions. On or before January 1, 2025, and annually thereafter, existing law requires the department to submit a report of the above-described comprehensive inventory to specified committees of the Legislature. Existing law makes this reporting requirement inoperative on January 1, 2029.\n\nThis bill would, instead, require the department to submit the above-described report annually until January 1, 2034, as provided.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB79",
+    "legislative_session": "20272028",
+    "subject": [
+      "DepartmentofTechnology",
+      "high-riskautomateddecisionsystems",
+      "inventory"
+    ],
+    "title": "Department of Technology: high-risk automated decision systems: inventory."
+  },
+  "id": "AB79",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Introduced. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB79"
+        }
+      ]
+    },
+    "bill_id": "AB79"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB79/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB79/action_logs.jsonl#20261211T000000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261211T000000Z",
+  "posted_text": "⚖️ CA AB79 — California Wants a Detailed List of AI Decisions\n\nCalifornia’s Department of Technology wants a complete inventory of all high-risk automated decision systems used by state agencies. This includes a list of the data and personal information each system uses. The department is currently required to deliver this inventory to the legislature every year until 2029, but this bill extends that deadline to January 1, 2034. ...\n...",
+  "posted_link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB79",
+  "posted_url": "https://x.com/i/web/status/2133562005227225092"
+}
