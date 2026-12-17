@@ -305,6 +305,60 @@
   ::view-transition-old(root) { animation:ink-sink 1.15s cubic-bezier(.7,0,.2,1) forwards; }
   @keyframes ink-spread { 0% { --ink-s:0px; } 100% { --ink-s:320vmax; } }
   @keyframes ink-sink { to { transform:scale(.96); } }
+
+  /* ==== Glass topic picker: a floating frosted panel to the left of each section's posts ==== */
+  .sec-grid { position:relative; display:grid; grid-template-columns:228px minmax(0,1fr); gap:20px; align-items:start; }
+  .sec-main { min-width:0; }
+  /* Soft colour blooms behind the panel, so the frosted glass has something to blur. */
+  .glass-glow { position:absolute; left:-30px; top:-10px; width:300px; height:420px; pointer-events:none; z-index:0;
+    background:radial-gradient(closest-side at 30% 25%, rgba(255,95,109,.55), transparent),
+      radial-gradient(closest-side at 75% 55%, rgba(77,232,255,.45), transparent),
+      radial-gradient(closest-side at 35% 85%, rgba(184,146,255,.5), transparent); filter:blur(6px); }
+  .glass-topics { position:sticky; top:150px; z-index:1; max-height:calc(100vh - 170px); overflow:auto;
+    padding:14px 10px 10px; border-radius:22px;
+    background:linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.04));
+    border:1px solid rgba(255,255,255,.28); border-top-color:rgba(255,255,255,.5); border-left-color:rgba(255,255,255,.4);
+    box-shadow:0 20px 50px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.06);
+    -webkit-backdrop-filter:blur(22px) saturate(180%); backdrop-filter:blur(22px) saturate(180%); scrollbar-width:thin; }
+  .gt-h { display:flex; justify-content:space-between; align-items:baseline; padding:0 8px 8px;
+    font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--ink); }
+  .gt-n { font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink-2); }
+  .gt-list { display:flex; flex-direction:column; gap:4px; margin-top:4px; }
+  .gt-item { display:flex; align-items:center; gap:9px; width:100%; text-align:left; cursor:pointer;
+    padding:8px 9px; border-radius:13px; border:1px solid transparent; background:transparent;
+    color:var(--ink); font:600 13.5px var(--sans); transition:background .15s, border-color .15s, transform .15s; }
+  .gt-item:hover { background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.22); }
+  .gt-item:focus-visible { outline:2px solid var(--gb-link); outline-offset:1px; }
+  .gt-item[aria-checked="true"] { background:linear-gradient(135deg, rgba(255,255,255,.3), rgba(255,255,255,.1));
+    border-color:rgba(255,255,255,.55); box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 6px 16px rgba(0,0,0,.25); }
+  .gt-box { flex:0 0 auto; width:17px; height:17px; border-radius:6px; border:1.5px solid rgba(255,255,255,.7);
+    background:rgba(255,255,255,.08); display:grid; place-items:center; }
+  .gt-item[aria-checked="true"] .gt-box { background:var(--rainbow); border-color:transparent; }
+  .gt-item[aria-checked="true"] .gt-box::after { content:""; width:8px; height:4px; margin-top:-2px;
+    border-left:2px solid #14121a; border-bottom:2px solid #14121a; transform:rotate(-45deg); }
+  .gt-t { flex:1; min-width:0; line-height:1.25; }
+  .gt-c { font-size:11.5px; font-weight:700; padding:1px 7px; border-radius:999px; background:rgba(255,255,255,.16); }
+  .gt-all { margin-bottom:2px; }
+  /* Light theme: the same glass, tinted for a light page */
+  :root[data-theme="light"] .glass-topics { background:linear-gradient(145deg, rgba(255,255,255,.75), rgba(255,255,255,.35));
+    border-color:rgba(255,255,255,.9); box-shadow:0 20px 50px rgba(30,40,90,.18), inset 0 1px 0 #fff; }
+  :root[data-theme="light"] .glass-glow { opacity:.75; }
+  :root[data-theme="light"] .gt-item:hover { background:rgba(255,255,255,.6); border-color:rgba(0,0,0,.08); }
+  :root[data-theme="light"] .gt-item[aria-checked="true"] { background:rgba(255,255,255,.9); border-color:rgba(0,0,0,.12); box-shadow:0 6px 16px rgba(30,40,90,.15); }
+  :root[data-theme="light"] .gt-box { border-color:rgba(20,18,26,.45); background:rgba(255,255,255,.6); }
+  :root[data-theme="light"] .gt-c { background:rgba(0,0,0,.07); }
+  /* Phones and narrow windows: a swipeable glass strip above the posts */
+  @media (max-width:860px){
+    .sec-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+    .glass-topics, .gt-row, .gt-list { min-width:0; }
+    .glass-glow { width:100%; height:120px; left:0; }
+    .glass-topics { position:relative; top:auto; max-height:none; overflow:visible; padding:10px; border-radius:18px; }
+    .gt-h { padding:0 4px 8px; }
+    .glass-topics .gt-row { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
+    .gt-list { flex-direction:row; margin:0; }
+    .gt-item { width:auto; white-space:nowrap; flex:0 0 auto; }
+  }
+  @media (prefers-reduced-motion:reduce){ .gt-item { transition:none; } }
 </style>
 </head>
 <body>
@@ -698,21 +752,21 @@ function buildJump(d){
 /* ---------- live Bluesky feed (public API, no auth) ---------- */
 const BSKY_API = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed";
 const bskyCache = new Map();        // handle -> posts[]
-let bskyAccount = "all", bskyShown = PAGE, bskyBar = null;
+let bskyShown = PAGE, bskyBar = null;
 function setupBluesky(d){
   const accts = d.bluesky || [];
   // The Topic filter is the account: each Bluesky account posts one topic.
   bskyBar = filterBar({
-    topicLabel:"Topic",
-    topics:[{value:"all",label:`All topics (${accts.length} accounts)`}].concat(accts.map(a=>({value:a.handle,label:`${a.emoji||""} ${a.name}`.trim()}))),
+    topics:accts.map(a=>({value:a.handle,emoji:a.emoji||"",label:a.name})),
     states:[],
     onChange:(what)=>{
-      if(what==="topic"){ bskyAccount=bskyBar.st.topic; bskyShown=PAGE; loadBsky(); return; }
+      if(what==="topic"){ bskyShown=PAGE; loadBsky(); return; }
       bskyShown=PAGE; renderBsky();
     },
     onCsv:()=>bskyCSV(bskyFiltered()),
   });
   $("#bsky-filters").appendChild(bskyBar.el);
+  sectionGrid($("#bluesky"), bskyBar.panel, [$("#bsky-filters"), $("#bsky-feed"), $("#bsky-cap")]);
   loadBsky();  // default: all accounts
 }
 function rkeyOf(uri){ return (uri||"").split("/").pop(); }
@@ -747,15 +801,15 @@ async function loadBsky(){
   bskyBar.count.innerHTML = `<span class="spinner"></span>Loading live from Bluesky…`;
   feed.innerHTML = "";
   try{
-    let posts;
-    if(bskyAccount==="all"){
-      // 8 per account is enough for the first screens of "All accounts" and keeps the 13 requests small.
-      const all = await Promise.allSettled(accts.map(a=>fetchAuthor(a.handle,8)));
-      posts = all.filter(r=>r.status==="fulfilled").flatMap(r=>r.value);
-      posts.sort((a,b)=> a.createdAt<b.createdAt?1:-1);
-    } else {
-      posts = await fetchAuthor(bskyAccount, 40);
-    }
+    // Each topic is one Bluesky account. All topics: 8 posts from each (13 small requests);
+    // one topic: its latest 40; a few: enough from each to fill the first screens.
+    const picked=[...bskyBar.st.topics];
+    const handles=picked.length?picked:accts.map(a=>a.handle);
+    const per=!picked.length?8:picked.length===1?40:Math.max(10,Math.ceil(60/picked.length));
+    const got=await Promise.allSettled(handles.map(h=>fetchAuthor(h,per)));
+    if(!got.some(r=>r.status==="fulfilled")) throw new Error("bluesky");
+    const posts=got.filter(r=>r.status==="fulfilled").flatMap(r=>r.value);
+    posts.sort((a,b)=> a.createdAt<b.createdAt?1:-1);
     BSKY_POSTS = posts;
     BSKY_THREADS = threadPosts(posts).map(bskyRecord);
     bskyBar.setStates([...new Set(BSKY_THREADS.map(t=>t.state).filter(Boolean))].sort());
@@ -862,13 +916,30 @@ function renderBsky(){
 // custom from/to. A record to match: {hay, topic, state, postedDay:"YYYY-MM-DD", actionDay:"YYYY-MM-DD"}.
 const RANGES=[["any","Any time"],["7","Last week"],["14","Last 2 weeks"],["30","Last 30 days"],["90","Last 3 months"],["custom","Custom range…"]];
 function dayISO(d){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
-function filterBar({topicLabel="Topic", topics, states, onChange, onCsv}){
-  const st={q:"", topic:"all", state:"all", posted:{r:"any",from:"",to:""}, action:{r:"any",from:"",to:""}};
+function filterBar({topicLabel="Topics", topics, states, onChange, onCsv}){
+  const st={q:"", topics:new Set(), state:"all", posted:{r:"any",from:"",to:""}, action:{r:"any",from:"",to:""}};
   const bar=el("div",{class:"sfilters"});
   const searchI=el("input",{class:"inp",type:"search",placeholder:"Search bill, state, keyword, or post text…","aria-label":"Search posts"});
   searchI.style.minWidth="240px";
-  const topicSel=el("select",{class:"inp","aria-label":topicLabel});
-  topics.forEach(t=>topicSel.appendChild(el("option",{value:t.value},esc(t.label))));
+  // Topics: a floating glass panel beside the posts; tick any number (none ticked = all).
+  const panel=el("aside",{class:"glass-topics","aria-label":topicLabel});
+  panel.appendChild(el("div",{class:"gt-h"},`<span>${esc(topicLabel)}</span><span class="gt-n"></span>`));
+  const allB=el("button",{type:"button",class:"gt-item gt-all",role:"checkbox","aria-checked":"true"},`<span class="gt-box" aria-hidden="true"></span><span class="gt-t">All topics</span>`);
+  const list=el("div",{class:"gt-list"});
+  const items=topics.filter(t=>t.value!=="all").map(t=>{
+    const b=el("button",{type:"button",class:"gt-item",role:"checkbox","aria-checked":"false","data-v":t.value},
+      `<span class="gt-box" aria-hidden="true"></span><span class="gt-e" aria-hidden="true">${esc(t.emoji||"")}</span><span class="gt-t">${esc(t.label)}</span>`+(t.n!=null?`<span class="gt-c">${fmt(t.n)}</span>`:""));
+    b.onclick=()=>{ st.topics.has(t.value)?st.topics.delete(t.value):st.topics.add(t.value); syncTopics(); onChange("topic"); };
+    list.appendChild(b); return b;
+  });
+  allB.onclick=()=>{ if(!st.topics.size) return; st.topics.clear(); syncTopics(); onChange("topic"); };
+  const row=el("div",{class:"gt-row"}); row.append(allB, list);
+  panel.appendChild(row);
+  function syncTopics(){
+    items.forEach(b=>b.setAttribute("aria-checked",st.topics.has(b.dataset.v)?"true":"false"));
+    allB.setAttribute("aria-checked",st.topics.size?"false":"true");
+    panel.querySelector(".gt-n").textContent=st.topics.size?`${st.topics.size} picked`:"";
+  }
   const stateSel=el("select",{class:"inp","aria-label":"State"});
   function fillStates(list){
     const keep=stateSel.value||"all"; stateSel.innerHTML="";
@@ -892,14 +963,13 @@ function filterBar({topicLabel="Topic", topics, states, onChange, onCsv}){
   const resetB=el("button",{class:"btn",type:"button"},"Reset"), csvB=el("button",{class:"btn",type:"button"},"⬇ CSV");
   const count=el("span",{class:"scount"});
   bar.append(fgrp("Search",searchI));
-  bar.append(fgrp(topicLabel,topicSel), fgrp("State",stateSel), fgrp("Posted",posted.box), fgrp("Bill action",action.box), resetB, csvB, count);
+  bar.append(fgrp("State",stateSel), fgrp("Posted",posted.box), fgrp("Bill action",action.box), resetB, csvB, count);
   searchI.oninput=()=>{ st.q=searchI.value; onChange("q"); };
-  topicSel.onchange=()=>{ st.topic=topicSel.value; onChange("topic"); };
   stateSel.onchange=()=>{ st.state=stateSel.value; onChange("state"); };
   resetB.onclick=()=>{
-    const topicWas=st.topic;
-    searchI.value=""; st.q=""; topicSel.value="all"; st.topic="all"; stateSel.value="all"; st.state="all";
-    posted.reset(); action.reset(); onChange(topicWas!=="all"?"topic":"reset");
+    const hadTopics=st.topics.size>0;
+    searchI.value=""; st.q=""; st.topics.clear(); syncTopics(); stateSel.value="all"; st.state="all";
+    posted.reset(); action.reset(); onChange(hadTopics?"topic":"reset");
   };
   csvB.onclick=onCsv;
   function inRange(day,f){
@@ -911,11 +981,18 @@ function filterBar({topicLabel="Topic", topics, states, onChange, onCsv}){
   function matches(r){
     // Space-separated terms are AND-ed ("CA housing" needs both).
     const terms=st.q.toLowerCase().split(/\s+/).filter(Boolean);
-    return (st.topic==="all"||r.topic===st.topic) && (st.state==="all"||r.state===st.state) &&
+    return (!st.topics.size||st.topics.has(r.topic)) && (st.state==="all"||r.state===st.state) &&
       inRange(r.postedDay,st.posted) && inRange(r.actionDay,st.action) &&
       (!terms.length||terms.every(t=>r.hay.includes(t)));
   }
-  return {el:bar, st, count, matches, setStates:fillStates};
+  return {el:bar, panel, st, count, matches, setStates:fillStates};
+}
+// A section's body: the glass topic panel on the left, its filters and posts on the right.
+function sectionGrid(sec, panel, parts){
+  const grid=el("div",{class:"sec-grid"}), main=el("div",{class:"sec-main"});
+  grid.append(el("div",{class:"glass-glow","aria-hidden":"true"}), panel, main);
+  parts.forEach(n=>main.appendChild(n));
+  sec.appendChild(grid);
 }
 function downloadRows(name, head, rows){
   const esc2=v=>{ let x=String(v??""); if(/^[=+\-@]/.test(x)) x="'"+x; return `"${x.replace(/"/g,'""')}"`; };
@@ -1007,15 +1084,15 @@ function buildSection(p){
 
   const topics=[...new Set(all.map(r=>r.topic))].map(k=>T[k]||{key:k,name:k,emoji:"📄"}).sort((a,b)=>a.name.localeCompare(b.name));
   const bar=filterBar({
-    topics:[{value:"all",label:"All topics"}].concat(topics.map(t=>({value:t.key,label:`${t.emoji} ${t.name}`}))),
+    topics:topics.map(t=>({value:t.key,emoji:t.emoji,label:t.name,n:all.filter(r=>r.topic===t.key).length})),
     states:[...new Set(all.map(r=>r.state).filter(Boolean))].sort(),
     onChange:()=>{ shown=PAGE; draw(); },
     onCsv:()=>downloadRows(`${id}-posts.csv`,["post_day","action_date","state","bill","topic","action","post_url","bill_link"],
       current().map(r=>[r.postedDay, r.date, r.state, r.bill, (T[r.topic]?.name||r.topic), r.action, r.post_url||"", r.link||""])),
   });
-  sec.appendChild(bar.el);
   const feed=el("div",{class:"feed"}), cap=el("div",{class:"rowcap"});
-  sec.appendChild(feed); sec.appendChild(cap);
+  sec.append(bar.el, feed, cap);
+  sectionGrid(sec, bar.panel, [bar.el, feed, cap]);
 
   function current(){ return all.filter(bar.matches); }
   function draw(){

@@ -34,8 +34,9 @@ Every platform section, Bluesky included, has the same filter bar, which filters
 only that section:
 
 - **Search** — bill, state, keyword or post text (several words must all match).
-- **Topic** — one of the subject areas. On Bluesky each topic is its own account, so
-  picking one loads that account's latest 40 posts live.
+- **Topics** — a floating frosted-glass panel to the left of the posts (a swipeable
+  strip above them on phones): tick any number of topics, or "All topics". On Bluesky
+  each topic is its own account, so ticking topics loads those accounts' posts live.
 - **State** — narrow to a single legislature.
 - **Posted** — when the bot posted it: any time, last week, last 2 weeks, last 30
   days, last 3 months, or a custom from/to range.
