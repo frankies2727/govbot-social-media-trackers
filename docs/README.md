@@ -12,7 +12,8 @@ The page reads top to bottom as: a summary row of numbers, then one feed per
 platform:
 
 1. **Header** with a scratch-art hero: black "scratch paper" (in both themes) over a
-   rainbow. Moving a mouse over it scratches it away (a finger drags), or press
+   black background with rainbow words and drawings. Moving a mouse over it scratches
+   the coat away (a finger drags), or press
    **Reveal it all**. Decorative only; the words under it are real text.
 2. **Jump to** pills (pinned under the header): solid pills, one per platform, with its
    post count; the one for the section on screen is filled in the page's ink colour.

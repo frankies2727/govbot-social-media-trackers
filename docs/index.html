@@ -248,18 +248,21 @@
     --rainbow:linear-gradient(100deg,#ff5f6d 0%,#ffb627 18%,#f9f871 34%,#7cff6b 50%,#4de8ff 68%,#b892ff 84%,#ff7ad9 100%); }
   /* The scratch-to-reveal hero */
   .scratch { position:relative; border-radius:18px; overflow:hidden; margin:18px 0 6px;
-    background:var(--rainbow); min-height:150px; isolation:isolate; touch-action:pan-y; }
-  .scratch-under { position:relative; z-index:0; padding:26px 24px; display:flex; flex-direction:column;
-    justify-content:center; min-height:150px; color:#14121a; }
+    background:#0c0b10; min-height:150px; isolation:isolate; touch-action:pan-y; }
+  /* Under the black coat: more black, with the words and drawings in rainbow, like a scratch-art sheet. */
+  .scratch-under { position:relative; z-index:1; padding:26px 24px; display:flex; flex-direction:column;
+    justify-content:center; min-height:150px; color:#f9f871; }
+  .scratch-under b, .scratch-under span { background:var(--rainbow); -webkit-background-clip:text; background-clip:text; color:transparent; width:fit-content; }
+  .scratch #scratch-art { z-index:0; pointer-events:none; cursor:auto; }
   .scratch-under b { font-family:var(--gb-font-serif, Georgia, serif); font-size:clamp(24px,4.4vw,38px); line-height:1.1; letter-spacing:-0.01em; }
   .scratch-under span { font-size:15px; font-weight:600; margin-top:6px; }
-  .scratch canvas { position:absolute; inset:0; width:100%; height:100%; z-index:1; cursor:crosshair; touch-action:pan-y; }
-  .scratch.is-done canvas { opacity:0; transition:opacity .6s ease; pointer-events:none; }
+  .scratch canvas { position:absolute; inset:0; width:100%; height:100%; z-index:2; cursor:crosshair; touch-action:pan-y; }
+  .scratch.is-done #scratch-pad { opacity:0; transition:opacity .6s ease; pointer-events:none; }
   .scratch-tools { display:flex; align-items:center; gap:12px; flex-wrap:wrap; font-size:13px; margin:0 0 4px; }
   .scr-btn { border:1.5px solid transparent; border-radius:999px; padding:6px 14px; font:600 13px var(--sans); cursor:pointer;
     color:var(--ink); background:linear-gradient(var(--surface),var(--surface)) padding-box, var(--rainbow) border-box; }
   .scr-btn:hover { transform:translateY(-1px); }
-  @media (prefers-reduced-motion:reduce){ .scratch.is-done canvas { transition:none; } .scr-btn:hover { transform:none; } }
+  @media (prefers-reduced-motion:reduce){ .scratch.is-done #scratch-pad { transition:none; } .scr-btn:hover { transform:none; } }
 
   /* Jump-to pills, pinned under Govbot's header */
   .jump { position:sticky; top:66px; z-index:25; margin:14px -6px 16px; padding:10px 6px; background:var(--plane); }
@@ -436,6 +439,7 @@
     </div>
     <div class="stamp">Data last built: <b id="gen">…</b> · <a class="repo-link" href="https://github.com/frankies2727/govbot-social-media-trackers" target="_blank" rel="noopener">⧉ View the source on GitHub</a></div>
     <div class="scratch" id="scratch">
+      <canvas id="scratch-art" aria-hidden="true"></canvas>
       <div class="scratch-under"><b>Track bills where you scroll.</b><span>New bills in plain English, on 13 topics, every day.</span></div>
       <canvas id="scratch-pad" aria-hidden="true"></canvas>
     </div>
@@ -618,21 +622,36 @@ function buildJump(d){
   if(!box||!cv||!cv.getContext) return;
   const ctx=cv.getContext("2d");
   let w=0,h=0,drawing=false,last=null,cleared=0;
+  const art=$("#scratch-art"), actx=art.getContext("2d");
+  // Rainbow drawings: a few already scratched through the coat, more hidden under it to find.
+  function doodles(c, all){
+    const g=c.createLinearGradient(0,0,w,h);
+    ["#ff5f6d","#ffb627","#f9f871","#7cff6b","#4de8ff","#b892ff","#ff7ad9"].forEach((col,i,a)=>g.addColorStop(i/(a.length-1),col));
+    c.strokeStyle=g; c.fillStyle=g; c.lineCap="round"; c.lineJoin="round"; c.lineWidth=3;
+    const star=(x,y,r)=>{ c.beginPath(); for(let i=0;i<10;i++){ const a=Math.PI/5*i-Math.PI/2, rr=i%2?r*.45:r;
+      c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr);} c.closePath(); c.stroke(); };
+    star(w-60,40,18); star(w*0.62,h-34,10); star(40,h-30,8);
+    c.beginPath(); c.ellipse(w-130,h-48,22,22,0,0,Math.PI*2); c.stroke();
+    c.beginPath(); c.ellipse(w-130,h-48,40,10,-0.35,0,Math.PI*2); c.stroke();
+    c.beginPath(); c.moveTo(w*0.44,26); c.quadraticCurveTo(w*0.5,40,w*0.56,70); c.stroke();
+    for(const [x,y] of [[w*0.3,18],[w*0.8,h*0.5],[w*0.5,h-14],[24,24],[w*0.7,22]]){ c.beginPath(); c.arc(x,y,2.4,0,Math.PI*2); c.fill(); }
+    if(!all) return;
+    star(w*0.74,h*0.32,12); star(w*0.9,h-26,9); star(w*0.36,h-22,7); star(w*0.52,h*0.2,8);
+    c.beginPath(); c.arc(w*0.84,h*0.24,13,0,Math.PI*2); c.stroke();            // a moon
+    c.beginPath(); c.arc(w*0.84+6,h*0.24-4,11,0,Math.PI*2); c.stroke();
+    for(let i=0;i<4;i++){ c.beginPath(); c.moveTo(w*0.66+i*10,h*0.66); c.lineTo(w*0.66+i*10+14,h*0.66-14); c.stroke(); } // sparkle lines
+    for(const [x,y] of [[w*0.58,h*0.5],[w*0.92,h*0.6],[w*0.4,30],[w*0.12,h*0.45],[w*0.68,h-12]]){ c.beginPath(); c.arc(x,y,2.4,0,Math.PI*2); c.fill(); }
+  }
   function paper(){
     const r=box.getBoundingClientRect(), dpr=Math.min(devicePixelRatio||1,1.5);
-    w=r.width; h=r.height; cv.width=Math.round(w*dpr); cv.height=Math.round(h*dpr);
+    w=r.width; h=r.height;
+    for(const c of [cv,art]){ c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); }
+    actx.setTransform(dpr,0,0,dpr,0,0); doodles(actx,true);
     ctx.setTransform(dpr,0,0,dpr,0,0);
     ctx.globalCompositeOperation="source-over";
-    ctx.fillStyle="#0c0b10"; ctx.fillRect(0,0,w,h);  // always black paper, in both themes
-    // A few lines already scratched in, like the art in a scratch kit: stars, a planet, a shooting star.
-    ctx.globalCompositeOperation="destination-out"; ctx.lineCap="round"; ctx.lineJoin="round";
-    const star=(x,y,r)=>{ ctx.beginPath(); for(let i=0;i<10;i++){ const a=Math.PI/5*i-Math.PI/2, rr=i%2?r*.45:r;
-      ctx.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr);} ctx.closePath(); ctx.lineWidth=3; ctx.stroke(); };
-    star(w-60,40,18); star(w*0.62,h-34,10); star(40,h-30,8);
-    ctx.lineWidth=3; ctx.beginPath(); ctx.ellipse(w-130,h-48,22,22,0,0,Math.PI*2); ctx.stroke();
-    ctx.beginPath(); ctx.ellipse(w-130,h-48,40,10,-0.35,0,Math.PI*2); ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(w*0.44,26); ctx.quadraticCurveTo(w*0.5,40,w*0.56,70); ctx.stroke();
-    for(const [x,y] of [[w*0.3,18],[w*0.8,h*0.5],[w*0.5,h-14],[24,24],[w*0.7,22]]){ ctx.beginPath(); ctx.arc(x,y,2.4,0,Math.PI*2); ctx.fill(); }
+    ctx.fillStyle="#0c0b10"; ctx.fillRect(0,0,w,h);  // the black coat
+    ctx.globalCompositeOperation="destination-out"; // everything from here on scratches through it
+    doodles(ctx,false);
     ctx.lineWidth=26;
   }
   function at(e){ const r=cv.getBoundingClientRect(); return {x:e.clientX-r.left,y:e.clientY-r.top}; }
