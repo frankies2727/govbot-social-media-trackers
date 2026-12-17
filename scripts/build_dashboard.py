@@ -55,7 +55,7 @@ PLATFORM_INFO = {
     "threads":            ("Threads",          "#d95926"),
     "bluesky":            ("Bluesky",          "#199e70"),
     "x":                  ("X",                "#9085e9"),
-    "x-including-crypto": ("X (incl. Crypto)", "#9085e9"),
+    "x-including-crypto": ("X (AI, Data Center, and Crypto)", "#9085e9"),
     "twitter":            ("X",                "#9085e9"),
     "facebook":           ("Facebook",         "#256abf"),
     "mastodon":           ("Mastodon",         "#6d5fe0"),
