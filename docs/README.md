@@ -21,6 +21,10 @@ platform:
 4. **Meta Threads posts**, then **X posts**, then **Instagram posts** (from saved
    bill data).
 
+The theme button (top right) switches light and dark with an ink-splash transition: the
+new theme spreads out from the button like spilled ink until it fills the screen (browsers
+without View Transitions, and anyone who asks for reduced motion, get an instant switch).
+
 Each section is a short scroll box that shows 20 posts at first; **Show 20 more**
 at the bottom adds the next ones, so no section scrolls on forever.
 
