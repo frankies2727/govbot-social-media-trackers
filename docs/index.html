@@ -436,7 +436,7 @@
     <div class="stamp">Data last built: <b id="gen">…</b> · <a class="repo-link" href="https://github.com/frankies2727/govbot-social-media-trackers" target="_blank" rel="noopener">⧉ View the source on GitHub</a></div>
     <div class="scratch" id="scratch">
       <canvas id="scratch-art" aria-hidden="true"></canvas>
-      <div class="scratch-under"><b>Track bills where you scroll.</b><span>New bills in plain English, on 13 topics, every day.</span></div>
+      <div class="scratch-under"><b>Track bills.</b><span>Know what lawmakers did today.</span></div>
       <canvas id="scratch-pad" aria-hidden="true"></canvas>
     </div>
     <div class="scratch-tools"><button class="scr-btn" id="scratch-all" type="button">Reveal it all</button></div>
@@ -630,8 +630,16 @@ function buildJump(d){
     const g=c.createLinearGradient(0,0,w,h);
     ["#ff5f6d","#ffb627","#f9f871","#7cff6b","#4de8ff","#b892ff","#ff7ad9"].forEach((col,i,a)=>g.addColorStop(i/(a.length-1),col));
     c.strokeStyle=g; c.fillStyle=g; c.lineCap="round"; c.lineJoin="round"; c.lineWidth=3;
+    // Place every drawing first (in a fixed order, so both layers agree), skipping any that
+    // would touch the words, the edge or a drawing already placed; then draw this layer's share.
+    const placed=[];
     for(const sh of shapes()){
-      if((!all && !sh.shown) || !clear(sh) || sh.x-sh.r<0 || sh.x+sh.r>w || sh.y-sh.r<0 || sh.y+sh.r>h) continue;
+      if(!clear(sh) || sh.x-sh.r<0 || sh.x+sh.r>w || sh.y-sh.r<0 || sh.y+sh.r>h) continue;
+      if(placed.some(o=>Math.hypot(o.x-sh.x,o.y-sh.y)<o.r+sh.r+4)) continue;
+      placed.push(sh);
+    }
+    for(const sh of placed){
+      if(!all && !sh.shown) continue;
       const {x,y,r}=sh;
       c.beginPath();
       if(sh.k==="star"){ for(let i=0;i<10;i++){ const a=Math.PI/5*i-Math.PI/2, rr=i%2?r*.45:r; c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr);} c.closePath(); c.stroke(); }
