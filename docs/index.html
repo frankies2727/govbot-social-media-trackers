@@ -237,6 +237,7 @@
   .scratch-under b, .scratch-under span { background:var(--rainbow); -webkit-background-clip:text; background-clip:text; color:transparent; width:fit-content; }
   .scratch #scratch-art { z-index:0; pointer-events:none; cursor:auto; }
   .scratch-under b { font-family:var(--gb-font-serif, Georgia, serif); font-size:clamp(24px,4.4vw,38px); line-height:1.1; letter-spacing:-0.01em; }
+  @media (max-width:640px){ .scratch-under { justify-content:flex-start; padding:20px 18px 92px; } }
   .scratch-under span { font-size:15px; font-weight:600; margin-top:6px; }
   .scratch canvas { position:absolute; inset:0; width:100%; height:100%; z-index:2; cursor:crosshair; touch-action:pan-y; }
   .scratch.is-done #scratch-pad { opacity:0; transition:opacity .6s ease; pointer-events:none; }
@@ -608,28 +609,46 @@ function buildJump(d){
   const ctx=cv.getContext("2d");
   let w=0,h=0,drawing=false,last=null,cleared=0;
   const art=$("#scratch-art"), actx=art.getContext("2d");
-  // Rainbow drawings: a few already scratched through the coat, more hidden under it to find.
+  // Rainbow drawings: some already scratched through the coat, more hidden under it to find.
+  // Each is placed by its centre and size; any that would touch the words is left out, so on a
+  // phone (where the words fill the width) the drawings keep to the strip below them.
+  function shapes(){
+    const S=(x,y,r,shown)=>({k:"star",x,y,r,shown}), D=(x,y,shown)=>({k:"dot",x,y,r:3,shown});
+    return [
+      S(w-60,40,18,true), S(w*0.62,h-34,10,true), S(40,h-30,8,true),
+      {k:"planet",x:w-110,y:h-44,r:40,shown:true},
+      {k:"comet",x:w*0.5,y:46,r:28,shown:true},
+      D(w*0.3,18,true), D(w*0.8,h*0.5,true), D(w*0.5,h-14,true), D(24,24,true), D(w*0.7,22,true),
+      S(w*0.74,h*0.32,12), S(w*0.9,h-24,9), S(w*0.36,h-24,7), S(w*0.52,h*0.2,8), S(w*0.2,h-34,9), S(w*0.47,h-30,8),
+      {k:"moon",x:w*0.84,y:h*0.24,r:16}, {k:"spark",x:w*0.66,y:h*0.62,r:24}, {k:"spark",x:w*0.3,y:h-26,r:20},
+      D(w*0.58,h*0.5), D(w*0.92,h*0.6), D(w*0.4,30), D(w*0.12,h*0.45), D(w*0.68,h-12), D(w*0.08,h-10), D(w*0.56,h-12),
+    ];
+  }
+  let words=null;  // the words' box inside the panel, with a margin
+  function clear(sh){ return !words || sh.x+sh.r<words.l || sh.x-sh.r>words.r || sh.y+sh.r<words.t || sh.y-sh.r>words.b; }
   function doodles(c, all){
     const g=c.createLinearGradient(0,0,w,h);
     ["#ff5f6d","#ffb627","#f9f871","#7cff6b","#4de8ff","#b892ff","#ff7ad9"].forEach((col,i,a)=>g.addColorStop(i/(a.length-1),col));
     c.strokeStyle=g; c.fillStyle=g; c.lineCap="round"; c.lineJoin="round"; c.lineWidth=3;
-    const star=(x,y,r)=>{ c.beginPath(); for(let i=0;i<10;i++){ const a=Math.PI/5*i-Math.PI/2, rr=i%2?r*.45:r;
-      c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr);} c.closePath(); c.stroke(); };
-    star(w-60,40,18); star(w*0.62,h-34,10); star(40,h-30,8);
-    c.beginPath(); c.ellipse(w-130,h-48,22,22,0,0,Math.PI*2); c.stroke();
-    c.beginPath(); c.ellipse(w-130,h-48,40,10,-0.35,0,Math.PI*2); c.stroke();
-    c.beginPath(); c.moveTo(w*0.44,26); c.quadraticCurveTo(w*0.5,40,w*0.56,70); c.stroke();
-    for(const [x,y] of [[w*0.3,18],[w*0.8,h*0.5],[w*0.5,h-14],[24,24],[w*0.7,22]]){ c.beginPath(); c.arc(x,y,2.4,0,Math.PI*2); c.fill(); }
-    if(!all) return;
-    star(w*0.74,h*0.32,12); star(w*0.9,h-26,9); star(w*0.36,h-22,7); star(w*0.52,h*0.2,8);
-    c.beginPath(); c.arc(w*0.84,h*0.24,13,0,Math.PI*2); c.stroke();            // a moon
-    c.beginPath(); c.arc(w*0.84+6,h*0.24-4,11,0,Math.PI*2); c.stroke();
-    for(let i=0;i<4;i++){ c.beginPath(); c.moveTo(w*0.66+i*10,h*0.66); c.lineTo(w*0.66+i*10+14,h*0.66-14); c.stroke(); } // sparkle lines
-    for(const [x,y] of [[w*0.58,h*0.5],[w*0.92,h*0.6],[w*0.4,30],[w*0.12,h*0.45],[w*0.68,h-12]]){ c.beginPath(); c.arc(x,y,2.4,0,Math.PI*2); c.fill(); }
+    for(const sh of shapes()){
+      if((!all && !sh.shown) || !clear(sh) || sh.x-sh.r<0 || sh.x+sh.r>w || sh.y-sh.r<0 || sh.y+sh.r>h) continue;
+      const {x,y,r}=sh;
+      c.beginPath();
+      if(sh.k==="star"){ for(let i=0;i<10;i++){ const a=Math.PI/5*i-Math.PI/2, rr=i%2?r*.45:r; c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr);} c.closePath(); c.stroke(); }
+      else if(sh.k==="dot"){ c.arc(x,y,2.4,0,Math.PI*2); c.fill(); }
+      else if(sh.k==="planet"){ c.ellipse(x,y,r*.55,r*.55,0,0,Math.PI*2); c.stroke(); c.beginPath(); c.ellipse(x,y,r,r*.25,-0.35,0,Math.PI*2); c.stroke(); }
+      else if(sh.k==="comet"){ c.moveTo(x-r,y-r*.7); c.quadraticCurveTo(x,y-r*.2,x+r*.4,y+r*.9); c.stroke(); }
+      else if(sh.k==="moon"){ c.arc(x,y,r*.8,0,Math.PI*2); c.stroke(); c.beginPath(); c.arc(x+5,y-4,r*.68,0,Math.PI*2); c.stroke(); }
+      else if(sh.k==="spark"){ for(let i=0;i<4;i++){ c.moveTo(x-r+i*10,y+r*.5); c.lineTo(x-r+i*10+14,y-r*.5); } c.stroke(); }
+    }
   }
   function paper(){
     const r=box.getBoundingClientRect(), dpr=Math.min(devicePixelRatio||1,1.5);
     w=r.width; h=r.height;
+    const u=box.querySelector(".scratch-under");
+    const parts=[...u.children].map(e=>e.getBoundingClientRect());
+    words={l:Math.min(...parts.map(q=>q.left))-r.left-12, r:Math.max(...parts.map(q=>q.right))-r.left+12,
+           t:Math.min(...parts.map(q=>q.top))-r.top-10, b:Math.max(...parts.map(q=>q.bottom))-r.top+10};
     for(const c of [cv,art]){ c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); }
     actx.setTransform(dpr,0,0,dpr,0,0); doodles(actx,true);
     ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -637,6 +656,12 @@ function buildJump(d){
     ctx.fillStyle="#0c0b10"; ctx.fillRect(0,0,w,h);  // the black coat
     ctx.globalCompositeOperation="destination-out"; // everything from here on scratches through it
     doodles(ctx,false);
+    // A head start: a couple of scratches already across the start of the headline.
+    ctx.lineWidth=22; ctx.beginPath();
+    const hl=parts[0], x0=hl.left-r.left, y0=hl.top-r.top, span=Math.min(hl.width*0.45,200), hh=hl.height;
+    ctx.moveTo(x0-4,y0+hh*0.25);
+    for(let i=1;i<=6;i++) ctx.lineTo(x0+span*i/6, y0+hh*(i%2?0.8:0.25));
+    ctx.stroke();
     ctx.lineWidth=26;
   }
   function at(e){ const r=cv.getBoundingClientRect(); return {x:e.clientX-r.left,y:e.clientY-r.top}; }
