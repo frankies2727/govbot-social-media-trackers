@@ -266,20 +266,17 @@
 
   /* Sections: scratch paper with a rainbow scratched edge and a few scratched stars */
   section.scr { position:relative; margin-bottom:18px; scroll-margin-top:140px; border:2px solid transparent; border-radius:18px;
-    background:
-      radial-gradient(circle at 92% 14px, #f9f871 0 1.6px, transparent 2.2px),
-      radial-gradient(circle at 97% 34px, #4de8ff 0 1.2px, transparent 1.8px),
-      radial-gradient(circle at 86% 30px, #ff7ad9 0 1.2px, transparent 1.8px),
-      linear-gradient(var(--surface),var(--surface)) padding-box,
-      var(--rainbow) border-box; }
+    background:linear-gradient(var(--surface),var(--surface)) padding-box, var(--rainbow) border-box; }
+  /* Three scratched star dots in the top-right corner, in a small box of their own: as layers of
+     the section's background they were repainted across the whole (tall) section on every scroll. */
+  section.scr::after { content:""; position:absolute; top:6px; right:10px; width:90px; height:36px; pointer-events:none;
+    background:radial-gradient(circle at 60px 8px, #f9f871 0 1.6px, transparent 2.2px),
+      radial-gradient(circle at 82px 28px, #4de8ff 0 1.2px, transparent 1.8px),
+      radial-gradient(circle at 30px 24px, #ff7ad9 0 1.2px, transparent 1.8px); }
   section.scr h2 { font-size:clamp(19px,2.6vw,24px); text-transform:none; letter-spacing:-0.01em; font-weight:700;
     color:var(--ink); display:flex; align-items:center; gap:10px; margin-bottom:6px; }
   /* Dark theme: real scratch paper, the heading scratched in rainbow */
-  :root[data-theme="dark"] section.scr { background:
-      radial-gradient(circle at 92% 14px, #f9f871 0 1.6px, transparent 2.2px),
-      radial-gradient(circle at 97% 34px, #4de8ff 0 1.2px, transparent 1.8px),
-      radial-gradient(circle at 86% 30px, #ff7ad9 0 1.2px, transparent 1.8px),
-      linear-gradient(var(--scr-paper),var(--scr-paper)) padding-box, var(--rainbow) border-box; }
+  :root[data-theme="dark"] section.scr { background:linear-gradient(var(--scr-paper),var(--scr-paper)) padding-box, var(--rainbow) border-box; }
   :root[data-theme="dark"] section.scr h2 { background:var(--rainbow); -webkit-background-clip:text; background-clip:text; color:transparent; }
   :root[data-theme="dark"] .bpost, :root[data-theme="dark"] .fcard { background:var(--scr-paper-2); }
   /* A post "scratches through" to the rainbow when you point at it */
@@ -309,17 +306,12 @@
   /* ==== Glass topic picker: a floating frosted panel to the left of each section's posts ==== */
   .sec-grid { position:relative; display:grid; grid-template-columns:228px minmax(0,1fr); gap:20px; align-items:start; }
   .sec-main { min-width:0; }
-  /* Soft colour blooms behind the panel, so the frosted glass has something to blur. */
-  .glass-glow { position:absolute; left:-30px; top:-10px; width:300px; height:420px; pointer-events:none; z-index:0;
-    background:radial-gradient(closest-side at 30% 25%, rgba(255,95,109,.55), transparent),
-      radial-gradient(closest-side at 75% 55%, rgba(77,232,255,.45), transparent),
-      radial-gradient(closest-side at 35% 85%, rgba(184,146,255,.5), transparent); filter:blur(6px); }
   .glass-topics { position:sticky; top:150px; z-index:1; max-height:calc(100vh - 170px); overflow:auto;
     padding:14px 10px 10px; border-radius:22px;
     background:linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.04));
     border:1px solid rgba(255,255,255,.28); border-top-color:rgba(255,255,255,.5); border-left-color:rgba(255,255,255,.4);
     box-shadow:0 20px 50px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.06);
-    -webkit-backdrop-filter:blur(22px) saturate(180%); backdrop-filter:blur(22px) saturate(180%); scrollbar-width:thin; }
+    scrollbar-width:thin; }  /* no backdrop blur: it re-rendered on every scroll frame */
   .gt-h { display:flex; justify-content:space-between; align-items:baseline; padding:0 8px 8px;
     font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--ink); }
   .gt-n { font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink-2); }
@@ -343,7 +335,6 @@
   /* Light theme: the same glass, tinted for a light page */
   :root[data-theme="light"] .glass-topics { background:linear-gradient(145deg, rgba(255,255,255,.75), rgba(255,255,255,.35));
     border-color:rgba(255,255,255,.9); box-shadow:0 20px 50px rgba(30,40,90,.18), inset 0 1px 0 #fff; }
-  :root[data-theme="light"] .glass-glow { opacity:.75; }
   :root[data-theme="light"] .gt-item:hover { background:rgba(255,255,255,.6); border-color:rgba(0,0,0,.08); }
   :root[data-theme="light"] .gt-item[aria-checked="true"] { background:rgba(255,255,255,.9); border-color:rgba(0,0,0,.12); box-shadow:0 6px 16px rgba(30,40,90,.15); }
   :root[data-theme="light"] .gt-box { border-color:rgba(20,18,26,.45); background:rgba(255,255,255,.6); }
@@ -353,7 +344,6 @@
   @media (max-width:860px){
     .sec-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
     .glass-topics, .gt-row, .gt-list { min-width:0; }
-    .glass-glow { width:100%; height:120px; left:0; }
     .glass-topics { position:relative; top:auto; max-height:none; overflow:visible; padding:10px; border-radius:18px; }
     .gt-h { padding:0 4px 8px; }
     .glass-topics .gt-row { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
@@ -768,7 +758,7 @@ function setupBluesky(d){
     onCsv:()=>bskyCSV(bskyFiltered()),
   });
   $("#bsky-filters").appendChild(bskyBar.el);
-  sectionGrid($("#bluesky"), bskyBar.panel, [$("#bsky-filters"), $("#bsky-feed"), $("#bsky-cap")]);
+  sectionGrid($("#bluesky"), bskyBar.panel, [$("#bsky-filters"), $("#bsky-feed"), $("#bsky-cap")], accts.length);
   loadBsky();  // default: all accounts
 }
 function rkeyOf(uri){ return (uri||"").split("/").pop(); }
@@ -990,9 +980,10 @@ function filterBar({topicLabel="Topics", topics, states, onChange, onCsv}){
   return {el:bar, panel, st, count, matches, setStates:fillStates};
 }
 // A section's body: the glass topic panel on the left, its filters and posts on the right.
-function sectionGrid(sec, panel, parts){
+function sectionGrid(sec, panel, parts, topicCount){
+  if(topicCount<2){ parts.forEach(n=>sec.appendChild(n)); return; }  // one topic (X): nothing to pick
   const grid=el("div",{class:"sec-grid"}), main=el("div",{class:"sec-main"});
-  grid.append(el("div",{class:"glass-glow","aria-hidden":"true"}), panel, main);
+  grid.append(panel, main);
   parts.forEach(n=>main.appendChild(n));
   sec.appendChild(grid);
 }
@@ -1094,7 +1085,7 @@ function buildSection(p){
   });
   const feed=el("div",{class:"feed"}), cap=el("div",{class:"rowcap"});
   sec.append(bar.el, feed, cap);
-  sectionGrid(sec, bar.panel, [bar.el, feed, cap]);
+  sectionGrid(sec, bar.panel, [bar.el, feed, cap], topics.length);
 
   function current(){ return all.filter(bar.matches); }
   function draw(){

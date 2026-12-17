@@ -35,7 +35,8 @@ only that section:
 
 - **Search** — bill, state, keyword or post text (several words must all match).
 - **Topics** — a floating frosted-glass panel to the left of the posts (a swipeable
-  strip above them on phones): tick any number of topics, or "All topics". On Bluesky
+  strip above them on phones): tick any number of topics, or "All topics". A section
+  that only covers one topic (X) has no panel. On Bluesky
   each topic is its own account, so ticking topics loads those accounts' posts live.
 - **State** — narrow to a single legislature.
 - **Posted** — when the bot posted it: any time, last week, last 2 weeks, last 30
