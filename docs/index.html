@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- The page draws its own light and dark themes. Saying so keeps browser "force dark" modes and
+     dark-mode extensions from repainting the light theme dark; the theme script below narrows it
+     to the theme on show, which also colours the browser's own scrollbars, date pickers and lists. -->
+<meta name="color-scheme" content="dark light">
 <title>Social Media Posts Dashboard</title>
 <meta name="description" content="Every post the Govbot social media trackers have made: new bills in plain English on 13 topics, posted to Bluesky, X, Threads and Instagram.">
 <link rel="canonical" href="https://socialmediatracker.getgovbot.org/">
@@ -30,6 +34,7 @@
     var t = "dark";
     try { if (localStorage.getItem("site-theme") === "light") t = "light"; } catch (e) {}
     document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.style.colorScheme = t;
   })();
 </script>
 <style>
@@ -85,7 +90,7 @@
   .chip .dot { width:9px; height:9px; border-radius:3px; }
   select.inp, input.inp { -webkit-appearance:none; appearance:none; font-family:var(--sans);
     background:var(--surface-2); color:var(--ink); border:1px solid var(--border);
-    border-radius:9px; padding:8px 12px; font-size:13.5px; min-width:120px; color-scheme:dark; }
+    border-radius:9px; padding:8px 12px; font-size:13.5px; min-width:120px; }
   select.inp { padding-right:28px;
     background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6'><path d='M0 0l5 6 5-6z' fill='%23898781'/></svg>");
     background-repeat:no-repeat; background-position:right 10px center; }
@@ -980,6 +985,7 @@ function downloadCSV(p, recs){
     try { if (localStorage.getItem(KEY) === "light") cur = "light"; localStorage.removeItem("govbot-theme"); } catch (e) {}
     function apply() {
       root.setAttribute("data-theme", cur);
+      root.style.colorScheme = cur;
       if (!btn) return;
       var dark = cur === "dark";
       btn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
