@@ -30,18 +30,18 @@ at the bottom adds the next ones, so no section scrolls on forever.
 
 ## Filtering
 
-Each platform section has **its own** filter bar (so filtering one section leaves
-the others alone):
+Every platform section, Bluesky included, has the same filter bar, which filters
+only that section:
 
-- **Topic** — pick one of the subject areas (hidden when the section only has one).
+- **Search** — bill, state, keyword or post text (several words must all match).
+- **Topic** — one of the subject areas. On Bluesky each topic is its own account, so
+  picking one loads that account's latest 40 posts live.
 - **State** — narrow to a single legislature.
-- **Date** — set a start and/or end post day.
-- **⬇ CSV** — download that section's filtered posts as a spreadsheet.
-- **Reset** — clear that section's filters.
-
-The Bluesky section has its own controls too: the account list on the left and a
-state/bill-code search box. Platforms are detected automatically from the repo, so
-any platform the bot starts posting to shows up as its own section — no edits needed.
+- **Posted** — when the bot posted it: any time, last week, last 2 weeks, last 30
+  days, last 3 months, or a custom from/to range.
+- **Bill action** — the date of the legislative action the post is about, with the
+  same choices.
+- **Reset** and **⬇ CSV** (that section's filtered posts as a spreadsheet).
 
 ## Bluesky posts (live)
 

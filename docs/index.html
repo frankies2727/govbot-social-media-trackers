@@ -151,27 +151,6 @@
   .rowcap { color:var(--muted); font-size:12.5px; margin-top:12px; }
 
   /* ---- Bluesky live feed ---- */
-  .bsky { display:grid; grid-template-columns:270px 1fr; gap:16px; }
-  @media (max-width:760px){ .bsky { grid-template-columns:1fr; } }
-  .bsky-side { border:1px solid var(--border); border-radius:12px; background:var(--surface-2); overflow:hidden; align-self:start; }
-  .bsky-side-h { color:var(--muted); font-size:11.5px; text-transform:uppercase; letter-spacing:0.05em; padding:12px 14px 8px; }
-  .bsky-accts { max-height:440px; overflow-y:auto; }
-  @media (max-width:760px){ .bsky-accts { max-height:220px; } }
-  .acct { display:flex; flex-direction:column; gap:2px; padding:11px 14px; cursor:pointer; border-top:1px solid var(--grid); }
-  .acct:hover { background:var(--gb-hover); }
-  .acct[aria-selected="true"] { background:color-mix(in srgb, var(--gb-text) 9%, transparent); box-shadow:inset 0 0 0 2px var(--acct-color,#3987e5); }
-  .acct .an { font-size:13.5px; font-weight:600; color:var(--ink); display:flex; align-items:center; gap:7px; }
-  .acct .ah { font-size:12px; color:var(--muted); }
-  .bsky-main { min-width:0; }
-  .bsky-toolbar { display:flex; align-items:center; gap:12px; margin-bottom:12px; flex-wrap:wrap; }
-  .bsky-toolbar input { flex:1; min-width:180px; }
-  #bsky-search { border:1.5px solid #4c9aef; border-radius:9px;
-    padding-left:36px;
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234c9aef' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='7'/><line x1='21' y1='21' x2='16.65' y2='16.65'/></svg>");
-    background-repeat:no-repeat; background-position:left 12px center; }
-  #bsky-search:focus { outline:none; border-color:#7ab6f5;
-    box-shadow:0 0 0 3px rgba(76,154,239,0.25); }
-  .bsky-status { color:var(--muted); font-size:12.5px; white-space:nowrap; }
   .bsky-feed { display:flex; flex-direction:column; gap:14px; max-height:min(480px,62vh); overflow-y:auto; padding-right:4px; }
   .bpost { border:1px solid var(--border); border-radius:12px; background:var(--surface-2); padding:14px 16px; }
   /* A posted bill is a 2-post thread: the main post (post 1) and its self-reply
@@ -207,13 +186,16 @@
   .sfgroup { display:flex; flex-direction:column; gap:6px; }
   .sflabel { color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:0.05em; }
   .sfilters .inp { min-width:130px; }
+  .sfilters .dpick { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+  .sfilters .dpick .dates[hidden] { display:none; }
+  .sfilters .dpick .dates .inp { min-width:0; width:142px; }
   .scount { color:var(--muted); font-size:12.5px; margin-left:auto; align-self:center; font-variant-numeric:tabular-nums; }
 
   /* ---- post feed ---- */
   .feed { display:flex; flex-direction:column; gap:12px; max-height:min(480px,62vh); overflow-y:auto; padding-right:6px; }
-  .feed::-webkit-scrollbar, .bsky-feed::-webkit-scrollbar, .bsky-accts::-webkit-scrollbar { width:10px; }
-  .feed::-webkit-scrollbar-thumb, .bsky-feed::-webkit-scrollbar-thumb, .bsky-accts::-webkit-scrollbar-thumb { background:var(--gb-border-strong); border-radius:6px; }
-  .feed::-webkit-scrollbar-track, .bsky-feed::-webkit-scrollbar-track, .bsky-accts::-webkit-scrollbar-track { background:transparent; }
+  .feed::-webkit-scrollbar, .bsky-feed::-webkit-scrollbar { width:10px; }
+  .feed::-webkit-scrollbar-thumb, .bsky-feed::-webkit-scrollbar-thumb { background:var(--gb-border-strong); border-radius:6px; }
+  .feed::-webkit-scrollbar-track, .bsky-feed::-webkit-scrollbar-track { background:transparent; }
   .fcard { border:1px solid var(--border); border-radius:12px; background:var(--surface-2); padding:14px 16px; }
   .fhead { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:4px 10px; margin-bottom:9px; }
   .facct { display:flex; align-items:center; gap:7px; font-size:12.5px; color:var(--ink-2); min-width:0; }
@@ -291,7 +273,6 @@
       var(--rainbow) border-box; }
   section.scr h2 { font-size:clamp(19px,2.6vw,24px); text-transform:none; letter-spacing:-0.01em; font-weight:700;
     color:var(--ink); display:flex; align-items:center; gap:10px; margin-bottom:6px; }
-  section.scr h2::after { content:""; flex:1; height:3px; border-radius:3px; background:var(--rainbow); opacity:.9; max-width:220px; }
   /* Dark theme: real scratch paper, the heading scratched in rainbow */
   :root[data-theme="dark"] section.scr { background:
       radial-gradient(circle at 92% 14px, #f9f871 0 1.6px, transparent 2.2px),
@@ -299,7 +280,7 @@
       radial-gradient(circle at 86% 30px, #ff7ad9 0 1.2px, transparent 1.8px),
       linear-gradient(var(--scr-paper),var(--scr-paper)) padding-box, var(--rainbow) border-box; }
   :root[data-theme="dark"] section.scr h2 { background:var(--rainbow); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  :root[data-theme="dark"] .bpost, :root[data-theme="dark"] .fcard, :root[data-theme="dark"] .bsky-side { background:var(--scr-paper-2); }
+  :root[data-theme="dark"] .bpost, :root[data-theme="dark"] .fcard { background:var(--scr-paper-2); }
   /* A post "scratches through" to the rainbow when you point at it */
   .bpost, .fcard { border:1.5px solid var(--border); transition:border-color .15s; }
   .bpost:hover, .fcard:hover, .bpost:focus-within, .fcard:focus-within {
@@ -467,19 +448,9 @@
     <nav class="jump" aria-label="Jump to a platform"><div class="jump-row" id="jump-row"><span class="jl">Jump to</span></div></nav>
     <section class="card scr" id="bluesky" aria-labelledby="h-bluesky">
       <h2 id="h-bluesky">Bluesky posts</h2>
-      <div class="bsky">
-        <aside class="bsky-side">
-          <div class="bsky-side-h">Account</div>
-          <div class="bsky-accts" id="bsky-accts"></div>
-        </aside>
-        <div class="bsky-main">
-          <div class="bsky-toolbar">
-            <input class="inp" id="bsky-search" type="search" placeholder="Filter by state or bill code (e.g. CA, SB2195)…" />
-            <span class="bsky-status" id="bsky-status"></span>
-          </div>
-          <div class="bsky-feed" id="bsky-feed"></div>
-        </div>
-      </div>
+      <div id="bsky-filters"></div>
+      <div class="bsky-feed" id="bsky-feed"></div>
+      <div class="rowcap" id="bsky-cap"></div>
     </section>
 
     <!-- One feed section per non-Bluesky platform (Threads, X, Instagram),
@@ -694,32 +665,22 @@ function buildJump(d){
 /* ---------- live Bluesky feed (public API, no auth) ---------- */
 const BSKY_API = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed";
 const bskyCache = new Map();        // handle -> posts[]
-let bskyAccount = "all", bskySearch = "", bskyShown = PAGE;
+let bskyAccount = "all", bskyShown = PAGE, bskyBar = null;
 function setupBluesky(d){
   const accts = d.bluesky || [];
-  const host = $("#bsky-accts");
-  const mk = (label, handle, color, emoji, sub)=>{
-    const a = el("div",{class:"acct", role:"button", tabindex:"0", "data-h":handle,
-      "aria-selected": handle===bskyAccount ? "true":"false"});
-    if(color) a.style.setProperty("--acct-color", color);
-    a.innerHTML = `<span class="an">${emoji?`<span>${esc(emoji)}</span>`:""}${esc(label)}</span>`+
-                  (sub?`<span class="ah">${esc(sub)}</span>`:"");
-    a.addEventListener("click",()=>selectAcct(handle));
-    a.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" ") selectAcct(handle); });
-    return a;
-  };
-  host.appendChild(mk("All accounts","all","#4c9aef","🛰️",`${accts.length} govbot feeds`));
-  accts.forEach(a=>host.appendChild(mk(a.name,a.handle,a.color,a.emoji,a.handle)));
-
-  const search=$("#bsky-search");
-  search.addEventListener("input",()=>{ bskySearch=search.value.trim().toLowerCase(); bskyShown=PAGE; renderBsky(); });
-
+  // The Topic filter is the account: each Bluesky account posts one topic.
+  bskyBar = filterBar({
+    topicLabel:"Topic",
+    topics:[{value:"all",label:`All topics (${accts.length} accounts)`}].concat(accts.map(a=>({value:a.handle,label:`${a.emoji||""} ${a.name}`.trim()}))),
+    states:[],
+    onChange:(what)=>{
+      if(what==="topic"){ bskyAccount=bskyBar.st.topic; bskyShown=PAGE; loadBsky(); return; }
+      bskyShown=PAGE; renderBsky();
+    },
+    onCsv:()=>bskyCSV(bskyFiltered()),
+  });
+  $("#bsky-filters").appendChild(bskyBar.el);
   loadBsky();  // default: all accounts
-}
-function selectAcct(handle){
-  bskyAccount=handle; bskyShown=PAGE;
-  [...$("#bsky-accts").children].forEach(c=>c.setAttribute("aria-selected", c.dataset.h===handle?"true":"false"));
-  loadBsky();
 }
 function rkeyOf(uri){ return (uri||"").split("/").pop(); }
 function bskyPostLink(handle, uri){ return `https://bsky.app/profile/${handle}/post/${rkeyOf(uri)}`; }
@@ -748,9 +709,9 @@ async function fetchAuthor(handle, limit){
   return posts;
 }
 async function loadBsky(){
-  const status=$("#bsky-status"), feed=$("#bsky-feed");
+  const feed=$("#bsky-feed");
   const accts = DATA.bluesky||[];
-  status.innerHTML = `<span class="spinner"></span>Loading live from Bluesky…`;
+  bskyBar.count.innerHTML = `<span class="spinner"></span>Loading live from Bluesky…`;
   feed.innerHTML = "";
   try{
     let posts;
@@ -763,13 +724,37 @@ async function loadBsky(){
       posts = await fetchAuthor(bskyAccount, 40);
     }
     BSKY_POSTS = posts;
+    BSKY_THREADS = threadPosts(posts).map(bskyRecord);
+    bskyBar.setStates([...new Set(BSKY_THREADS.map(t=>t.state).filter(Boolean))].sort());
     renderBsky();
   }catch(e){
-    status.textContent="";
+    bskyBar.count.textContent="";
     feed.innerHTML = `<div class="bsky-msg">Couldn't reach Bluesky right now. It's a live feed — try again in a moment.</div>`;
   }
 }
-let BSKY_POSTS = [];
+let BSKY_POSTS = [], BSKY_THREADS = [];
+// What the filters need from a thread (main post + its reply): the text, the state and
+// bill code ("🔑 IL SB3530 — …"), the day it was posted (Chicago time) and the bill
+// action's date, which the reply states as "Dec. 4, 2026: …".
+const MON = {jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,sept:9,oct:10,nov:11,dec:12};
+function bskyRecord(t){
+  const text=[t.root.text].concat(t.replies.map(r=>r.text)).join("\n");
+  const m=/(?:^|\s)([A-Z]{2})\s+([A-Z]{1,5}\s?\d{1,6}[A-Z]?)\s+—/.exec(t.root.text)||[];
+  const a=/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2}),\s+(\d{4}):/.exec(text);
+  const actionDay=a?`${a[3]}-${String(MON[a[1].toLowerCase()]).padStart(2,"0")}-${a[2].padStart(2,"0")}`:"";
+  const acct=(DATA.bluesky||[]).find(x=>x.handle===t.root.handle);
+  return {...t, hay:text.toLowerCase(), state:m[1]||"", bill:m[2]||"", topic:t.root.handle,
+    topicName:acct?acct.name:t.root.author, postedDay:chicagoDay(t.root.createdAt), actionDay};
+}
+function chicagoDay(iso){
+  const d=iso?new Date(iso):null; if(!d||isNaN(d)) return "";
+  return (chicagoDay.f ||= new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"})).format(d);
+}
+function bskyFiltered(){ return BSKY_THREADS.filter(r=>bskyBar.matches(r)); }
+function bskyCSV(recs){
+  downloadRows("bluesky-posts.csv",["posted_at","action_date","state","bill","topic","post_url","text"],
+    recs.map(r=>[r.root.createdAt, r.actionDay, r.state, r.bill, r.topicName, r.root.link, r.root.text.split("\n")[0]]));
+}
 function fmtStamp(iso){
   const d = iso ? new Date(iso) : null;
   if(!d || isNaN(d)) return "";
@@ -818,18 +803,13 @@ function bpostCardHTML(p, isReply){
     `</div>`;
 }
 function renderBsky(){
-  const feed=$("#bsky-feed"), status=$("#bsky-status");
-  let threads=threadPosts(BSKY_POSTS);
-  // Search matches at the THREAD level: a hit on either the main post or its
-  // reply keeps the whole thread, so a paired post is never split by filtering.
-  if(bskySearch) threads=threads.filter(t=>
-    t.root.text.toLowerCase().includes(bskySearch) ||
-    t.replies.some(r=>r.text.toLowerCase().includes(bskySearch)));
+  const feed=$("#bsky-feed"), cap=$("#bsky-cap");
+  const threads=bskyFiltered();
   const shown=threads.slice(0,bskyShown);
-  const totalPosts=threads.reduce((n,t)=>n+1+t.replies.length,0);
-  status.textContent = `${totalPosts} post${totalPosts===1?"":"s"}${bskySearch?" match":""}`;
+  bskyBar.count.textContent = `${fmt(threads.length)} of ${fmt(BSKY_THREADS.length)}`;
+  cap.textContent = threads.length ? `Showing ${fmt(shown.length)} of ${fmt(threads.length)}${threads.length<BSKY_THREADS.length?" matching":""}.` : "";
   feed.innerHTML="";
-  if(!shown.length){ feed.innerHTML=`<div class="bsky-msg">No posts${bskySearch?" match that filter":""}.</div>`; return; }
+  if(!shown.length){ feed.innerHTML=`<div class="bsky-msg">No posts match these filters.</div>`; return; }
   shown.forEach(t=>{
     const wrap=el("div",{class:"bthread"});
     const main=el("div",{class:"bpost"}); main.innerHTML=bpostCardHTML(t.root,false);
@@ -841,6 +821,74 @@ function renderBsky(){
     feed.appendChild(wrap);
   });
   if(threads.length>bskyShown) feed.appendChild(moreButton(Math.min(PAGE,threads.length-bskyShown),()=>{ bskyShown+=PAGE; renderBsky(); }));
+}
+
+/* ---------- the filter bar every section shares ---------- */
+// Search · Topic · State · Posted (the day the bot posted) · Bill action (the date of the
+// legislative action the post is about) · Reset · CSV. Each date has quick ranges and a
+// custom from/to. A record to match: {hay, topic, state, postedDay:"YYYY-MM-DD", actionDay:"YYYY-MM-DD"}.
+const RANGES=[["any","Any time"],["7","Last week"],["14","Last 2 weeks"],["30","Last 30 days"],["90","Last 3 months"],["custom","Custom range…"]];
+function dayISO(d){ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
+function filterBar({topicLabel="Topic", topics, states, onChange, onCsv}){
+  const st={q:"", topic:"all", state:"all", posted:{r:"any",from:"",to:""}, action:{r:"any",from:"",to:""}};
+  const bar=el("div",{class:"sfilters"});
+  const searchI=el("input",{class:"inp",type:"search",placeholder:"Search bill, state, keyword, or post text…","aria-label":"Search posts"});
+  searchI.style.minWidth="240px";
+  const topicSel=el("select",{class:"inp","aria-label":topicLabel});
+  topics.forEach(t=>topicSel.appendChild(el("option",{value:t.value},esc(t.label))));
+  const stateSel=el("select",{class:"inp","aria-label":"State"});
+  function fillStates(list){
+    const keep=stateSel.value||"all"; stateSel.innerHTML="";
+    stateSel.appendChild(el("option",{value:"all"},"All states"));
+    list.forEach(x=>stateSel.appendChild(el("option",{value:x},esc(x))));
+    stateSel.value=list.includes(keep)?keep:"all"; st.state=stateSel.value;
+  }
+  fillStates(states);
+  function datePick(key,label){
+    const sel=el("select",{class:"inp","aria-label":label});
+    RANGES.forEach(([v,t])=>sel.appendChild(el("option",{value:v},t)));
+    const from=el("input",{class:"inp",type:"date","aria-label":`${label} from`}), to=el("input",{class:"inp",type:"date","aria-label":`${label} to`});
+    const range=el("div",{class:"dates"}); range.append(from, el("span",{},"to"), to); range.hidden=true;
+    const box=el("div",{class:"dpick"}); box.append(sel, range);
+    sel.onchange=()=>{ st[key].r=sel.value; range.hidden=sel.value!=="custom"; onChange(key); };
+    from.onchange=()=>{ st[key].from=from.value; onChange(key); };
+    to.onchange=()=>{ st[key].to=to.value; onChange(key); };
+    return {box, reset(){ sel.value="any"; from.value=to.value=""; range.hidden=true; st[key]={r:"any",from:"",to:""}; }};
+  }
+  const posted=datePick("posted","Posted"), action=datePick("action","Bill action");
+  const resetB=el("button",{class:"btn",type:"button"},"Reset"), csvB=el("button",{class:"btn",type:"button"},"⬇ CSV");
+  const count=el("span",{class:"scount"});
+  bar.append(fgrp("Search",searchI));
+  bar.append(fgrp(topicLabel,topicSel), fgrp("State",stateSel), fgrp("Posted",posted.box), fgrp("Bill action",action.box), resetB, csvB, count);
+  searchI.oninput=()=>{ st.q=searchI.value; onChange("q"); };
+  topicSel.onchange=()=>{ st.topic=topicSel.value; onChange("topic"); };
+  stateSel.onchange=()=>{ st.state=stateSel.value; onChange("state"); };
+  resetB.onclick=()=>{
+    const topicWas=st.topic;
+    searchI.value=""; st.q=""; topicSel.value="all"; st.topic="all"; stateSel.value="all"; st.state="all";
+    posted.reset(); action.reset(); onChange(topicWas!=="all"?"topic":"reset");
+  };
+  csvB.onclick=onCsv;
+  function inRange(day,f){
+    if(f.r==="any") return true;
+    if(!day) return false;
+    if(f.r==="custom") return (!f.from||day>=f.from) && (!f.to||day<=f.to);
+    const d=new Date(); d.setDate(d.getDate()-Number(f.r)); return day>=dayISO(d);
+  }
+  function matches(r){
+    // Space-separated terms are AND-ed ("CA housing" needs both).
+    const terms=st.q.toLowerCase().split(/\s+/).filter(Boolean);
+    return (st.topic==="all"||r.topic===st.topic) && (st.state==="all"||r.state===st.state) &&
+      inRange(r.postedDay,st.posted) && inRange(r.actionDay,st.action) &&
+      (!terms.length||terms.every(t=>r.hay.includes(t)));
+  }
+  return {el:bar, st, count, matches, setStates:fillStates};
+}
+function downloadRows(name, head, rows){
+  const esc2=v=>{ let x=String(v??""); if(/^[=+\-@]/.test(x)) x="'"+x; return `"${x.replace(/"/g,'""')}"`; };
+  const lines=[head.join(",")].concat(rows.map(r=>r.map(esc2).join(",")));
+  const a=el("a",{href:URL.createObjectURL(new Blob(["\ufeff"+lines.join("\r\n")],{type:"text/csv"})),download:name});
+  document.body.appendChild(a); a.click(); a.remove();
 }
 
 function apply(){
@@ -915,61 +963,28 @@ function recHaystack(r){
 }
 function buildSection(p){
   const all=(DATA.feed||[]).filter(r=>r.platform===p.key);
-  all.forEach(recHaystack);
-  // Order by POSTED date, newest first, matching the "Posted:" date on each card.
-  // (The date-range filter below still slices by the bill's action date.)
-  all.sort((a,b)=>((b.posted_date||b.date)||"").localeCompare((a.posted_date||a.date)||""));
-  const st={q:"", topic:"all", state:"all", from:"", to:""};
+  all.forEach(r=>{ r.hay=recHaystack(r); r.postedDay=r.posted_date||r.date; r.actionDay=r.date; });
+  // Newest post first, matching the "Posted:" date on each card.
+  all.sort((a,b)=>(b.postedDay||"").localeCompare(a.postedDay||""));
   let shown=PAGE;
 
   const id=sectionId(p.key);
   const sec=el("section",{class:"card scr",id,"aria-labelledby":`h-${id}`});
   sec.appendChild(el("h2",{id:`h-${id}`},`${esc(p.name)} posts`));
 
-  // --- this section's own filters (topic / state / date only for this platform) ---
   const topics=[...new Set(all.map(r=>r.topic))].map(k=>T[k]||{key:k,name:k,emoji:"📄"}).sort((a,b)=>a.name.localeCompare(b.name));
-  const states=[...new Set(all.map(r=>r.state))].sort();
-  // Date filter runs on the bill's ACTION date (r.date) — the legislative
-  // event the card is about — not the day the bot happened to post it.
-  const dates=all.map(r=>r.date).filter(Boolean).sort();
-
-  const topicSel=el("select",{class:"inp"});
-  topicSel.appendChild(el("option",{value:"all"},"All topics"));
-  topics.forEach(t=>topicSel.appendChild(el("option",{value:t.key},`${t.emoji} ${t.name}`)));
-  const stateSel=el("select",{class:"inp"});
-  stateSel.appendChild(el("option",{value:"all"},"All states"));
-  states.forEach(s=>stateSel.appendChild(el("option",{value:s},s)));
-  const fromI=el("input",{class:"inp",type:"date"}), toI=el("input",{class:"inp",type:"date"});
-  if(dates.length){ fromI.min=toI.min=dates[0]; fromI.max=toI.max=dates[dates.length-1]; }
-  const searchI=el("input",{class:"inp",type:"search",
-    placeholder:"Search bill, state, keyword, or post text…"});
-  searchI.style.minWidth="240px";
-  const resetB=el("button",{class:"btn"},"Reset"), csvB=el("button",{class:"btn"},"⬇ CSV");
-  const dateWrap=el("div",{class:"dates"}); dateWrap.append(fromI, el("span",{},"to"), toI);
-
-  const bar=el("div",{class:"sfilters"});
-  bar.appendChild(fgrp("Search",searchI));
-  if(topics.length>1) bar.appendChild(fgrp("Topic",topicSel));
-  bar.appendChild(fgrp("State",stateSel));
-  bar.appendChild(fgrp("Date",dateWrap));
-  bar.appendChild(resetB); bar.appendChild(csvB);
-  const count=el("span",{class:"scount"}); bar.appendChild(count);
-  sec.appendChild(bar);
-
+  const bar=filterBar({
+    topics:[{value:"all",label:"All topics"}].concat(topics.map(t=>({value:t.key,label:`${t.emoji} ${t.name}`}))),
+    states:[...new Set(all.map(r=>r.state).filter(Boolean))].sort(),
+    onChange:()=>{ shown=PAGE; draw(); },
+    onCsv:()=>downloadRows(`${id}-posts.csv`,["post_day","action_date","state","bill","topic","action","post_url","bill_link"],
+      current().map(r=>[r.postedDay, r.date, r.state, r.bill, (T[r.topic]?.name||r.topic), r.action, r.post_url||"", r.link||""])),
+  });
+  sec.appendChild(bar.el);
   const feed=el("div",{class:"feed"}), cap=el("div",{class:"rowcap"});
   sec.appendChild(feed); sec.appendChild(cap);
 
-  function current(){
-    // Space-separated terms are AND-ed, so "CA housing" matches posts that
-    // mention both. Each term is a plain substring match over recHaystack().
-    const terms=st.q.toLowerCase().split(/\s+/).filter(Boolean);
-    return all.filter(r=>
-      (st.topic==="all"||r.topic===st.topic) &&
-      (st.state==="all"||r.state===st.state) &&
-      (!st.from||(r.date&&r.date>=st.from)) &&
-      (!st.to  ||(r.date&&r.date<=st.to)) &&
-      (!terms.length||terms.every(t=>r._hay.includes(t))));
-  }
+  function current(){ return all.filter(bar.matches); }
   function draw(){
     const items=current();
     feed.innerHTML="";
@@ -977,29 +992,10 @@ function buildSection(p){
     else items.slice(0,shown).forEach(r=>{ const c=el("div",{class:"fcard"}); c.innerHTML=feedCardHTML(r); feed.appendChild(c); });
     if(items.length>shown) feed.appendChild(moreButton(Math.min(PAGE,items.length-shown),()=>{ shown+=PAGE; draw(); }));
     cap.textContent = `Showing ${fmt(Math.min(shown,items.length))} of ${fmt(items.length)}${items.length<all.length?" matching":""}.`;
-    count.textContent = `${fmt(items.length)} of ${fmt(all.length)}`;
+    bar.count.textContent = `${fmt(items.length)} of ${fmt(all.length)}`;
   }
-  searchI.oninput=()=>{ st.q=searchI.value; shown=PAGE; draw(); };
-  topicSel.onchange=()=>{ st.topic=topicSel.value; shown=PAGE; draw(); };
-  stateSel.onchange=()=>{ st.state=stateSel.value; shown=PAGE; draw(); };
-  fromI.onchange=()=>{ st.from=fromI.value; shown=PAGE; draw(); };
-  toI.onchange=()=>{ st.to=toI.value; shown=PAGE; draw(); };
-  resetB.onclick=()=>{ st.q=""; st.topic="all"; st.state="all"; st.from=""; st.to="";
-    searchI.value=""; topicSel.value="all"; stateSel.value="all"; fromI.value=""; toI.value=""; shown=PAGE; draw(); };
-  csvB.onclick=()=>downloadCSV(p, current());
   draw();
   return sec;
-}
-
-function downloadCSV(p, recs){
-  const head=["post_day","action_date","state","bill","topic","action","post_url","bill_link"];
-  const esc2=v=>`"${String(v??"").replace(/"/g,'""')}"`;
-  const lines=[head.join(",")].concat(recs.map(r=>
-    [r.posted_date||r.date, r.date, r.state, r.bill, (T[r.topic]?.name||r.topic),
-     r.action, r.post_url||"", r.link||""].map(esc2).join(",")));
-  const blob=new Blob([lines.join("\n")],{type:"text/csv"});
-  const a=el("a",{href:URL.createObjectURL(blob),download:`${platformShort(p.key).toLowerCase().replace(/[^a-z0-9]+/g,"-")}-posts.csv`});
-  document.body.appendChild(a); a.click(); a.remove();
 }
 
 </script>
