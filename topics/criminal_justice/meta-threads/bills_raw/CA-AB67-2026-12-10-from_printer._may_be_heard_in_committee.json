@@ -1,0 +1,42 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law requires every videogame retailer to post a sign, within the retail establishment in a prominent area, providing information to consumers about a videogame rating system or notifying consumers that a rating system is available to aid in the selection of a game and to make available to consumers, upon request, information that explains the videogame rating system.\n\nExisting law, subject to certain exceptions, prohibits a seller of a digital good, including a digital application or game, from advertising or offering for sale a digital good to a purchaser with the terms \"buy,\" \"purchase,\" or any other term that a reasonable person would understand to confer an unrestricted ownership interest in the digital good, or alongside an option for a time-limited rental, unless the seller receives at the time of each transaction an affirmative acknowledgment from the purchaser, or the seller provides to the consumer before executing each transaction a clear and conspicuous statement, as specified. Existing law defines \"digital application or game\" to mean any application or game that a person accesses and manipulates using a specialized electronic gaming device, computer, mobile device, tablet, or other device with a display screen, including any add-ons or additional content for that application or game.\n\nThis bill, with regard to digital games first available for purchase or rereleased for purchase on or after January 1, 2028, and subject to certain exceptions, would require a digital game operator to communicate specified information to purchasers and prospective purchasers of a digital game 60 days before the operator ceases to provide services necessary for the ordinary use of the game. The bill would, beginning on the date an operator ceases to provide services necessary for the ordinary use of the game, require the operator to provide the purchaser with, among other things, an alternate version of, a patch or update to, or a refund for, the game, as provided, and prohibit the operator from selling, leasing, or otherwise distributing a version of the game that cannot be used by a purchaser independent of services controlled by the operator. The bill would authorize the Attorney General or a district attorney to bring a civil action for a violation of these provisions.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB67",
+    "legislative_session": "20272028",
+    "subject": [
+      "Digitalgames",
+      "ordinaryuse"
+    ],
+    "title": "Digital games: ordinary use."
+  },
+  "id": "AB67",
+  "log": {
+    "action": {
+      "description": "From printer. May be heard in committee January 9.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-10",
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB67"
+        }
+      ]
+    },
+    "bill_id": "AB67"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB67/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB67/action_logs.jsonl#20261210T000000Z_from_printer_may_be_heard_in_committee_january_9"
+  },
+  "timestamp": "20261210T000000Z",
+  "posted_text": "⚖️ Criminal Justice & Policing\nCA AB67 — Games Could Be Shut Off With No Refund\n\nCalifornia could allow the Attorney General or a District Attorney to sue a digital game company if they stop supporting a game after selling it. Starting January 1, 2028, companies would have to tell players 60 days before they stop supporting a game, and then they’d have to offer a refund, a patch, or an alternate version of the game if they shut it down. ...\n...",
+  "posted_link": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB67",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhEfBXQkfD7"
+}

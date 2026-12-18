@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SJR 0006",
+    "legislative_session": "115",
+    "subject": [
+      "Memorials",
+      "Recognition"
+    ],
+    "title": "Memorials, Recognition - Stratford Stem Magnet School -"
+  },
+  "id": "SJR 0006",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-16",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SJR0006&ga=115"
+        }
+      ]
+    },
+    "bill_id": "SJR 0006"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/SJR0006/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/SJR0006/action_logs.jsonl#20261216T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261216T000000Z",
+  "posted_text": "🏫 Education\nTN SJR 0006 — Tennessee Honors Stratford STEM Magnet School\n\nThe state legislature is formally congratulating Stratford STEM Magnet School in Nashville for receiving the Governor’s Civics Seal. This award recognizes the school’s commitment to high-quality civics education, which includes teaching students about American history, government, and civic engagement. ...\n...",
+  "posted_link": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SJR0006&GA=115",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhEfdQtEYZ-"
+}

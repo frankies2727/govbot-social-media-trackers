@@ -1,0 +1,44 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1448",
+    "legislative_session": "90R",
+    "subject": [
+      "Elections--Early Voting (I0260)",
+      "Elections--Election Officers (I0305)",
+      "Elections--Registration & Suffrage (I0265)",
+      "SECRETARY OF STATE (V0042)"
+    ],
+    "title": "Relating to the registration of voters at a polling place and related procedures."
+  },
+  "id": "HB 1448",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-10",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1448.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1448"
+        }
+      ]
+    },
+    "bill_id": "HB 1448"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1448/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1448/action_logs.jsonl#20261210T000000Z_filed"
+  },
+  "timestamp": "20261210T000000Z",
+  "posted_text": "🗳️ Elections & Voting Rights\nTX HB 1448 — Texas Voters Can Now Register at Polling Places\n\nTexas is creating a new system for voter registration at the polls. Starting February 1, 2028, voters who meet certain ID requirements – like a photo ID showing their address or a non-photo ID with another form of identification – can register on election day. ...\n...",
+  "posted_link": "https://capitol.texas.gov/",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhEf7GoERue"
+}
