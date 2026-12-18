@@ -1,0 +1,6574 @@
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+
+Section 1. That sections 122.17, 122.175, 127.14, 323.155,
+
+3745.015, 4503.06, 5705.29, 5739.031, 5739.12, and 5739.21 be
+
+amended and sections 9.662, 9.93, 122.55, 301.31, 301.32,
+
+319.306, 319.307, 1521.301, 1521.302, 1521.303, 4113.25,
+
+4582.432, 4941.01, 4941.02, 4941.03, 4941.04, 4941.05, 4941.06,
+
+5709.94, and 6111.70 of the Revised Code be enacted to read as
+
+Sub. H. B. No. 646
+
+follows:
+
+Page 2
+
+Sec. 9.662. (A) As used in this section:
+
+"Nondisclosure agreement" means an agreement or contract
+
+that includes a provision or clause that prohibits a public
+
+official or employee from disclosing, discussing, describing, or
+
+commenting on matters related to the public official or
+
+employee's official duties.
+
+"Public official or employee" has the same meaning as in
+section 102.01 of the Revised Code.
+
+(B) A public official or employee shall not enter into a
+
+nondisclosure agreement that would do either of the following:
+
+(1) Require or cause the public official or employee to
+violate relevant public records law;
+
+(2) Prohibit the public official or employee from
+
+otherwise disclosing, discussing, describing, or commenting on
+
+matters related to the public official or employee's official
+
+duties, unless the subject matter that the agreement prohibits
+
+is one that is excepted from the open meetings law under section
+
+121.22 of the Revised Code or prohibited from disclosure under
+
+section 5703.21 of the Revised Code.
+
+(C) An agreement or contract entered into in violation of
+this section is void and unenforceable.
+Sec. 9.93. (A) As used in this section, "data center" has
+the same meaning as in section 4941.01 of the Revised Code.
+(B) Notwithstanding any provision of the Revised Code to
+
+the contrary, except as provided in division (C) of this
+
+section, all costs for infrastructure used to build or operate a
+
+data center, including any water and wastewater infrastructure
+
+Sub. H. B. No. 646
+
+Page 3
+
+or streets and highways, shall be allocated and recovered solely
+
+from data center operators.
+
+(C) Division (B) of this section does not apply to either
+of the following:
+(1) Any contract entered into prior to the effective date
+of this section;
+(2) Any costs described in section 4941.03 of the Revised
+Code.
+
+Sec. 122.17. (A) As used in this section:
+
+(1) "Payroll" means the total taxable income paid by the
+
+employer during the employer's taxable year, or during the
+
+calendar year that includes the employer's tax period, to each
+
+employee or each home-based employee employed in the project to
+
+the extent such payroll is not used to determine the credit
+
+under section 122.171 of the Revised Code. "Payroll" excludes
+
+amounts paid before the day the taxpayer becomes eligible for
+
+the credit and retirement or other benefits paid or contributed
+
+by the employer to or on behalf of employees.
+
+(2) "Baseline payroll" means Ohio employee payroll, except
+
+that the applicable measurement period is the twelve months
+
+immediately preceding the date the tax credit authority approves
+
+the taxpayer's application or the date the tax credit authority
+
+receives the recommendation described in division (C)(2)(a) of
+
+this section, whichever occurs first, multiplied by the sum of
+
+one plus an annual pay increase factor to be determined by the
+
+tax credit authority.
+
+(3) "Ohio employee payroll" means the amount of
+
+compensation used to determine the withholding obligations in
+
+division (A) of section 5747.06 of the Revised Code and paid by
+
+Sub. H. B. No. 646
+
+Page 4
+
+the employer during the employer's taxable year, or during the
+
+calendar year that includes the employer's tax period, to the
+
+following:
+
+(a) An employee employed in the project who is a resident
+
+of this state including a qualifying work-from-home employee not
+
+designated as a home-based employee by an applicant under
+
+division (C)(1) of this section;
+
+(b) An employee employed at the project location who is
+
+not a resident and whose compensation is not exempt from the tax
+
+imposed under section 5747.02 of the Revised Code pursuant to a
+
+reciprocity agreement with another state under division (A)(3)
+
+of section 5747.05 of the Revised Code;
+
+(c) A home-based employee employed in the project.
+
+"Ohio employee payroll" excludes any such compensation to
+
+the extent it is used to determine the credit under section
+
+122.171 of the Revised Code, and excludes amounts paid before
+
+the day the taxpayer becomes eligible for the credit under this
+
+section.
+
+(4) "Excess payroll" means Ohio employee payroll minus
+baseline payroll.
+(5) "Home-based employee" means an employee whose services
+
+are performed primarily from the employee's residence in this
+
+state exclusively for the benefit of the project and whose rate
+
+of pay is at least one hundred thirty-one per cent of the
+
+federal minimum wage under 29 U.S.C. 206.
+
+(6) "Full-time equivalent employees" means the quotient
+
+obtained by dividing the total number of hours for which
+
+employees were compensated for employment in the project by two
+
+thousand eighty. "Full-time equivalent employees" excludes hours
+
+Sub. H. B. No. 646
+
+Page 5
+
+that are counted for a credit under section 122.171 of the
+
+Revised Code.
+
+(7) "Metric evaluation date" means the date by which the
+
+taxpayer must meet all of the commitments included in the
+
+agreement.
+
+(8) "Qualifying work-from-home employee" means an employee
+
+who is a resident of this state and whose services are
+
+supervised from the employer's project location and performed
+
+primarily from a residence of the employee located in this
+
+state.
+
+(9) "Resident" or "resident of this state" means an
+
+individual who is a resident as defined in section 5747.01 of
+
+the Revised Code.
+
+(10) "Reporting period" means a period corresponding to
+
+the annual report required under division (D)(6) of this
+
+section.
+
+(11) "Megaproject" means a project in this state that
+meets all of the following requirements:
+
+(a) At least one of the following applies:
+
+(i) The project requires unique sites, extremely robust
+
+utility service, and a technically skilled workforce and does
+
+not involve the acquisition, construction, renovation,
+
+expansion, replacement, or repair of a data center.
+
+(ii) The megaproject operator of the project has its
+
+corporate headquarters in the United States, incurs more than
+
+fifty per cent of its research and development expenses in the
+
+United States in the year preceding the date the tax credit
+
+authority approves the project for a credit under this section,
+
+Sub. H. B. No. 646
+
+Page 6
+
+and builds and operates semiconductor wafer manufacturing
+
+factories in this state or intends to do so by the metric
+
+evaluation date applicable to the megaproject operator.
+
+(b) The megaproject operator of the project agrees, in an
+
+agreement with the tax credit authority under division (D) of
+
+this section, that, on and after the metric evaluation date
+
+applicable to the megaproject operator and until the end of the
+
+last year for which the megaproject qualifies for the credit
+
+authorized under this section, the megaproject operator will
+
+compensate the project's employees at an average hourly wage of
+
+at least three hundred per cent of the federal minimum wage
+
+under 29 U.S.C. 206, exclusive of employee benefits, as
+
+determined at the time the tax credit authority approves the
+
+project for a credit under this section.
+
+(c) The megaproject operator agrees, in an agreement with
+
+the tax credit authority under division (D) of this section, to
+
+satisfy either of the following by the metric evaluation date
+
+applicable to the project:
+
+(i) The megaproject operator makes at least one billion
+
+dollars, as adjusted under division (V)(1) of this section, in
+
+fixed-asset investments in the project.
+
+(ii) The megaproject operator creates at least seventy-
+
+five million dollars, as adjusted under division (V)(1) of this
+
+section, in Ohio employee payroll at the project.
+
+(d) The megaproject operator agrees, in an agreement with
+
+the tax credit authority under division (D) of this section,
+
+that if the project satisfies division (A)(11)(c)(ii) of this
+
+section, then, on and after the metric evaluation date and until
+
+the end of the last year for which the megaproject qualifies for
+
+Sub. H. B. No. 646
+
+Page 7
+
+the credit authorized under this section, the megaproject
+
+operator will maintain at least the amount in Ohio employee
+
+payroll at the project required under that division for each
+
+year in that period.
+
+(12) "Megaproject operator" means a taxpayer that,
+
+separately or collectively with other taxpayers, undertakes and
+
+operates a megaproject. Such a taxpayer becomes a megaproject
+
+operator effective the first day of the calendar year in which
+
+the taxpayer and the tax credit authority enter into an
+
+agreement under division (D) of this section with respect to the
+
+megaproject. More than one taxpayer may be designated by the tax
+
+credit authority as a megaproject operator for the same
+
+megaproject.
+
+(13) "Megaproject supplier" means a supplier in this state
+that meets either or both of the following requirements:
+(a) The supplier sells tangible personal property directly
+
+to a megaproject operator of a megaproject that satisfies the
+
+criteria described in division (A)(11)(a)(ii) of this section
+
+for use at a megaproject site, provided that such property was
+
+subject to substantial manufacturing, assembly, or processing in
+
+this state at a facility owned or operated by the supplier;
+
+(b) The supplier is not a data center and sells tangible
+
+personal property directly to a megaproject operator for use at
+
+a megaproject site, provided that the supplier agrees, in an
+
+agreement with the tax credit authority under division (D) of
+
+this section, to meet all of the following requirements:
+
+(i) By the metric evaluation date applicable to the
+
+supplier, makes at least one hundred million dollars, as
+
+adjusted under division (V)(2) of this section, in fixed-asset
+
+Sub. H. B. No. 646
+
+investments in this state;
+(ii) By the metric evaluation date applicable to the
+
+Page 8
+
+supplier, creates at least ten million dollars, as adjusted
+
+under division (V)(2) of this section, in Ohio employee payroll;
+
+(iii) On and after the metric evaluation date applicable
+
+to the supplier, until the end of the last year for which the
+
+supplier qualifies for the credit authorized under this section,
+
+maintains at least the amount in Ohio employee payroll required
+
+under division (A)(13)(b)(ii) of this section for each year in
+
+that period.
+
+(14) "Data center" means one or more buildings or physical
+
+facilities or infrastructure, located on a single real property
+
+parcel or on contiguous, adjacent, or otherwise aggregated real
+
+property parcels that are used primarily or exclusively for
+
+digital information services such as the management, storage,
+
+processing, and dissemination of electronic data and information
+
+through the use of computer systems, servers, networking
+
+equipment, and related components, including equipment cooling
+
+systems, or virtual currency mining.
+
+(B) The tax credit authority may make grants under this
+
+section to foster job creation in this state. Such a grant shall
+
+take the form of a refundable credit allowed against the tax
+
+imposed by section 5725.18, 5726.02, 5729.03, 5733.06, 5736.02,
+
+or 5747.02 or levied under Chapter 5751. of the Revised Code.
+
+The credit shall be claimed for the taxable years or tax periods
+
+specified in the taxpayer's agreement with the tax credit
+
+authority under division (D) of this section. With respect to
+
+taxes imposed under section 5726.02, 5733.06, or 5747.02 or
+
+Chapter 5751. of the Revised Code, the credit shall be claimed
+
+in the order required under section 5726.98, 5733.98, 5747.98,
+
+Sub. H. B. No. 646
+
+Page 9
+
+or 5751.98 of the Revised Code. The amount of the credit
+
+available for a taxable year or for a calendar year that
+
+includes a tax period equals the excess payroll for that year
+
+multiplied by the percentage specified in the agreement with the
+
+tax credit authority.
+
+(C)(1) A taxpayer or potential taxpayer who proposes a
+
+project to create new jobs in this state may apply to the tax
+
+credit authority to enter into an agreement for a tax credit
+
+under this section.
+
+An application shall not propose to include both home-
+
+based employees and employees who are not home-based employees
+
+in the computation of Ohio employee payroll for the purposes of
+
+the same tax credit agreement, except that a qualifying work-
+
+from-home employee shall not be considered to be a home-based
+
+employee unless so designated by the applicant. If a taxpayer or
+
+potential taxpayer employs both home-based employees and
+
+employees who are not home-based employees in a project, the
+
+taxpayer shall submit separate applications for separate tax
+
+credit agreements for the project, one of which shall include
+
+home-based employees in the computation of Ohio employee payroll
+
+and one of which shall include all other employees in the
+
+computation of Ohio employee payroll.
+
+The director of development shall prescribe the form of
+
+the application. After receipt of an application, the authority
+
+may enter into an agreement with the taxpayer for a credit under
+
+this section if it determines all of the following:
+
+(a) The taxpayer's project will increase payroll;
+
+(b) The taxpayer's project is economically sound and will
+
+benefit the people of this state by increasing opportunities for
+
+Sub. H. B. No. 646
+
+employment and strengthening the economy of this state;
+(c) Receiving the tax credit is a major factor in the
+taxpayer's decision to go forward with the project.
+(2)(a) A taxpayer that chooses to begin the project prior
+
+Page 10
+
+to receiving the determination of the authority may, upon
+
+submitting the taxpayer's application to the authority, request
+
+that the chief investment officer of the nonprofit corporation
+
+formed under section 187.01 of the Revised Code and the director
+
+review the taxpayer's application and recommend to the authority
+
+that the taxpayer's application be considered. As soon as
+
+possible after receiving such a request, the chief investment
+
+officer and the director shall review the taxpayer's application
+
+and, if they determine that the application warrants
+
+consideration by the authority, make that recommendation to the
+
+authority not later than six months after the application is
+
+received by the authority.
+
+(b) The authority shall consider any taxpayer's
+
+application for which it receives a recommendation under
+
+division (C)(2)(a) of this section. If the authority determines
+
+that the taxpayer does not meet all of the criteria set forth in
+
+division (C)(1) of this section, the authority and the
+
+department of development shall proceed in accordance with rules
+
+adopted by the director pursuant to division (I) of this
+
+section.
+
+(D) An agreement under this section shall include all of
+the following:
+(1) A detailed description of the project that is the
+subject of the agreement;
+(2)(a) The term of the tax credit, which, except as
+
+Sub. H. B. No. 646
+
+Page 11
+
+provided in division (D)(2)(b) or (C)(c) of this section, shall
+
+not exceed fifteen years, and the first taxable year, or first
+
+calendar year that includes a tax period, for which the credit
+
+may be claimed;
+
+(b) If the tax credit is computed on the basis of home-
+
+based employees, the term of the credit shall expire on or
+
+before the last day of the taxable or calendar year ending
+
+before the beginning of the seventh year after September 6,
+
+2012, the effective date of H.B. 327 of the 129th general
+
+assembly.
+
+(c) If the taxpayer is a megaproject operator or a
+
+megaproject supplier that meets the requirements described in
+
+division (A)(13)(b) of this section, the term of the tax credit
+
+shall not exceed thirty years.
+
+(3) A requirement that the taxpayer shall maintain
+
+operations at the project location for at least the greater of
+
+seven years or the term of the credit plus three years;
+
+(4) The percentage, as determined by the tax credit
+
+authority, of excess payroll that will be allowed as the amount
+
+of the credit for each taxable year or for each calendar year
+
+that includes a tax period;
+
+(5) The pay increase factor to be applied to the
+taxpayer's baseline payroll;
+
+(6) A requirement that the taxpayer annually shall report
+
+to the director of development full-time equivalent employees,
+
+payroll, Ohio employee payroll, investment, the provision of
+
+health care benefits and tuition reimbursement if required in
+
+the agreement, and other information the director needs to
+
+perform the director's duties under this section;
+
+Sub. H. B. No. 646
+
+Page 12
+
+(7) A requirement that the director of development
+
+annually review the information reported under division (D)(6)
+
+of this section and verify compliance with the agreement; if the
+
+taxpayer is in compliance, a requirement that the director issue
+
+a certificate to the taxpayer stating that the information has
+
+been verified and identifying the amount of the credit that may
+
+be claimed for the taxable or calendar year. If the taxpayer is
+
+a megaproject supplier, the director shall issue such a
+
+certificate to the megaproject supplier and to any megaproject
+
+operator (a) to which the megaproject supplier directly sells
+
+tangible personal property and (b) that is authorized to claim
+
+the credit pursuant to division (D)(10) of this section.
+
+(8) A provision providing that the taxpayer may not
+
+relocate a substantial number of employment positions from
+
+elsewhere in this state to the project location unless the
+
+director of development determines that the legislative
+
+authority of the county, township, or municipal corporation from
+
+which the employment positions would be relocated has been
+
+notified by the taxpayer of the relocation.
+
+For purposes of this section, the movement of an
+
+employment position from one political subdivision to another
+
+political subdivision shall be considered a relocation of an
+
+employment position unless the employment position in the first
+
+political subdivision is replaced. The movement of a qualifying
+
+work-from-home employee to a different residence located in this
+
+state or to the project location shall not be considered a
+
+relocation of an employment position.
+
+(9) If the tax credit is computed on the basis of home-
+
+based employees, that the tax credit may not be claimed by the
+
+taxpayer until the taxable year or tax period in which the
+
+Sub. H. B. No. 646
+
+Page 13
+
+taxpayer employs at least two hundred employees more than the
+
+number of employees the taxpayer employed on June 30, 2011;
+
+(10) If the taxpayer is a megaproject supplier, the
+
+percentage of the annual tax credit certified under division (D)
+
+(7) of this section, up to one hundred per cent, that may be
+
+claimed by each megaproject operator to which the megaproject
+
+supplier directly sells tangible personal property, rather than
+
+by that megaproject supplier, on the condition that the
+
+megaproject operator continues to qualify as a megaproject
+
+operator;
+
+(11) If the taxpayer is a megaproject operator or
+
+megaproject supplier, a requirement that the taxpayer meet and
+
+maintain compliance with all thresholds and requirements to
+
+which the taxpayer agreed, pursuant to division (A)(11) or (13)
+
+of this section, respectively, as a condition of the operator's
+
+project qualifying as a megaproject or the supplier qualifying
+
+as a megaproject supplier until the end of the last year for
+
+which the taxpayer qualifies for the credit authorized under
+
+this section. In each year that a megaproject operator or
+
+megaproject supplier is subject to an agreement with the tax
+
+credit authority under this section and meets the requirements
+
+of this division, the director of development shall issue a
+
+certificate to the megaproject operator or megaproject supplier
+
+stating that the megaproject operator or megaproject supplier
+
+continues to meet those requirements.
+
+(12) If the taxpayer is a megaproject operator, a
+
+requirement that the megaproject operator submit, in a form
+
+acceptable to the director of development, an economic impact
+
+report with respect to each megaproject for which the
+
+megaproject operator is designated, summarizing all of the
+
+Sub. H. B. No. 646
+
+following for the reporting year:
+(a) The aggregate amount of purchases made by the
+
+Page 14
+
+megaproject operator for such megaproject from megaproject
+
+suppliers;
+
+(b) The aggregate amount of purchases made by the
+
+megaproject operator for such megaproject from suppliers other
+
+than megaproject suppliers;
+
+(c) A summary of the construction activity for any
+
+facilities at the site of the megaproject in that year;
+
+(d) The aggregate amount expended by the megaproject
+
+operator on research and development at the site of the
+
+megaproject in that year;
+
+(e) The number of employees working at the site of the
+
+megaproject and the counties in which those employees reside;
+
+(f) A summary of the supply chain activity in support of
+
+the megaproject, including a list of the twenty-five suppliers
+
+with a physical presence in Ohio from which the megaproject
+
+operator made the most purchases in that year.
+
+The economic impact report shall be due on or before the
+
+first day of July of each year, beginning in the year specified
+
+in the agreement with the tax credit authority. The information
+
+required in the report shall be certified as true and correct by
+
+an officer of the megaproject operator. If there is more than
+
+one megaproject operator designated for a single megaproject,
+
+all of the megaproject operators designated for the megaproject
+
+may jointly submit a single report. Any information contained in
+
+the report is a public record for purposes of section 149.43 of
+
+the Revised Code and shall be published on the department of
+
+development's web site.
+
+Sub. H. B. No. 646
+
+(E)(1) If a taxpayer fails to meet or comply with any
+
+Page 15
+
+condition or requirement set forth in a tax credit agreement,
+
+the tax credit authority may amend the agreement to reduce the
+
+percentage or term of the tax credit. The reduction of the
+
+percentage or term may take effect in the current taxable or
+
+calendar year.
+
+(2) If the tax credit authority determines that a taxpayer
+
+that is a megaproject operator of a megaproject described in
+
+division (A)(11)(a)(ii) of this section is not fully compliant
+
+with the requirements of the agreement, the authority may impose
+
+a recoupment payment on the taxpayer in accordance with the
+
+following:
+
+(a) If, on the metric evaluation date, the taxpayer fails
+
+to substantially meet the capital investment, full-time
+
+equivalent employee, or payroll requirements included in the
+
+agreement, an amount determined at the discretion of the
+
+authority, not to exceed the sum of the following for all years
+
+prior to the metric evaluation date: (i) the amount of taxes
+
+that would have been imposed under Chapters 5739. and 5741. of
+
+the Revised Code in the absence of the agreement, and (ii) the
+
+amount of taxes that would have been imposed under Chapter 5751.
+
+of the Revised Code on receipts realized from sales to the
+
+taxpayer in the absence of the agreement;
+
+(b) If the taxpayer fails to substantially maintain the
+
+capital investment, full-time equivalent employee, or payroll
+
+requirements included in the agreement in any year after the
+
+metric evaluation date, an amount determined at the discretion
+
+of the authority, not to exceed the sum of the following for the
+
+calendar year in which taxpayer failed to meet the requirements:
+
+(i) the amount of taxes that would have been imposed under
+
+Sub. H. B. No. 646
+
+Page 16
+
+Chapters 5739. and 5741. of the Revised Code in the absence of
+
+the agreement, and (ii) the amount of taxes that would have been
+
+imposed under Chapter 5751. of the Revised Code on receipts
+
+realized from sales to the taxpayer in the absence of the
+
+agreement.
+
+(3) The tax credit authority may, subject to any
+
+requirements of the tax credit agreement, take into
+
+consideration the taxpayer's prior performance and any market
+
+conditions impacting the taxpayer when determining the amount of
+
+the recoupment payment described in division (E)(2) of this
+
+section.
+
+(F) Projects that consist solely of point-of-final-
+
+purchase retail facilities are not eligible for a tax credit
+
+under this section. If a project consists of both point-of-
+
+final-purchase retail facilities and nonretail facilities, only
+
+the portion of the project consisting of the nonretail
+
+facilities is eligible for a tax credit and only the excess
+
+payroll from the nonretail facilities shall be considered when
+
+computing the amount of the tax credit. If a warehouse facility
+
+is part of a point-of-final-purchase retail facility and
+
+supplies only that facility, the warehouse facility is not
+
+eligible for a tax credit. Catalog distribution centers are not
+
+considered point-of-final-purchase retail facilities for the
+
+purposes of this division, and are eligible for tax credits
+
+under this section.
+
+(G) Financial statements and other information submitted
+
+to the department of development or the tax credit authority by
+
+an applicant or recipient of a tax credit under this section,
+
+and any information taken for any purpose from such statements
+
+or information, are not public records subject to section 149.43
+
+Sub. H. B. No. 646
+
+Page 17
+
+of the Revised Code. However, the chairperson of the authority
+
+may make use of the statements and other information for
+
+purposes of issuing public reports or in connection with court
+
+proceedings concerning tax credit agreements under this section.
+
+Upon the request of the tax commissioner or, if the applicant or
+
+recipient is an insurance company, upon the request of the
+
+superintendent of insurance, the chairperson of the authority
+
+shall provide to the commissioner or superintendent any
+
+statement or information submitted by an applicant or recipient
+
+of a tax credit in connection with the credit. The commissioner
+
+or superintendent shall preserve the confidentiality of the
+
+statement or information.
+
+(H) A taxpayer claiming a credit under this section shall
+
+submit to the tax commissioner or, if the taxpayer is an
+
+insurance company, to the superintendent of insurance, a copy of
+
+the director of development's certificate of verification under
+
+division (D)(7) of this section with the taxpayer's tax report
+
+or return for the taxable year or for the calendar year that
+
+includes the tax period. Failure to submit a copy of the
+
+certificate with the report or return does not invalidate a
+
+claim for a credit if the taxpayer submits a copy of the
+
+certificate to the commissioner or superintendent within the
+
+time prescribed by section 5703.0510 of the Revised Code or
+
+within thirty days after the commissioner or superintendent
+
+requests it.
+
+(I) The director of development, after consultation with
+
+the tax commissioner and the superintendent of insurance and in
+
+accordance with Chapter 119. of the Revised Code, shall adopt
+
+rules necessary to implement this section, including rules that
+
+establish a procedure to be followed by the tax credit authority
+
+and the department of development in the event the authority
+
+Sub. H. B. No. 646
+
+Page 18
+
+considers a taxpayer's application for which it receives a
+
+recommendation under division (C)(2)(a) of this section but does
+
+not approve it. The rules may provide for recipients of tax
+
+credits under this section to be charged fees to cover
+
+administrative costs of the tax credit program. For the purposes
+
+of these rules, a qualifying work-from-home employee shall be
+
+considered to be an employee employed at the applicant's project
+
+location. The fees collected shall be credited to the tax
+
+incentives operating fund created in section 122.174 of the
+
+Revised Code. At the time the director gives public notice under
+
+division (A) of section 119.03 of the Revised Code of the
+
+adoption of the rules, the director shall submit copies of the
+
+proposed rules to the chairpersons of the standing committees on
+
+economic development in the senate and the house of
+
+representatives.
+
+(J) For the purposes of this section, a taxpayer may
+
+include a partnership, a corporation that has made an election
+
+under subchapter S of chapter one of subtitle A of the Internal
+
+Revenue Code, or any other business entity through which income
+
+flows as a distributive share to its owners. A partnership, S-
+
+corporation, or other such business entity may elect to pass the
+
+credit received under this section through to the persons to
+
+whom the income or profit of the partnership, S-corporation, or
+
+other entity is distributed. The election shall be made on the
+
+annual report required under division (D)(6) of this section.
+
+The election applies to and is irrevocable for the credit for
+
+which the report is submitted. If the election is made, the
+
+credit shall be apportioned among those persons in the same
+
+proportions as those in which the income or profit is
+
+distributed.
+
+(K)(1) If the director of development determines that a
+
+Sub. H. B. No. 646
+
+Page 19
+
+taxpayer who has received a credit under this section is not
+
+complying with the requirements of the agreement, the director
+
+shall notify the tax credit authority of the noncompliance.
+
+After receiving such a notice, and after giving the taxpayer an
+
+opportunity to explain the noncompliance, the tax credit
+
+authority may require the taxpayer to refund to this state a
+
+portion of the credit in accordance with the following:
+
+(a) If the taxpayer fails to comply with the requirement
+
+under division (D)(3) of this section, an amount determined in
+
+accordance with the following:
+
+(i) If the taxpayer maintained operations at the project
+
+location for a period less than or equal to the term of the
+
+credit, an amount not exceeding one hundred per cent of the sum
+
+of any credits allowed and received under this section;
+
+(ii) If the taxpayer maintained operations at the project
+
+location for a period longer than the term of the credit, but
+
+less than the greater of seven years or the term of the credit
+
+plus three years, an amount not exceeding seventy-five per cent
+
+of the sum of any credits allowed and received under this
+
+section.
+
+(b) If, on the metric evaluation date, the taxpayer fails
+
+to substantially meet the job creation, payroll, or investment
+
+requirements included in the agreement, an amount determined at
+
+the discretion of the authority;
+
+(c) If the taxpayer fails to substantially maintain the
+
+number of new full-time equivalent employees or amount of
+
+payroll required under the agreement at any time during the term
+
+of the agreement after the metric evaluation date, an amount
+
+determined at the discretion of the authority.
+
+Sub. H. B. No. 646
+
+Page 20
+
+(2) If a taxpayer files for bankruptcy and fails as
+
+described in division (K)(1)(a), (b), or (c) of this section,
+
+the director may immediately commence an action to recoup an
+
+amount not exceeding one hundred per cent of the sum of any
+
+credits received by the taxpayer under this section.
+
+(3) In determining the portion of the tax credit to be
+
+refunded to this state, the tax credit authority shall consider
+
+the effect of market conditions on the taxpayer's project and
+
+whether the taxpayer continues to maintain other operations in
+
+this state. After making the determination, the authority shall
+
+certify the amount to be refunded to the tax commissioner or
+
+superintendent of insurance, as appropriate. If the amount is
+
+certified to the commissioner, the commissioner shall make an
+
+assessment for that amount against the taxpayer under Chapter
+
+5726., 5733., 5736., 5747., or 5751. of the Revised Code. If the
+
+amount is certified to the superintendent, the superintendent
+
+shall make an assessment for that amount against the taxpayer
+
+under Chapter 5725. or 5729. of the Revised Code. The time
+
+limitations on assessments under those chapters do not apply to
+
+an assessment under this division, but the commissioner or
+
+superintendent, as appropriate, shall make the assessment within
+
+one year after the date the authority certifies to the
+
+commissioner or superintendent the amount to be refunded. Within
+
+ninety days after certifying the amount to be refunded, if
+
+circumstances have changed, the authority may adjust the amount
+
+to be refunded and certify the adjusted amount to the
+
+commissioner or superintendent. The authority may only adjust
+
+the amount to be refunded one time and only if the amount
+
+initially certified by the authority has not been repaid, in
+
+whole or in part, by the taxpayer or certified to the attorney
+
+general for collection under section 131.02 of the Revised Code.
+
+Sub. H. B. No. 646
+
+(L) On or before the first day of August each year, the
+
+Page 21
+
+director of development shall submit a report to the governor,
+
+the president of the senate, and the speaker of the house of
+
+representatives on the tax credit program under this section.
+
+The report shall include information on the number of agreements
+
+that were entered into under this section during the preceding
+
+calendar year, a description of the project that is the subject
+
+of each such agreement, and an update on the status of projects
+
+under agreements entered into before the preceding calendar
+
+year.
+
+(M) There is hereby created the tax credit authority,
+
+which consists of the director of development and four other
+
+members appointed as follows: the governor, the president of the
+
+senate, and the speaker of the house of representatives each
+
+shall appoint one member who shall be a specialist in economic
+
+development; the governor also shall appoint a member who is a
+
+specialist in taxation. Terms of office shall be for four years.
+
+Each member shall serve on the authority until the end of the
+
+term for which the member was appointed. Vacancies shall be
+
+filled in the same manner provided for original appointments.
+
+Any member appointed to fill a vacancy occurring prior to the
+
+expiration of the term for which the member's predecessor was
+
+appointed shall hold office for the remainder of that term.
+
+Members may be reappointed to the authority. Members of the
+
+authority shall receive their necessary and actual expenses
+
+while engaged in the business of the authority. The director of
+
+development shall serve as chairperson of the authority, and the
+
+members annually shall elect a vice-chairperson from among
+
+themselves. Three members of the authority constitute a quorum
+
+to transact and vote on the business of the authority. The
+
+majority vote of the membership of the authority is necessary to
+
+Sub. H. B. No. 646
+
+Page 22
+
+approve any such business, including the election of the vice-
+
+chairperson. The tax credit authority shall hold at least one
+
+meeting every calendar quarter.
+
+The director of development may appoint a professional
+
+employee of the department of development to serve as the
+
+director's substitute at a meeting of the authority. The
+
+director shall make the appointment in writing. In the absence
+
+of the director from a meeting of the authority, the appointed
+
+substitute shall serve as chairperson. In the absence of both
+
+the director and the director's substitute from a meeting, the
+
+vice-chairperson shall serve as chairperson.
+
+(N) For purposes of the credits granted by this section
+
+against the taxes imposed under sections 5725.18 and 5729.03 of
+
+the Revised Code, "taxable year" means the period covered by the
+
+taxpayer's annual statement to the superintendent of insurance.
+
+(O) On or before the first day of March of each of the
+
+five calendar years beginning with 2014, each taxpayer subject
+
+to an agreement with the tax credit authority under this section
+
+on the basis of home-based employees shall report the number of
+
+home-based employees and other employees employed by the
+
+taxpayer in this state to the department of development.
+
+(P) On or before the first day of January of 2019, the
+
+director of development shall submit a report to the governor,
+
+the president of the senate, and the speaker of the house of
+
+representatives on the effect of agreements entered into under
+
+this section in which the taxpayer included home-based employees
+
+in the computation of income tax revenue, as that term was
+
+defined in this section prior to the amendment of this section
+
+by H.B. 64 of the 131st general assembly. The report shall
+
+include information on the number of such agreements that were
+
+Sub. H. B. No. 646
+
+Page 23
+
+entered into in the preceding six years, a description of the
+
+projects that were the subjects of such agreements, and an
+
+analysis of nationwide home-based employment trends, including
+
+the number of home-based jobs created from July 1, 2011, through
+
+June 30, 2017, and a description of any home-based employment
+
+tax incentives provided by other states during that time.
+
+(Q) The director of development may require any agreement
+
+entered into under this section for a tax credit computed on the
+
+basis of home-based employees to contain a provision that the
+
+taxpayer makes available health care benefits and tuition
+
+reimbursement to all employees.
+
+(R) Original agreements approved by the tax credit
+
+authority under this section in 2014 or 2015 before September
+
+29, 2015, may be revised at the request of the taxpayer to
+
+conform with the amendments to this section and sections
+
+5733.0610, 5736.50, 5747.058, and 5751.50 of the Revised Code by
+
+H.B. 64 of the 131st general assembly, upon mutual agreement of
+
+the taxpayer and the department of development, and approval by
+
+the tax credit authority.
+
+(S)(1) As used in division (S) of this section:
+
+(a) "Eligible agreement" means an agreement approved by
+
+the tax credit authority under this section on or before
+
+December 31, 2013.
+
+(b) "Income tax revenue" has the same meaning as under
+
+this section as it existed before September 29, 2015, the
+
+effective date of the amendment of this section by H.B. 64 of
+
+the 131st general assembly.
+
+(2) In calendar year 2016 and thereafter, the tax credit
+authority shall annually determine a withholding adjustment
+
+Sub. H. B. No. 646
+
+Page 24
+
+factor to be used in the computation of income tax revenue for
+
+eligible agreements. The withholding adjustment factor shall be
+
+a numerical percentage that equals the percentage that employer
+
+income tax withholding rates have been increased or decreased as
+
+a result of changes in the income tax rates prescribed by
+
+section 5747.02 of the Revised Code by amendment of that section
+
+taking effect on or after June 29, 2013.
+
+(3) Except as provided in division (S)(4) of this section,
+
+for reporting periods ending in 2015 and thereafter for
+
+taxpayers subject to eligible agreements, the tax credit
+
+authority shall adjust the income tax revenue reported on the
+
+taxpayer's annual report by multiplying the withholding
+
+adjustment factor by the taxpayer's income tax revenue and doing
+
+one of the following:
+
+(a) If the income tax rates prescribed by section 5747.02
+
+of the Revised Code have decreased by amendment of that section
+
+taking effect on or after June 29, 2013, add the product to the
+
+taxpayer's income tax revenue.
+
+(b) If the income tax rates prescribed by section 5747.02
+
+of the Revised Code have increased by amendment of that section
+
+taking effect on or after June 29, 2013, subtract the product
+
+from the taxpayer's income tax revenue.
+
+(4) Division (S)(3) of this section shall not apply unless
+
+all of the following apply for the reporting period with respect
+
+to the eligible agreement:
+
+(a) The taxpayer has achieved one hundred per cent of the
+new employment commitment identified in the agreement.
+(b) If applicable, the taxpayer has achieved one hundred
+per cent of the new payroll commitment identified in the
+
+Sub. H. B. No. 646
+
+agreement.
+(c) If applicable, the taxpayer has achieved one hundred
+
+Page 25
+
+per cent of the investment commitment identified in the
+
+agreement.
+
+(5) Failure by a taxpayer to have achieved any of the
+
+applicable commitments described in divisions (S)(4)(a) to (c)
+
+of this section in a reporting period does not disqualify the
+
+taxpayer for the adjustment under division (S) of this section
+
+for an ensuing reporting period.
+
+(T) For reporting periods ending in calendar year 2020 or
+
+thereafter, any taxpayer may include qualifying work-from-home
+
+employees in its report required under division (D)(6) of this
+
+section, and the compensation of such employees shall qualify as
+
+Ohio employee payroll under division (A)(3)(a) of this section,
+
+even if the taxpayer's application to the tax credit authority
+
+to enter into an agreement for a tax credit under this section
+
+was approved before September 29, 2017, the effective date of
+
+the amendment of this section by H.B. 49 of the 132nd general
+
+assembly.
+
+(U) The director of development shall notify the tax
+
+commissioner if the director determines that a megaproject
+
+operator or megaproject supplier is not in compliance with the
+
+agreement pursuant to a review conducted under division (D)(11)
+
+of this section.
+
+(V) Beginning in 2025 and in each fifth calendar year
+
+thereafter, the tax commissioner shall adjust the following
+
+amounts in September of that year:
+
+(1) The fixed-asset investment threshold described in
+division (A)(11)(c)(i) of this section and the Ohio employee
+
+Sub. H. B. No. 646
+
+Page 26
+
+payroll threshold described in division (A)(11)(c)(ii) of this
+
+section by completing the following calculations:
+
+(a) Determine the percentage increase in the gross
+
+domestic product deflator determined by the bureau of economic
+
+analysis of the United States department of commerce from the
+
+first day of January of the fifth preceding calendar year to the
+
+last day of December of the preceding calendar year;
+
+(b) Multiply that percentage increase by the fixed-asset
+
+investment threshold and the Ohio employee payroll threshold for
+
+the current year;
+
+(c) Add the resulting products to the corresponding fixed-
+
+asset investment threshold and Ohio employee payroll threshold
+
+for the current year;
+
+(d) Round the resulting fixed-asset investment sum to the
+
+nearest multiple of ten million dollars and the Ohio employee
+
+payroll sum to the nearest multiple of one million dollars.
+
+(2) The fixed-asset investment threshold described in
+
+division (A)(13)(b)(i) of this section and the Ohio employee
+
+payroll threshold described in division (A)(13)(b)(ii) of this
+
+section by completing the calculations described in divisions
+
+(V)(1)(a) to (c) of this section and rounding the resulting
+
+fixed-asset investment sum to the nearest multiple of one
+
+million dollars and the Ohio employee payroll sum to the nearest
+
+multiple of one hundred thousand dollars.
+
+The commissioner shall certify the amount of the
+
+adjustments under divisions (V)(1) and (2) of this section to
+
+the director of development and to the tax credit authority not
+
+later than the first day of December of the year the
+
+commissioner computes the adjustment. Each certified amount
+
+Sub. H. B. No. 646
+
+Page 27
+
+applies to the ensuing calendar year and each calendar year
+
+thereafter until the tax commissioner makes a new adjustment.
+
+The tax commissioner shall not calculate a new adjustment in any
+
+year in which the resulting amount from the adjustment would be
+
+less than the corresponding amount for the current year.
+
+Sec. 122.175. (A) As used in this section:
+
+(1) "Capital investment project" means a plan of
+
+investment at a project site for the acquisition, construction,
+
+renovation, expansion, replacement, or repair of a computer data
+
+center or of computer data center equipment, but does not
+
+include any of the following:
+
+(a) Project costs paid before a date determined by the tax
+credit authority for each capital investment project;
+
+(b) Payments made to a related member as defined in
+
+section 5733.042 of the Revised Code or to a consolidated
+
+elected taxpayer or a combined taxpayer as defined in section
+
+5751.01 of the Revised Code.
+
+(2) "Computer data center" means a facility used or to be
+
+used primarily to house computer data center equipment used or
+
+to be used in conducting one or more computer data center
+
+businesses, as determined by the tax credit authority.
+
+(3) "Computer data center business" means, as may be
+
+further determined by the tax credit authority, a business that
+
+provides electronic information services as defined in division
+
+(Y)(1)(c) of section 5739.01 of the Revised Code, or that leases
+
+a facility to one or more such businesses. "Computer data center
+
+business" does not include providing electronic publishing as
+
+defined in that section.
+
+(4) "Computer data center equipment" means tangible
+
+Sub. H. B. No. 646
+
+Page 28
+
+personal property used or to be used for any of the following:
+
+(a) To conduct a computer data center business, including
+
+equipment cooling systems to manage the performance of computer
+
+data center equipment;
+
+(b) To generate, transform, transmit, distribute, or
+
+manage electricity necessary to operate the tangible personal
+
+property used or to be used in conducting a computer data center
+
+business;
+
+(c) As building and construction materials sold to
+
+construction contractors for incorporation into a computer data
+
+center.
+
+(5) "Eligible computer data center" means a computer data
+center that satisfies all of the following requirements:
+(a) One or more taxpayers operating a computer data center
+
+business at the project site will, in the aggregate, make
+
+payments for a capital investment project of at least one
+
+hundred million dollars at the project site during one of the
+
+following cumulative periods:
+
+(i) For projects beginning in 2013, six consecutive
+calendar years;
+(ii) For projects beginning in 2014, four consecutive
+calendar years;
+(iii) For projects beginning in or after 2015, three
+consecutive calendar years.
+
+(b) One or more taxpayers operating a computer data center
+
+business at the project site will, in the aggregate, pay annual
+
+compensation that is subject to the withholding obligation
+
+imposed under section 5747.06 of the Revised Code of at least
+
+Sub. H. B. No. 646
+
+Page 29
+
+one million five hundred thousand dollars to employees employed
+
+at the project site for each year of the agreement beginning on
+
+or after the first day of the twenty-fifth month after the
+
+agreement was entered into under this section.
+
+(c) Satisfies one of the following requirements:
+
+(i) If the computer data center has an aggregate monthly
+
+maximum demand that is greater than twenty-five megawatts, the
+
+data center offsets its consumption from the electrical grid
+
+through one of the methods described in division (A) of section
+
+4941.02 of the Revised Code.
+
+(ii) The data center is located on property that has been
+
+issued a covenant not to sue under section 3746.12 of the
+
+Revised Code, in a vacant space, or on the site of a former coal
+
+mine.
+
+(6) "Person" has the same meaning as in section 5701.01 of
+
+the Revised Code.
+
+(7) "Project site," "related member," and "tax credit
+
+authority" have the same meanings as in sections 122.17 and
+
+122.171 of the Revised Code.
+
+(8) "Taxpayer" means any person subject to the taxes
+imposed under Chapters 5739. and 5741. of the Revised Code.
+
+(9) "Former coal mine" means a location that was, but is
+
+no longer, used in connection with the extraction of coal from
+
+its natural deposit in the earth.
+
+(10) "Vacant space" means any building or floor of a
+
+building, which has been unoccupied, abandoned, idled, or
+
+underused for industrial, commercial, or institutional purposes
+
+for the twelve months immediately preceding the date of the
+
+Sub. H. B. No. 646
+
+Page 30
+
+application for an exemption under this section, excluding a
+
+temporary unoccupancy due to a change in tenants, pause of
+
+operations, or active renovation, rehabilitation, or other
+
+substantial improvements intended to return a building to
+
+operational use.
+
+(B) The tax credit authority may completely or partially
+
+exempt from the taxes levied under Chapters 5739. and 5741. of
+
+the Revised Code the sale, storage, use, or other consumption of
+
+computer data center equipment used or to be used at an eligible
+
+computer data center. Any such exemption shall extend to charges
+
+for the delivery, installation, or repair of the computer data
+
+center equipment subject to the exemption under this section.
+
+(C) A taxpayer that proposes a capital improvement project
+
+for an eligible computer data center in this state may apply to
+
+the tax credit authority to enter into an agreement under this
+
+section authorizing a complete or partial fifty per cent
+
+exemption from the taxes imposed under Chapters 5739. and 5741.
+
+of the Revised Code on computer data center equipment purchased
+
+by the applicant or any other taxpayer that operates a computer
+
+data center business at the project site and used or to be used
+
+at the eligible computer data center. The director of
+
+development shall prescribe the form of the application. After
+
+receipt of an application, the authority shall forward copies of
+
+the application to the tax commissioner, who shall review the
+
+application to determine the economic impact that the proposed
+
+eligible computer data center would have on the state and any
+
+affected political subdivisions and submit to the authority a
+
+summary of their determinations. The authority shall also
+
+forward a copy of the application to the director of development
+
+who shall review the application to determine the economic
+
+impact that the proposed eligible computer data center would
+
+Sub. H. B. No. 646
+
+Page 31
+
+have on the state and the affected political subdivisions and
+
+shall submit a summary of their determinations and
+
+recommendations to the authority.
+
+(D) Upon review and consideration of such determinations
+
+and recommendations, the tax credit authority may shall enter
+
+into an agreement with the applicant and any other taxpayer that
+
+operates a computer data center business at the project site for
+
+a complete or partial fifty per cent exemption from the taxes
+
+imposed under Chapters 5739. and 5741. of the Revised Code on
+
+computer data center equipment used or to be used at an eligible
+
+computer data center if the authority determines all of the
+
+following:
+
+(1) The capital investment project for the eligible
+
+computer data center will increase payroll and the amount of
+
+income taxes to be withheld from employee compensation pursuant
+
+to section 5747.06 of the Revised Code.
+
+(2) The applicant is economically sound and has the
+
+ability to complete or effect the completion of the proposed
+
+capital investment project.
+
+(3) The applicant intends to and has the ability to
+
+maintain operations at the project site for the term of the
+
+agreement.
+
+(4) Receiving the exemption is a major factor in the
+
+applicant's decision to begin, continue with, or complete the
+
+capital investment projectThat the computer data center meets
+
+all the qualifications of an eligible computer data center.
+
+(5) That the applicant does not appear on the registry
+
+compiled by the director of development under division (N) of
+
+this section.
+
+Sub. H. B. No. 646
+
+(E) An agreement entered into under this section shall
+include all of the following:
+(1) A detailed description of the capital investment
+
+Page 32
+
+project that is the subject of the agreement, including the
+
+amount of the investment, the period over which the investment
+
+has been or is being made, the annual compensation to be paid by
+
+each taxpayer subject to the agreement to its employees at the
+
+project site, and the anticipated amount of income taxes to be
+
+withheld from employee compensation pursuant to section 5747.06
+
+of the Revised Code.
+
+(2) The percentage of the exemption from the taxes imposed
+
+under Chapters 5739. and 5741. of the Revised Code for the
+
+computer data center equipment used or to be used at the
+
+eligible computer data center, which shall be fifty per cent,
+
+the length of time the computer data center equipment will be
+
+exempted, and the first date on which the exemption applies.
+
+(3) A requirement that the computer data center remain an
+
+eligible computer data center during the term of the agreement
+
+and that the applicant maintain operations at the eligible
+
+computer data center during that term. An applicant does not
+
+violate the requirement described in division (E)(3) of this
+
+section if the applicant ceases operations at the eligible
+
+computer data center during the term of the agreement but
+
+resumes those operations within eighteen months after the date
+
+of cessation. The agreement shall provide that, in such a case,
+
+the applicant and any other taxpayer that operates a computer
+
+data center business at the project site shall not claim the tax
+
+exemption authorized in the agreement for any purchase of
+
+computer data center equipment made during the period in which
+
+the applicant did not maintain operations at the eligible
+
+Sub. H. B. No. 646
+
+computer data center.
+(4) A requirement that, for each year of the term of the
+
+Page 33
+
+agreement beginning on or after the first day of the twenty-
+
+fifth month after the date the agreement was entered into, one
+
+or more taxpayers operating a computer data center business at
+
+the project site will, in the aggregate, pay annual compensation
+
+that is subject to the withholding obligation imposed under
+
+section 5747.06 of the Revised Code of at least one million five
+
+hundred thousand dollars to employees at the eligible computer
+
+data center.
+
+(5) A requirement that each taxpayer subject to the
+
+agreement annually report to the director of development
+
+employment, tax withholding, capital investment, and other
+
+information required by the director to perform the director's
+
+duties under this section.
+
+(6) A requirement that the director of development
+
+annually review the annual reports of each taxpayer subject to
+
+the agreement to verify the information reported under division
+
+(E)(5) of this section and compliance with the agreement. Upon
+
+verification, the director shall issue a certificate to each
+
+such taxpayer stating that the information has been verified and
+
+that the taxpayer remains eligible for the exemption specified
+
+in the agreement.
+
+(7) A provision providing that the taxpayers subject to
+
+the agreement may not relocate a substantial number of
+
+employment positions from elsewhere in this state to the project
+
+site unless the director of development determines that the
+
+appropriate taxpayer notified the legislative authority of the
+
+county, township, or municipal corporation from which the
+
+employment positions would be relocated. For purposes of this
+
+Sub. H. B. No. 646
+
+Page 34
+
+paragraph, the movement of an employment position from one
+
+political subdivision to another political subdivision shall be
+
+considered a relocation of an employment position unless the
+
+movement is confined to the project site. The transfer of an
+
+employment position from one political subdivision to another
+
+political subdivision shall not be considered a relocation of an
+
+employment position if the employment position in the first
+
+political subdivision is replaced by another employment
+
+position.
+
+(8) A waiver by each taxpayer subject to the agreement of
+
+any limitations periods relating to assessments or adjustments
+
+resulting from the taxpayer's failure to comply with the
+
+agreement.
+
+(F) The term of an agreement under this section shall be
+
+determined by the tax credit authority, and the amount of the
+
+exemption shall not exceed one hundred equal fifty per cent of
+
+such taxes that would otherwise be owed in respect to the
+
+exempted computer data center equipment.
+
+(G) If any taxpayer subject to an agreement under this
+
+section fails to meet or comply with any condition or
+
+requirement set forth in the agreement, the tax credit authority
+
+may amend the agreement to reduce the percentage of the
+
+exemption or term during which the exemption applies to the
+
+computer data center equipment used or to be used by the
+
+noncompliant taxpayer at an eligible computer data center. The
+
+reduction of the percentage or term may take effect in the
+
+current calendar year.
+
+(H) Financial statements and other information submitted
+
+to the department of development or the tax credit authority by
+
+an applicant for or recipient of an exemption under this
+
+Sub. H. B. No. 646
+
+Page 35
+
+section, and any information taken for any purpose from such
+
+statements or information, are not public records subject to
+
+section 149.43 of the Revised Code. However, the chairperson of
+
+the authority may make use of the statements and other
+
+information for purposes of issuing public reports or in
+
+connection with court proceedings concerning tax exemption
+
+agreements under this section. Upon the request of the tax
+
+commissioner, the chairperson of the authority shall provide to
+
+the tax commissioner any statement or other information
+
+submitted by an applicant for or recipient of an exemption under
+
+this section. The tax commissioner shall preserve the
+
+confidentiality of the statement or other information.
+
+(I) The tax commissioner shall issue a direct payment
+
+permit under section 5739.031 of the Revised Code to each
+
+taxpayer subject to an agreement under this section. Such direct
+
+payment permit shall authorize the taxpayer to pay any sales and
+
+use taxes due on purchases of computer data center equipment
+
+used or to be used in an eligible computer data center and to
+
+pay any sales and use taxes due on purchases of tangible
+
+personal property or taxable services other than computer data
+
+center equipment used or to be used in an eligible computer data
+
+center directly to the tax commissioner. Each such taxpayer
+
+shall pay pursuant to such direct payment permit all sales tax
+
+levied on such purchases under sections 5739.02, 5739.021,
+
+5739.023, and 5739.026 of the Revised Code and all use tax
+
+levied on such purchases under sections 5741.02, 5741.021,
+
+5741.022, and 5741.023 of the Revised Code, consistent with the
+
+terms of the agreement entered into under this section.
+
+During the term of an agreement under this section each
+
+taxpayer subject to the agreement shall submit to the tax
+
+commissioner a return that shows the amount of computer data
+
+Sub. H. B. No. 646
+
+Page 36
+
+center equipment purchased for use at the eligible computer data
+
+center, the amount of tangible personal property and taxable
+
+services other than computer data center equipment purchased for
+
+use at the eligible computer data center, the amount of tax
+
+under Chapter 5739. or 5741. of the Revised Code that would be
+
+due in the absence of the agreement under this section, the
+
+exemption percentage for computer data center equipment
+
+specified in the agreement, and the amount of tax due under
+
+Chapter 5739. or 5741. of the Revised Code as a result of the
+
+agreement under this section. Each such taxpayer shall pay the
+
+tax shown on the return to be due in the manner and at the times
+
+as may be further prescribed by the tax commissioner. Each such
+
+taxpayer shall include a copy of the director of development's
+
+certificate of verification issued under division (E)(6) of this
+
+section. Failure to submit a copy of the certificate with the
+
+return does not invalidate the claim for exemption if the
+
+taxpayer submits a copy of the certificate to the tax
+
+commissioner within the time prescribed by section 5703.0510 of
+
+the Revised Code.
+
+(J) If the director of development determines that one or
+
+more taxpayers received an exemption from taxes due on the
+
+purchase of computer data center equipment purchased for use at
+
+a computer data center that no longer complies with the
+
+requirement under division (E)(3) of this section, the director
+
+shall notify the tax credit authority and, if applicable, the
+
+taxpayer that applied to enter the agreement for the exemption
+
+under division (C) of this section of the noncompliance. After
+
+receiving such a notice, and after giving each taxpayer subject
+
+to the agreement an opportunity to explain the noncompliance,
+
+the authority may terminate the agreement and require each such
+
+taxpayer to pay to the state all or a portion of the taxes that
+
+Sub. H. B. No. 646
+
+Page 37
+
+would have been owed in regards to the exempt equipment in
+
+previous years, all as determined under rules adopted pursuant
+
+to division (K) of this section. In determining the portion of
+
+the taxes that would have been owed on the previously exempted
+
+equipment to be paid to this state by a taxpayer, the authority
+
+shall consider the effect of market conditions on the eligible
+
+computer data center, whether the taxpayer continues to maintain
+
+other operations in this state, and, with respect to agreements
+
+involving multiple taxpayers, the taxpayer's level of
+
+responsibility for the noncompliance. After making the
+
+determination, the authority shall certify to the tax
+
+commissioner the amount to be paid by each taxpayer subject to
+
+the agreement. The tax commissioner shall make an assessment for
+
+that amount against each such taxpayer under Chapter 5739. or
+
+5741. of the Revised Code. The time limitations on assessments
+
+under those chapters do not apply to an assessment under this
+
+division, but the tax commissioner shall make the assessment
+
+within one year after the date the authority certifies to the
+
+tax commissioner the amount to be paid by the taxpayer.
+
+(K) The director of development, after consultation with
+
+the tax commissioner and in accordance with Chapter 119. of the
+
+Revised Code, shall adopt rules necessary to implement this
+
+section. The rules may provide for recipients of tax exemptions
+
+under this section to be charged fees to cover administrative
+
+costs incurred in the administration of this section. The fees
+
+collected shall be credited to the tax incentives operating fund
+
+created in section 122.174 of the Revised Code. At the time the
+
+director gives public notice under division (A) of section
+
+119.03 of the Revised Code of the adoption of the rules, the
+
+director shall submit copies of the proposed rules to the
+
+chairpersons of the standing committees on economic development
+
+Sub. H. B. No. 646
+
+in the senate and the house of representatives.
+(L) On or before the first day of August of each year, the
+
+Page 38
+
+director of development shall submit a report to the governor,
+
+the president of the senate, and the speaker of the house of
+
+representatives on the tax exemption authorized under this
+
+section. The report shall include information on the number of
+
+agreements that were entered into under this section during the
+
+preceding calendar year, a description of the eligible computer
+
+data center that is the subject of each such agreement, and an
+
+update on the status of eligible computer data centers under
+
+agreements entered into before the preceding calendar year.
+
+(M) A taxpayer may be made a party to an existing
+
+agreement entered into under this section by the tax credit
+
+authority and another taxpayer or group of taxpayers. In such a
+
+case, the taxpayer shall be entitled to all benefits and bound
+
+by all obligations contained in the agreement and all
+
+requirements described in this section. When an agreement
+
+includes multiple taxpayers, each taxpayer shall be entitled to
+
+a direct payment permit as authorized in division (I) of this
+
+section.
+
+(N) The director of development shall compile and
+
+periodically update a registry of persons that, based on the
+
+best information available to the director, would constitute a
+
+threat to the computer data center interests of this state, or
+
+the United States, if permitted to receive a tax exemption
+
+awarded under this section. The registry shall be published on
+
+the department of development's web site. The director shall
+
+consult all of the following in compiling the registry:
+
+(1) The list of persons determined to be foreign
+
+adversaries by the secretary of commerce of the United States
+
+Sub. H. B. No. 646
+
+under 15 C.F.R. 7.4;
+
+Page 39
+
+(2) The terrorist exclusion list compiled by the secretary
+
+of state of the United States in consultation with the attorney
+
+general of the United States under 8 U.S.C. 1182;
+
+(3) The list of countries determined by the secretary of
+
+state of the United States that have repeatedly provided support
+
+for acts of international terrorism under 50 U.S.C. 4813(c) and
+
+U.S.C. 2780(d);
+
+(4) The list of individual and entities designated by, or
+
+in accordance with Executive Order 13224, issued by the
+
+president of the United States on September 23, 2001, or
+
+Executive Order 13268, issued by the president of the United
+
+States on July 2, 2002.
+
+Sec. 122.55. The director of development shall prepare and
+
+publish on its web site resources for use by political
+
+subdivisions when authorizing the property tax exemptions
+
+described in section 5709.94 of the Revised Code for qualifying
+
+data centers, as defined in that section.
+
+Sec. 127.14. The controlling board may, at the request of
+
+any state agency or the director of budget and management,
+
+authorize, with respect to the provisions of any appropriation
+
+act:
+
+(A) Transfers of all or part of an appropriation within
+
+but not between state agencies, except such transfers as the
+
+director of budget and management is authorized by law to make,
+
+provided that no transfer shall be made by the director for the
+
+purpose of effecting new or changed levels of program service
+
+not authorized by the general assembly;
+
+(B) Transfers of all or part of an appropriation from one
+
+Sub. H. B. No. 646
+
+fiscal year to another;
+(C) Transfers of all or part of an appropriation within or
+
+Page 40
+
+between state agencies made necessary by administrative
+
+reorganization or by the abolition of an agency or part of an
+
+agency;
+
+(D) Transfers of all or part of cash balances in excess of
+
+needs from any fund of the state to the general revenue fund or
+
+to such other fund of the state to which the money would have
+
+been credited in the absence of the fund from which the
+
+transfers are authorized to be made, except that the controlling
+
+board may not authorize such transfers from the accrued leave
+
+liability fund, auto registration distribution fund, local motor
+
+vehicle license tax fund, budget stabilization fund, building
+
+improvement fund, development bond retirement fund, facilities
+
+establishment fund, gasoline excise tax fund, general revenue
+
+fund, higher education improvement fund, highway improvement
+
+bond retirement fund, highway capital improvement fund, highway
+
+operating fund, horse racing tax fund, improvements bond
+
+retirement fund, public library fund, liquor control fund, local
+
+government fund, local transportation improvement program fund,
+
+medicaid reserve fund, mental health facilities improvement
+
+fund, Ohio fairs fund, oil and gas well fund, parks and
+
+recreation improvement fund, school district income tax fund,
+
+state agency facilities improvement fund, public safety -
+
+highway purposes fund, state lottery fund, undivided liquor
+
+permit fund, Vietnam conflict compensation bond retirement fund,
+
+volunteer fire fighters' dependents fund, waterways safety fund,
+
+wildlife fund, workers' compensation fund, property tax
+
+reduction fund, or any fund not specified in this division that
+
+the director of budget and management determines to be a bond
+
+fund or bond retirement fund;
+
+Sub. H. B. No. 646
+
+(E) Transfers of all or part of those appropriations
+
+Page 41
+
+included in the emergency purposes account of the controlling
+
+board;
+
+(F) Temporary transfers of all or part of an appropriation
+
+or other moneys into and between existing funds, or new funds,
+
+as may be established by law when needed for capital outlays for
+
+which notes or bonds will be issued;
+
+(G) Transfer or release of all or part of an appropriation
+
+to a state agency requiring controlling board approval of such
+
+transfer or release as provided by law;
+
+(H) Temporary transfer of funds included in the emergency
+
+purposes appropriation of the controlling board. Such temporary
+
+transfers may be made subject to conditions specified by the
+
+controlling board at the time temporary transfers are
+
+authorized. No transfers shall be made under this division for
+
+the purpose of effecting new or changed levels of program
+
+service not authorized by the general assembly.
+
+As used in this section, "request" means an application by
+
+a state agency or the director of budget and management seeking
+
+some action by the controlling board.
+
+When authorizing the transfer of all or part of an
+
+appropriation under this section, the controlling board may
+
+authorize the transfer to an existing appropriation item and the
+
+creation of and transfer to a new appropriation item.
+
+Whenever there is a transfer of all or part of funds
+
+included in the emergency purposes appropriation by the
+
+controlling board, pursuant to division (E) of this section, the
+
+state agency or the director of budget and management receiving
+
+such transfer shall keep a detailed record of the use of the
+
+Sub. H. B. No. 646
+
+Page 42
+
+transferred funds. At the earliest scheduled meeting of the
+
+controlling board following the accomplishment of the purposes
+
+specified in the request originally seeking the transfer, or
+
+following the total expenditure of the transferred funds for the
+
+specified purposes, the state agency or the director of budget
+
+and management shall submit a report on the expenditure of such
+
+funds to the board. The portion of any appropriation so
+
+transferred which is not required to accomplish the purposes
+
+designated in the original request to the controlling board
+
+shall be returned to the proper appropriation of the controlling
+
+board at this time.
+
+Notwithstanding any provisions of law providing for the
+
+deposit of revenues received by a state agency to the credit of
+
+a particular fund in the state treasury, whenever there is a
+
+temporary transfer of funds included in the emergency purposes
+
+appropriation of the controlling board pursuant to division (H)
+
+of this section, revenues received by any state agency receiving
+
+such a temporary transfer of funds shall, as directed by the
+
+controlling board, be transferred back to the emergency purposes
+
+appropriation.
+
+The board may delegate to the director of budget and
+
+management authority to approve transfers among items of
+
+appropriation under division (A) of this section.
+
+Sec. 301.31. (A) As used in this section:
+
+(1) "Data center" has the same meaning as in section
+
+4941.01 of the Revised Code.
+(2) "Qualifying data center" means a data center, the sole
+
+owner of which is not the state, a political subdivision, or a
+
+state institution of higher education. A "qualifying data
+
+Sub. H. B. No. 646
+
+Page 43
+
+center" does not include any data center located, in whole or in
+
+part, on real property owned by the United States government and
+
+leased to another person, or on other real property that is
+
+contiguous or adjacent to such federally owned property and
+
+developed as part of the same integrated data center or
+
+technology campus project, provided that the federal lease or
+
+other written agreement made in connection with the project is
+
+executed before the effective date of this section. For the
+
+purpose of this division, an integrated data center or
+
+technology campus project includes all phases of development,
+
+buildings, facilities, and related infrastructure developed or
+
+planned by the lessee, developer, or its affiliates, successors,
+
+or assigns, regardless of whether individual portions of the
+
+project are located on federally owned or other real property,
+
+provided that the federal lease or other written agreement
+
+establishing the project was executed before the effective date
+
+of this section.
+
+(3) "State institution of higher education" has the same
+meaning as in section 3345.011 of the Revised Code.
+(B) The owner of each qualifying data center and the
+
+county or counties in which the data center is located shall
+
+enter into an agreement pursuant to which the owner shall make
+
+one or more payments to the county or counties. If the data
+
+center is located in more than one county, only one agreement is
+
+required, but it shall be entered into with all of the
+
+applicable counties. The rate, basis, and term of the payment
+
+shall be set by the agreement. The agreement shall prescribe
+
+instructions for remitting the payment, if the qualifying data
+
+center is located in more than one county, include the
+
+allocation of the payment among those counties, and contain all
+
+necessary administrative provisions.
+
+Sub. H. B. No. 646
+
+(C) Revenue from any payment received under this section
+
+Page 44
+
+shall be credited to a special fund of the applicable county
+
+treasury or treasuries called the community benefit fund. The
+
+applicable board of county commissioners shall use revenue in
+
+the fund as follows:
+
+(1) Twenty-five per cent of such revenue shall be used to
+
+pay the capital costs of community beneficial structures, which
+
+may include housing, infrastructure, or community beneficial
+
+spaces.
+
+(2) The remaining seventy-five per cent of such revenue
+
+may be used pursuant to a resolution adopted by the board for
+
+any lawful purpose prescribed in that resolution, except that
+
+such revenue may not be transferred to the county's general fund
+
+or used to fund the current operating expenses or employee
+
+compensation costs of the county.
+
+(D)(1) The legislative authority of a municipal
+
+corporation or the board of trustees of a township in which a
+
+qualifying data center is located may adopt an ordinance or
+
+resolution expressing support for the development or operation
+
+of a qualifying data center and requesting the negotiation of an
+
+agreement under division (B) of this section. The ordinance or
+
+resolution shall identify the qualifying data center to which it
+
+applies and it shall be certified to the county or counties in
+
+which the data center is located. Upon adoption of the ordinance
+
+or resolution, the board or boards of county commissioners of
+
+the county or counties in which the qualifying data center is
+
+located has one hundred eighty-two days after the date the
+
+ordinance or resolution is adopted to execute an agreement under
+
+division (B) of this section. If an agreement is not entered
+
+into before the expiration of that period, the municipal
+
+Sub. H. B. No. 646
+
+Page 45
+
+corporation or township that adopted the ordinance or resolution
+
+may enter into the agreement with the owner of the qualifying
+
+data center pursuant to which the owner shall make one or more
+
+payments to the municipal corporation or township.
+
+(2) If a qualifying data center is located in more than
+
+one municipal corporation or township, the adoption of an
+
+ordinance or resolution under division (D)(1) of this section by
+
+any one municipal corporation or township shall be sufficient to
+
+commence the one-hundred-eighty-two-day period described in that
+
+division.
+
+(3) If a qualifying data center is located in more than
+
+one municipal corporation or township, only one agreement is
+
+required under division (D) of this section, but it shall be
+
+entered into with all of the municipal corporations or townships
+
+in which the data center is located. The agreement shall specify
+
+the rate, basis, and term of the payment and, if the data center
+
+is located in more than one municipal corporation or township,
+
+the allocation of the payment among those subdivisions. The
+
+agreement shall prescribe instructions for remitting the payment
+
+and contain all necessary administrative provisions. Revenue
+
+received by a township or municipal corporation from such
+
+payments shall be used by the legislative authority of the
+
+municipal corporation or the board of township trustees in the
+
+same manner as prescribed for counties under division (C) of
+
+this section, except that all references to the county shall be
+
+references to the municipal corporation or township, as
+
+applicable.
+
+(E) The requirement to enter into an agreement under
+
+division (B) of this section does not apply to a qualifying data
+
+center that has entered into a written agreement before the
+
+Sub. H. B. No. 646
+
+Page 46
+
+effective date of this section that relates to the data center
+
+and requires the owner to make payments to one or more political
+
+subdivisions serving the area of the data center. Division (D)
+
+of this section does not apply to such a data center.
+
+Sec. 301.32. (A) As used in this section:
+
+(1) "Qualifying data center" means a qualifying data
+
+center, as defined in section 301.31 of the Revised Code,
+
+provided that the real property that is the site of, or
+
+constitutes, the data center is subject to a tax incentive and
+
+the ordinance, resolution, or agreement authorizing the tax
+
+incentive was adopted or entered into on or after the effective
+
+date of this section. For the purposes of this division, a
+
+resolution, ordinance, or agreement does not "authorize a tax
+
+incentive" if it amends, renews, or extends an original
+
+resolution, ordinance, or agreement authorizing a tax incentive
+
+that was adopted before that date.
+
+(2) "Tax incentive" means an exemption from taxation
+
+authorized pursuant to Chapter 725. or 1728. or sections 3735.65
+
+to 3735.70, 5709.40 to 5709.43, 5709.61 to 5709.69, 5709.73 to
+
+5709.75, or 5709.78 to 5709.81 of the Revised Code, or any other
+
+section of the Revised Code under which a political subdivision
+
+authorizes the exemption of property from taxation, whether in
+
+whole or in part. "Tax incentive" does not include the exemption
+
+authorized by section 5727.76 of the Revised Code.
+
+(3) "Enhanced community benefit agreement" means an
+
+agreement entered into under division (B)(1) of this section.
+
+(B)(1) Each qualifying data center shall enter into an
+
+enhanced community benefit agreement with the municipal
+
+corporations, townships, and counties in which the data center
+
+Sub. H. B. No. 646
+
+Page 47
+
+is located. A single agreement shall include all of the
+
+municipal corporations, townships, and counties in which the
+
+data center is located. The agreement shall specify all of the
+
+following:
+
+(a) The qualifying data center's estimated peak demand
+
+capacity upon completion of the construction of the data center,
+
+in megawatts;
+
+(b) The rate of tax that will be charged annually under
+
+division (C) of this section, which shall be not less than
+
+twenty-five thousand dollars per megawatt of peak demand
+
+capacity per year.
+
+(c) The term of the agreement, in accordance with division
+(B)(2) of this section;
+
+(d) The time and manner that the qualifying data center
+
+will pay the tax imposed under division (C) of this section;
+
+(e) The order in which the property tax reduction
+
+authorized under section 319.306 of the Revised Code will be
+
+applied to owner-occupied homes located in eligible political
+
+subdivisions.
+
+(2) The term of an enhanced community benefit agreement
+
+shall begin in the year following the tax year in which any tax
+
+incentive first applies to the qualifying data center and shall
+
+end in the year following the last tax year in which any tax
+
+incentive applies to the qualifying data center.
+
+(3) When a political subdivision adopts a resolution or
+
+ordinance or enters into an agreement authorizing a tax
+
+incentive that qualifies a data center as a qualifying data
+
+center, the county auditor shall notify each other county,
+
+municipal corporation, or township in which the qualifying data
+
+Sub. H. B. No. 646
+
+Page 48
+
+center is or will be located of the resolution, ordinance, or
+
+agreement.
+
+(C)(1) For the purpose of funding property tax relief for
+
+homeowners, a tax is levied on the owner of a qualifying data
+
+center. The tax shall be levied annually on the peak demand
+
+capacity of the qualifying data center, at the rate specified in
+
+the enhanced community benefit agreement. The tax shall be
+
+reported and paid to the county treasurer of the county in which
+
+the qualifying data center is located in the time and manner
+
+specified in the enhanced community benefit agreement. If the
+
+qualifying data center is located in more than one county, the
+
+data center shall pay the tax to the county in which the
+
+greatest portion of the true value of the data center's real
+
+property is located. Each county treasurer shall prescribe
+
+instructions and forms for reporting and remitting the tax.
+
+(2) All revenue from a tax levied under division (C) of
+
+this section shall be credited to a special fund of the county
+
+treasury. The fund name shall include the phrase "enhanced
+
+community benefit fund" and a unique identifier for the
+
+qualifying data center. All interest earnings of such a fund
+
+shall be credited to that fund, notwithstanding section 135.351
+
+of the Revised Code. All money in the fund shall be used to
+
+reimburse taxing districts for the reduction under section
+
+319.306 of the Revised Code. The reduction shall be allowed in
+
+accordance with that section until there is no balance in the
+
+fund, regardless of whether the qualifying data center remains
+
+subject to a tax incentive.
+
+(D) A qualifying data center shall notify the political
+
+subdivisions included in an enhanced community benefit agreement
+
+if there is a change in the data center's peak demand capacity.
+
+Sub. H. B. No. 646
+
+Page 49
+
+Following such notice, the political subdivisions shall amend
+
+the agreement to revise the peak demand capacity upon which the
+
+tax charged under division (C) of this section is based and may
+
+amend the agreement to modify the rate of that tax.
+
+Sec. 319.306. (A) As used in this section:
+
+(1) "Qualifying data center" has the same meaning as in
+
+section 301.32 of the Revised Code.
+(2) "Owner-occupied home" means a homestead or
+
+manufactured or mobile home that qualifies for a reduction in
+
+taxes under division (B) of section 323.152 of the Revised Code.
+
+(3) "Taxes charged and payable" means real property taxes,
+
+and manufactured or mobile home taxes assessed pursuant to
+
+division (D)(2) of section 4503.06 of the Revised Code, that are
+
+charged and payable after any other exemption or reduction
+
+authorized under the Revised Code.
+
+(B) On or before the first day of April each year, the
+
+county treasurer shall report to the county auditor the total
+
+balance of each enhanced community benefit fund created in the
+
+county treasury under section 301.32 of the Revised Code and the
+
+name of the qualifying data center associated with the fund.
+
+(C)(1) A county auditor that receives a certification
+
+under division (B) of this section shall apply the amount
+
+certified with respect to a qualifying data center to reduce
+
+real property taxes and manufactured home taxes on owner-
+
+occupied homes in the following order:
+
+(a) First, owner-occupied homes located in any municipal
+
+corporation or township in which the qualifying data center is
+
+located;
+
+Sub. H. B. No. 646
+
+(b) Second, owner-occupied homes that are located in any
+
+Page 50
+
+city, local, or exempted village school district having
+
+territory in any municipal corporation or township in which the
+
+qualifying data center is located but that did not receive a
+
+reduction under division (C)(1)(a) of this section for the tax
+
+year;
+
+(c) Third, owner-occupied homes that are located in any
+
+county in which the qualifying data center is located but that
+
+did not receive a reduction under division (C)(1)(a) or (b) of
+
+this section for the tax year.
+
+(2) Real property taxes on eligible owner-occupied homes
+
+shall be reduced for the tax year that includes the
+
+certification under division (B) of this section. Manufactured
+
+home taxes on eligible owner-occupied homes shall be reduced for
+
+the following tax year.
+
+(3) For purposes of division (C) of this section, the
+
+amount available for reduction with respect to each group of
+
+owner-occupied homes described in divisions (C)(1)(a) to (c)
+
+equals the amount certified under division (B) of this section
+
+that remains after reductions have been allowed for all
+
+preceding groups of owner-occupied homes described in this
+
+division. For each owner-occupied home in a group, the reduction
+
+shall equal one of the following:
+
+(a) If the amount available for reduction for that group
+
+equals or exceeds the total taxes charged and payable against
+
+all owner-occupied homes within that group, the reduction for
+
+each owner-occupied home in that group shall equal the taxes
+
+charged and payable against the home.
+
+(b) If the amount available for reduction for that group
+
+Sub. H. B. No. 646
+
+Page 51
+
+is less than the total taxes charged and payable against all
+
+owner-occupied homes within that group, the reduction for each
+
+owner-occupied home in that group shall equal the amount
+
+obtained by multiplying the taxes charged and payable against
+
+the home by a fraction, the numerator of which is the amount
+
+available for reduction for the group and the denominator of
+
+which is the total taxes charged and payable against all owner-
+
+occupied homes within the group, and rounding the result down to
+
+the nearest dollar.
+
+No reduction shall be calculated for owner-occupied homes
+
+in the groups described in division (C)(1)(b) or (c) of this
+
+section unless an amount remains available for reduction after
+
+reductions have been allowed for the preceding group of owner-
+
+occupied homes.
+
+(4) Any amount certified under division (B) of this
+
+section that remains after all reductions authorized under
+
+division (C)(1) of this section have been applied shall remain
+
+in the applicable enhanced community benefit fund.
+
+(5) If a qualifying data center is located in more than
+
+one county, the county auditors of those counties shall jointly
+
+calculate the reductions authorized under this section.
+
+(6) For the purposes of divisions (C)(1)(a) and (b) of
+
+this section, an owner-occupied home located in territory that
+
+was annexed to a municipal corporation under Chapter 709. of the
+
+Revised Code but that remains part of a township is eligible for
+
+a reduction under this section in the same manner as other
+
+owner-occupied homes located in the municipal corporation, if
+
+the qualifying data center is located in the municipal
+
+corporation, or in the same manner as other owner-occupied homes
+
+located in the township, if the qualifying data center is
+
+Sub. H. B. No. 646
+
+located in the township.
+(D) The reduction authorized under this section shall be
+
+Page 52
+
+applied after any other exemption or reduction authorized under
+
+the Revised Code.
+
+(E)(1) On or before the fifteenth day of March and
+
+September of each year, the county auditor shall certify to the
+
+county treasurer one-half of the total amount of real property
+
+taxes that were reduced under this section for the preceding tax
+
+year and one-half of the total amount of manufactured home taxes
+
+that were reduced under this section for the current tax year in
+
+that county. If a qualifying data center is located in more than
+
+one county, the auditors of those counties shall make those
+
+certifications with respect to the owner-occupied homes located
+
+in each county. For any amount attributable to owner-occupied
+
+homes located in a county other than the county that collected
+
+the tax under section 301.32 of the Revised Code, the county
+
+treasurer of the county that collected the tax shall transfer
+
+the applicable amounts to the county treasurers of the counties
+
+that did not collect the tax, for deposit into the applicable
+
+enhanced community benefit fund in each county treasury.
+
+(2) Each county auditor shall provide for payment of the
+
+amounts calculated with respect to that county under division
+
+(E)(1) of this section from the applicable enhanced community
+
+benefit fund to the taxing districts in the county as though the
+
+total had been paid as taxes by each person for which taxes were
+
+reduced under this section.
+
+(F) If two or more qualifying data centers are located in
+
+the same municipal corporation, township, school district, or
+
+county, the reductions authorized under this section for owner-
+
+occupied homes located in that subdivision shall be reimbursed
+
+Sub. H. B. No. 646
+
+Page 53
+
+proportionately from the enhanced community benefit fund
+
+associated with each qualifying data center. The county auditor
+
+shall calculate a single reduction for each owner-occupied home
+
+under division (C)(1) of this section and shall allocate the
+
+cost of that reduction among the applicable enhanced community
+
+benefit funds. Money in each fund shall be allocated to make the
+
+payments required under division (E) of this section in the
+
+proportion that the balance of that fund bears to the aggregate
+
+balance of all enhanced community benefit funds associated with
+
+qualifying data centers located in that subdivision, as such
+
+balances are certified under division (B) of this section before
+
+any reductions are made for the year.
+
+(G) The reduction authorized under this section is subject
+
+to the same penalty provisions as provided in division (C)(3) of
+
+section 323.153 of the Revised Code as are applicable to the
+
+reduction authorized under division (B) of section 323.152 of
+
+the Revised Code. Any charges and penalties collected pursuant
+
+to this division shall be deposited into the applicable enhanced
+
+community benefit fund.
+
+(H) The county treasurer shall identify the reduction
+
+authorized under this section on tax bills delivered under
+
+section 323.13 or 4503.06 of the Revised Code as the "Data
+
+Center Community Benefit Credit."
+
+(I) Annually, each county auditor shall report to the
+
+department of taxation, in the form and manner prescribed by the
+
+department, the total amount of reductions and the average
+
+reduction allowed under this section to owner-occupied homes in
+
+the county for the preceding tax year, in the case of real
+
+property, or for the current tax year, in the case of property
+
+on the manufactured home tax list. The department shall compile
+
+Sub. H. B. No. 646
+
+and publish this information on the department's web site.
+
+Page 54
+
+Sec. 319.307. (A) As used in this section:
+
+(1) "Owner-occupied home" means a homestead or
+
+manufactured or mobile home that qualifies for a reduction in
+
+taxes under division (B) of section 323.152 of the Revised Code.
+
+(2) "Eligible home" means property that is included in a
+certification described in division (B)(1) of this section.
+(B)(1) On or before the first day of April of each year,
+
+beginning in 2028, a county auditor shall certify to the tax
+
+commissioner the number of owner-occupied homes in the county
+
+for the preceding tax year or, in the case of a home on the
+
+manufactured home tax list, for the current tax year.
+
+(2) Not later than the thirtieth day of April 2028 and
+
+each year thereafter, the tax commissioner shall determine
+
+whether the balance of the property tax reduction fund created
+
+under section 5739.21 of the Revised Code is sufficient to
+
+reduce the real property taxes and manufactured home taxes on
+
+each eligible home included in the certification under division
+
+(B)(1) of this section in that year by at least one hundred
+
+fifty dollars. If the balance is sufficient, the commissioner
+
+shall certify that determination to each county auditor and
+
+county treasurer.
+
+(C) When the tax commissioner makes a certification under
+
+division (B)(2) of this section, real property taxes or
+
+manufactured home taxes on each eligible home shall be reduced
+
+for the tax year that includes the certification, in the case of
+
+property on the real property tax list, or for the following tax
+
+year, in the case of property on the manufactured home tax list.
+
+The reduction shall equal one hundred fifty dollars.
+
+Sub. H. B. No. 646
+
+(D)(1) On or before the seventeenth day of March of each
+
+Page 55
+
+year, beginning in 2029, each county treasurer shall certify to
+
+the tax commissioner the total amount by which real property
+
+taxes and manufactured home taxes were reduced pursuant to
+
+division (C) of this section on first-half tax bills.
+
+(2) On or before the ninth day of September of each year,
+
+each county treasurer shall certify to the tax commissioner the
+
+total amount by which real property taxes and manufactured home
+
+taxes were reduced pursuant to division (C) of this section on
+
+second-half tax bills.
+
+(E) The tax commissioner, within sixty days after the
+
+receipt of a certification under division (D)(1) or (2) of this
+
+section, shall provide for payment to the county treasurer, from
+
+the property tax reduction fund, of the amount certified, which
+
+shall be credited upon receipt to the county's undivided income
+
+tax fund. Immediately upon receipt of funds into the county
+
+undivided income tax fund under this section, the treasurer
+
+shall distribute those funds among the taxing districts in the
+
+county as though the total had been paid as taxes by each person
+
+for whom taxes were reduced under division (C) of this section.
+
+(F) The reduction authorized under this section is subject
+
+to the same penalty provisions as provided in division (C)(3) of
+
+section 323.153 of the Revised Code as are applicable to the
+
+reduction authorized under division (B) of section 323.152 of
+
+the Revised Code. Any charges and penalties collected pursuant
+
+to this division shall be remitted to the department of taxation
+
+for deposit into the property tax reduction fund.
+
+(G) The reduction authorized under this section shall be
+
+applied after any other exemption or reduction authorized under
+
+the Revised Code other than the reduction allowed under section
+
+Sub. H. B. No. 646
+
+319.306 of the Revised Code.
+
+Page 56
+
+(H) The county treasurer shall identify the credit
+
+authorized under this section on each tax bill delivered under
+
+section 323.13 or 4503.06 of the Revised Code as the "Temporary
+
+State Property Tax Reduction Credit."
+
+Sec. 323.155. The tax bill prescribed under section
+
+323.131 of the Revised Code shall indicate the net amount of
+
+taxes due following the reductions in taxes under sections
+
+319.301, 319.302, 319.303, 319.304, 319.306, 319.307, 323.152,
+
+and 323.16 of the Revised Code.
+
+Any reduction in taxes under section 323.152 of the
+
+Revised Code shall be disregarded as income or resources in
+
+determining eligibility for any program or calculating any
+
+payment under Title LI of the Revised Code.
+
+Sec. 1521.301. (A) As used in sections 1521.301 to
+1521.303 of the Revised Code:
+(1) "Closed-loop water or liquid cooling system" and "data
+
+center" have the same meanings as in section 4941.01 of the
+
+Revised Code.
+
+(2) "Rules" means any rules adopted by the chief of the
+
+division of water resources under section 1521.303 of the
+
+Revised Code.
+
+(B) Any person that owns a data center or a major utility
+
+facility that is subject to regulation under Chapter 4906. of
+
+the Revised Code that solely supplies power to a data center
+
+shall accurately measure and report the consumptive use of water
+
+by such data center or major utility facility in accordance with
+
+section 1521.302 of the Revised Code and any rules.
+
+Sub. H. B. No. 646
+
+Page 57
+
+(C) Any person that owns a data center shall implement
+
+best industry practices for water conservation and water-use
+
+efficiency in the design, construction, and operation of the
+
+data center. Practices may include modern direct evaporative
+
+closed-loop water or liquid cooling systems or recirculating
+
+water systems, water reuse and recycling systems, high-
+
+efficiency cooling technologies, air-cooled or hybrid cooling
+
+systems where feasible, automated leak detection and monitoring
+
+technologies, use of nonpotable or reclaimed water sources where
+
+practicable, and other operational or engineering measures
+
+designed to minimize consumptive use and optimize water
+
+efficiency. Any design of a closed-loop water or liquid cooling
+
+system shall ensure waste streams may be properly treated and
+
+disposed of in accordance with any applicable laws.
+
+Sec. 1521.302. (A) Any person that owns a data center or a
+
+major utility facility that is subject to regulation under
+
+Chapter 4906. of the Revised Code that solely supplies power to
+
+a data center shall submit to the chief of the division of water
+
+resources a quarterly report, in a manner determined by the
+
+chief, that includes all of the following:
+
+(1) Documentation that the person that owns the data
+
+center or major utility facility has complied with best industry
+
+practices for water conservation in accordance with division (C)
+
+of section 1521.301 of the Revised Code;
+
+(2) The total consumptive use of water per day by the data
+
+center or the major utility facility for the previous quarter,
+
+which shall include a description of the total water consumption
+
+by source type, including potable, nonpotable, and reclaimed;
+
+Sub. H. B. No. 646
+
+(3) A description of any additional measures undertaken by
+
+Page 58
+
+the data center or major utility facility in the previous
+
+quarter to improve efficiency and reduce water consumption;
+
+(4) Any other information as the chief may require by
+
+rule.
+
+(B) When submitting information in accordance with
+
+division (A)(2) or, if applicable, (A)(4) of this section, the
+
+data center or major utility facility owner shall provide site
+
+measurements if reasonably available. If such measurements are
+
+not reasonably available, the owner shall use a consumptive-use
+
+coefficient.
+
+(C) If more than one person owns a data center or major
+
+utility facility, those owners may designate a single person or
+
+entity to submit the report in accordance with division (A) of
+
+this section for that data center or facility. A single complete
+
+report for the data center or facility satisfies the reporting
+
+obligations under that division.
+
+(D) The chief shall prepare an annual report that compiles
+
+data received in accordance with division (A) of this section
+
+from the previous calendar year. The chief shall submit the
+
+annual report to the speaker of the house of representatives,
+
+the senate president, and the house of representatives and
+
+senate committees that consider energy legislation and natural
+
+resources legislation within ninety days after preparing such
+
+report.
+
+Sec. 1521.303. (A) The chief of the division of water
+
+resources may adopt rules in accordance with Chapter 119. of the
+
+Revised Code that establish any of the following:
+
+(1) Standards for accurate measurement and reporting of
+
+Sub. H. B. No. 646
+
+consumptive use of water;
+
+Page 59
+
+(2) The consumptive use coefficient for data centers;
+
+(3) An annual nonrefundable fee to accompany the last
+
+quarterly report in a calendar year submitted under section
+
+1521.302 of the Revised Code, to be credited to the water
+
+management fund created under section 1521.22 of the Revised
+
+Code.
+
+(4) Any other provisions necessary to administer and
+
+enforce sections 1521.301 to 1521.303 of the Revised Code.
+
+(B) Notwithstanding any provision of section 121.95 of the
+
+Revised Code to the contrary, a regulatory restriction contained
+
+in a rule adopted under this section is not subject to sections
+
+121.95 to 121.953 of the Revised Code.
+
+Sec. 3745.015. There is hereby created in the state
+
+treasury the environmental protection fund consisting of money
+
+credited to the fund under division (A)(3) of section 3734.57
+
+and , division (E) of section 3714.07, and section 6111.70 of
+
+the Revised Code. The environmental protection agency shall use
+
+money in the fund to pay the agency's costs associated with
+
+administering and enforcing, or otherwise conducting activities
+
+under, this chapter and Chapters 3704., 3734., 3746., 3747.,
+
+3748., 3750., 3751., 3752., 3753., 5709., 6101., 6103., 6105.,
+
+6109., 6111., 6112., 6113., 6115., 6117., and 6119. of the
+
+Revised Code, including providing compliance assistance to small
+
+businesses. However, any fees credited to the fund under section
+
+6111.70 of the Revised Code shall be used to pay the agency's
+
+costs associated with implementing that section.
+
+Sec. 4113.25. (A) As used in this section:
+
+(1) "Data center" has the same meaning as in section
+
+Sub. H. B. No. 646
+
+4941.01 of the Revised Code.
+(2) "Owner" means a person authorized to enter into a
+contract for the construction of a data center.
+(B) Beginning on and after the effective date of this
+
+Page 60
+
+section, the owner of a data center shall use the owner's best
+
+efforts to ensure that individuals performing work for the
+
+construction of the data center are residents of this state.
+
+Sec. 4503.06. (A) The owner of each manufactured or mobile
+
+home that has acquired situs in this state shall pay either a
+
+real property tax pursuant to Title LVII of the Revised Code or
+
+a manufactured home tax pursuant to division (C) of this
+
+section.
+
+(B) The owner of a manufactured or mobile home shall pay
+real property taxes if either of the following applies:
+(1) The manufactured or mobile home acquired situs in the
+
+state or ownership in the home was transferred on or after
+
+January 1, 2000, and all of the following apply:
+
+(a) The home is affixed to a permanent foundation as
+
+defined in division (C)(5) of section 3781.06 of the Revised
+
+Code.
+
+(b) The home is located on land that is owned by the owner
+
+of the home.
+
+(c) The certificate of title has been inactivated by the
+
+clerk of the court of common pleas that issued it, pursuant to
+
+division (H) of section 4505.11 of the Revised Code.
+
+(2) The manufactured or mobile home acquired situs in the
+
+state or ownership in the home was transferred before January 1,
+
+2000, and all of the following apply:
+
+Sub. H. B. No. 646
+
+(a) The home is affixed to a permanent foundation as
+
+Page 61
+
+defined in division (C)(5) of section 3781.06 of the Revised
+
+Code.
+
+(b) The home is located on land that is owned by the owner
+
+of the home.
+(c) The owner of the home has elected to have the home
+
+taxed as real property and, pursuant to section 4505.11 of the
+
+Revised Code, has surrendered the certificate of title to the
+
+auditor of the county containing the taxing district in which
+
+the home has its situs, together with proof that all taxes have
+
+been paid.
+
+(d) The county auditor has placed the home on the real
+
+property tax list and delivered the certificate of title to the
+
+clerk of the court of common pleas that issued it and the clerk
+
+has inactivated the certificate.
+
+(C)(1) Any mobile or manufactured home that is not taxed
+
+as real property as provided in division (B) of this section is
+
+subject to an annual manufactured home tax, payable by the
+
+owner, for locating the home in this state. The tax as levied in
+
+this section is for the purpose of supplementing the general
+
+revenue funds of the local subdivisions in which the home has
+
+its situs pursuant to this section.
+
+(2) The year for which the manufactured home tax is levied
+
+commences on the first day of January and ends on the following
+
+thirty-first day of December. The state shall have the first
+
+lien on any manufactured or mobile home on the list for the
+
+amount of taxes, penalties, and interest charged against the
+
+owner of the home under this section. The lien of the state for
+
+the tax for a year shall attach on the first day of January to a
+
+Sub. H. B. No. 646
+
+Page 62
+
+home that has acquired situs on that date. The lien for a home
+
+that has not acquired situs on the first day of January, but
+
+that acquires situs during the year, shall attach on the next
+
+first day of January. The lien shall continue until the tax,
+
+including any penalty or interest, is paid.
+
+(3)(a) The situs of a manufactured or mobile home located
+
+in this state on the first day of January is the local taxing
+
+district in which the home is located on that date.
+
+(b) The situs of a manufactured or mobile home not located
+
+in this state on the first day of January, but located in this
+
+state subsequent to that date, is the local taxing district in
+
+which the home is located thirty days after it is acquired or
+
+first enters this state.
+
+(4) The tax is collected by and paid to the county
+
+treasurer of the county containing the taxing district in which
+
+the home has its situs.
+
+(D) The manufactured home tax shall be computed and
+
+assessed by the county auditor of the county containing the
+
+taxing district in which the home has its situs as follows:
+
+(1) On a home that acquired situs in this state prior to
+January 1, 2000:
+
+(a) By multiplying the assessable value of the home by the
+
+tax rate of the taxing district in which the home has its situs,
+
+and deducting from the product thus obtained any reduction
+
+authorized under section 4503.065 of the Revised Code. The tax
+
+levied under this formula shall not be less than thirty-six
+
+dollars, unless the home qualifies for a reduction in assessable
+
+value under section 4503.065 of the Revised Code, in which case
+
+there shall be no minimum tax and the tax shall be the amount
+
+Sub. H. B. No. 646
+
+Page 63
+
+calculated under this division.
+
+(b) The assessable value of the home shall be forty per
+
+cent of the amount arrived at by the following computation:
+
+(i) If the cost to the owner, or market value at time of
+
+purchase, whichever is greater, of the home includes the
+
+furnishings and equipment, such cost or market value shall be
+
+multiplied according to the following schedule:
+
+A
+
+For the first calendar year in which the
+
+x
+
+80%
+
+home is owned by the current owner
+B
+
+2nd calendar year
+
+x
+
+75%
+
+C
+
+3rd "
+
+x
+
+70%
+
+D
+
+4th "
+
+x
+
+65%
+
+E
+
+5th "
+
+x
+
+60%
+
+F
+
+6th "
+
+x
+
+55%
+
+G
+
+7th "
+
+x
+
+50%
+
+H
+
+8th "
+
+x
+
+45%
+
+I
+
+9th "
+
+x
+
+40%
+
+J
+
+10th and each year thereafter
+
+x
+
+35%
+
+The first calendar year means any period between the first
+
+day of January and the thirty-first day of December of the first
+
+year.
+
+Sub. H. B. No. 646
+
+Page 64
+
+(ii) If the cost to the owner, or market value at the time
+
+of purchase, whichever is greater, of the home does not include
+
+the furnishings and equipment, such cost or market value shall
+
+be multiplied according to the following schedule:
+
+A
+
+For the first calendar year in which the
+
+x
+
+95%
+
+home is owned by the current owner
+B
+
+2nd calendar year
+
+x
+
+90%
+
+C
+
+3rd "
+
+x
+
+85%
+
+D
+
+4th "
+
+x
+
+80%
+
+E
+
+5th "
+
+x
+
+75%
+
+F
+
+6th "
+
+x
+
+70%
+
+G
+
+7th "
+
+x
+
+65%
+
+H
+
+8th "
+
+x
+
+60%
+
+I
+
+9th "
+
+x
+
+55%
+
+J
+
+10th and each year thereafter
+
+x
+
+50%
+
+The first calendar year means any period between the first
+
+day of January and the thirty-first day of December of the first
+
+year.
+
+(2) On a home in which ownership was transferred or that
+
+first acquired situs in this state on or after January 1, 2000:
+
+(a) By multiplying the assessable value of the home by the
+
+Sub. H. B. No. 646
+
+Page 65
+
+effective tax rate, as defined in section 323.08 of the Revised
+
+Code, for residential real property of the taxing district in
+
+which the home has its situs, and deducting from the product
+
+thus obtained the reductions required or authorized under
+
+section 319.302, 319.303, 319.304, 319.306, 319.307, or 4503.065
+
+or division (B) of section 323.152 of the Revised Code.
+
+(b) The assessable value of the home shall be thirty-five
+
+per cent of its true value as determined under division (L) of
+
+this section.
+
+(3) On or before the fifteenth day of January each year,
+
+the county auditor shall record the assessable value and the
+
+amount of tax on the manufactured or mobile home on the tax list
+
+and deliver a duplicate of the list to the county treasurer. In
+
+the case of an emergency as defined in section 323.17 of the
+
+Revised Code, the tax commissioner, by journal entry, may extend
+
+the times for delivery of the duplicate for an additional
+
+fifteen days upon receiving a written application from the
+
+county auditor regarding an extension for the delivery of the
+
+duplicate, or from the county treasurer regarding an extension
+
+of the time for the billing and collection of taxes. The
+
+application shall contain a statement describing the emergency
+
+that will cause the unavoidable delay and must be received by
+
+the tax commissioner on or before the last day of the month
+
+preceding the day delivery of the duplicate is otherwise
+
+required. When an extension is granted for delivery of the
+
+duplicate, the time period for payment of taxes shall be
+
+extended for a like period of time. When a delay in the closing
+
+of a tax collection period becomes unavoidable, the tax
+
+commissioner, upon application by the county auditor and county
+
+treasurer, may order the time for payment of taxes to be
+
+extended if the tax commissioner determines that penalties have
+
+Sub. H. B. No. 646
+
+Page 66
+
+accrued or would otherwise accrue for reasons beyond the control
+
+of the taxpayers of the county. The order shall prescribe the
+
+final extended date for payment of taxes for that collection
+
+period.
+
+(4) After January 1, 1999, the owner of a manufactured or
+
+mobile home taxed pursuant to division (D)(1) of this section
+
+may elect to have the home taxed pursuant to division (D)(2) of
+
+this section by filing a written request with the county auditor
+
+of the taxing district in which the home is located on or before
+
+the first day of December of any year. Upon the filing of the
+
+request, the county auditor shall determine whether all taxes
+
+levied under division (D)(1) of this section have been paid, and
+
+if those taxes have been paid, the county auditor shall tax the
+
+manufactured or mobile home pursuant to division (D)(2) of this
+
+section commencing in the next tax year.
+
+(5) A manufactured or mobile home that acquired situs in
+
+this state prior to January 1, 2000, shall be taxed pursuant to
+
+division (D)(2) of this section if no manufactured home tax had
+
+been paid for the home and the home was not exempted from
+
+taxation pursuant to division (E) of this section for the year
+
+for which the taxes were not paid.
+
+(6)(a) Immediately upon receipt of any manufactured home
+
+tax duplicate from the county auditor, but not less than twenty
+
+days prior to the last date on which the first one-half taxes
+
+may be paid without penalty as prescribed in division (F) of
+
+this section, the county treasurer shall cause to be prepared
+
+and mailed or delivered to each person charged on that duplicate
+
+with taxes, or to an agent designated by such person, the tax
+
+bill prescribed by the tax commissioner under division (D)(7) of
+
+this section. When taxes are paid by installments, the county
+
+Sub. H. B. No. 646
+
+Page 67
+
+treasurer shall mail or deliver to each person charged on such
+
+duplicate or the agent designated by that person a second tax
+
+bill showing the amount due at the time of the second tax
+
+collection. The second half tax bill shall be mailed or
+
+delivered at least twenty days prior to the close of the second
+
+half tax collection period. A change in the mailing address,
+
+electronic mail address, or telephone number of any tax bill
+
+shall be made in writing to the county treasurer. Failure to
+
+receive a bill required by this section does not excuse failure
+
+or delay to pay any taxes shown on the bill or, except as
+
+provided in division (B)(1) of section 5715.39 of the Revised
+
+Code, avoid any penalty, interest, or charge for such delay.
+
+A policy adopted by a county treasurer under division (A)
+
+(2) of section 323.13 of the Revised Code shall also allow any
+
+person required to receive a tax bill under division (D)(6)(a)
+
+of this section to request electronic delivery of that tax bill
+
+in the same manner. A person may rescind such a request in the
+
+same manner as a request made under division (A)(2) of section
+
+323.13 of the Revised Code. The request shall terminate upon a
+
+change in the name of the person charged with the taxes pursuant
+
+to section 4503.061 of the Revised Code.
+
+(b) After delivery of the copy of the delinquent
+
+manufactured home tax list under division (H) of this section,
+
+the county treasurer may prepare and mail to each person in
+
+whose name a home is listed an additional tax bill showing the
+
+total amount of delinquent taxes charged against the home as
+
+shown on the list. The tax bill shall include a notice that the
+
+interest charge prescribed by division (G) of this section has
+
+begun to accrue.
+
+(7) Each tax bill prepared and mailed or delivered under
+
+Sub. H. B. No. 646
+
+Page 68
+
+division (D)(6) of this section shall be in the form and contain
+
+the information required by the tax commissioner. The
+
+commissioner may prescribe different forms for each county and
+
+may authorize the county auditor to make up tax bills and tax
+
+receipts to be used by the county treasurer. The tax bill shall
+
+not contain or be mailed or delivered with any information or
+
+material that is not required by this section or that is not
+
+authorized by section 321.45 of the Revised Code or by the tax
+
+commissioner. In addition to the information required by the
+
+commissioner, each tax bill shall contain the following
+
+information:
+
+(a) The taxes levied and the taxes charged and payable
+against the manufactured or mobile home;
+
+(b) The following notice: "Notice: If the taxes are not
+
+paid within sixty days after the county auditor delivers the
+
+delinquent manufactured home tax list to the county treasurer,
+
+you and your home may be subject to collection proceedings for
+
+tax delinquency." Failure to provide such notice has no effect
+
+upon the validity of any tax judgment to which a home may be
+
+subjected.
+
+(c) In the case of manufactured or mobile homes taxed
+
+under division (D)(2) of this section, the following additional
+
+information:
+
+(i) The effective tax rate. The words "effective tax rate"
+shall appear in boldface type.
+
+(ii) The following notice: "Notice: If the taxes charged
+
+against this home have been reduced by the 2-1/2 per cent tax
+
+reduction for residences occupied by the owner but the home is
+
+not a residence occupied by the owner, the owner must notify the
+
+Sub. H. B. No. 646
+
+Page 69
+
+county auditor's office not later than March 31 of the year for
+
+which the taxes are due. Failure to do so may result in the
+
+owner being convicted of a fourth degree misdemeanor, which is
+
+punishable by imprisonment up to 30 days, a fine up to $250, or
+
+both, and in the owner having to repay the amount by which the
+
+taxes were erroneously or illegally reduced, plus any interest
+
+that may apply.
+
+If the taxes charged against this home have not been
+
+reduced by the 2-1/2 per cent tax reduction and the home is a
+
+residence occupied by the owner, the home may qualify for the
+
+tax reduction. To obtain an application for the tax reduction or
+
+further information, the owner may contact the county auditor's
+
+office at __________ (insert the address and telephone number of
+
+the county auditor's office)."
+
+(E)(1) A manufactured or mobile home is not subject to
+this section when any of the following applies:
+(a) It is taxable as personal property pursuant to section
+
+5709.01 of the Revised Code. Any manufactured or mobile home
+
+that is used as a residence shall be subject to this section and
+
+shall not be taxable as personal property pursuant to section
+
+5709.01 of the Revised Code.
+
+(b) It bears a license plate issued by any state other
+
+than this state unless the home is in this state in excess of an
+
+accumulative period of thirty days in any calendar year.
+
+(c) The annual tax has been paid on the home in this state
+for the current year.
+
+(d) The tax commissioner has determined, pursuant to
+
+section 5715.27 of the Revised Code, that the property is exempt
+
+from taxation, or would be exempt from taxation under Chapter
+
+Sub. H. B. No. 646
+
+Page 70
+
+5709. of the Revised Code if it were classified as real
+
+property.
+
+(2) A travel trailer or park trailer, as these terms are
+
+defined in section 4501.01 of the Revised Code, is not subject
+
+to this section if it is unused or unoccupied and stored at the
+
+owner's normal place of residence or at a recognized storage
+
+facility.
+
+(3) A travel trailer or park trailer, as these terms are
+
+defined in section 4501.01 of the Revised Code, is subject to
+
+this section and shall be taxed as a manufactured or mobile home
+
+if it has a situs longer than thirty days in one location and is
+
+connected to existing utilities, unless either of the following
+
+applies:
+
+(a) The situs is in a state facility or a camping or park
+
+area as defined in division (C), (Q), (S), or (V) of section
+
+3729.01 of the Revised Code.
+
+(b) The situs is in a camping or park area that is a tract
+
+of land that has been limited to recreational use by deed or
+
+zoning restrictions and subdivided for sale of five or more
+
+individual lots for the express or implied purpose of occupancy
+
+by either self-contained recreational vehicles as defined in
+
+division (T) of section 3729.01 of the Revised Code or by
+
+dependent recreational vehicles as defined in division (D) of
+
+section 3729.01 of the Revised Code.
+
+(F) Except as provided in division (D)(3) of this section,
+the manufactured home tax is due and payable as follows:
+
+(1) When a manufactured or mobile home has a situs in this
+
+state, as provided in this section, on the first day of January,
+
+one-half of the amount of the tax is due and payable on or
+
+Sub. H. B. No. 646
+
+Page 71
+
+before the first day of March and the balance is due and payable
+
+on or before the thirty-first day of July. At the option of the
+
+owner of the home, the tax for the entire year may be paid in
+
+full on the first day of March.
+
+(2) When a manufactured or mobile home first acquires a
+
+situs in this state after the first day of January, no tax is
+
+due and payable for that year.
+
+(G)(1)(a) Except as otherwise provided in division (G)(1)
+
+(b) of this section, if one-half of the current taxes charged
+
+under this section against a manufactured or mobile home,
+
+together with the full amount of any delinquent taxes, are not
+
+paid on or before the first day of March in that year, or on or
+
+before the last day for such payment as extended pursuant to
+
+section 4503.063 of the Revised Code, a penalty of ten per cent
+
+shall be charged against the unpaid balance of such half of the
+
+current taxes. If the total amount of all such taxes is not paid
+
+on or before the thirty-first day of July, next thereafter, or
+
+on or before the last day for payment as extended pursuant to
+
+section 4503.063 of the Revised Code, a like penalty shall be
+
+charged on the balance of the total amount of the unpaid current
+
+taxes.
+
+(b) After a valid delinquent tax contract that includes
+
+unpaid current taxes from a first-half collection period
+
+described in division (F) of this section has been entered into
+
+under section 323.31 of the Revised Code, no ten per cent
+
+penalty shall be charged against such taxes after the second-
+
+half collection period while the delinquent tax contract remains
+
+in effect. On the day a delinquent tax contract becomes void,
+
+the ten per cent penalty shall be charged against such taxes and
+
+shall equal the amount of penalty that would have been charged
+
+Sub. H. B. No. 646
+
+Page 72
+
+against unpaid current taxes outstanding on the date on which
+
+the second-half penalty would have been charged thereon under
+
+division (G)(1)(a) of this section if the contract had not been
+
+in effect.
+
+(2)(a) On the first day of the month following the last
+
+day the second installment of taxes may be paid without penalty
+
+beginning in 2000, interest shall be charged against and
+
+computed on all delinquent taxes other than the current taxes
+
+that became delinquent taxes at the close of the last day such
+
+second installment could be paid without penalty. The charge
+
+shall be for interest that accrued during the period that began
+
+on the preceding first day of December and ended on the last day
+
+of the month that included the last date such second installment
+
+could be paid without penalty. The interest shall be computed at
+
+the rate per annum prescribed by section 5703.47 of the Revised
+
+Code and shall be entered as a separate item on the delinquent
+
+manufactured home tax list compiled under division (H) of this
+
+section.
+
+(b) On the first day of December beginning in 2000, the
+
+interest shall be charged against and computed on all delinquent
+
+taxes. The charge shall be for interest that accrued during the
+
+period that began on the first day of the month following the
+
+last date prescribed for the payment of the second installment
+
+of taxes in the current year and ended on the immediately
+
+preceding last day of November. The interest shall be computed
+
+at the rate per annum prescribed by section 5703.47 of the
+
+Revised Code and shall be entered as a separate item on the
+
+delinquent manufactured home tax list.
+
+(c) After a valid undertaking has been entered into for
+the payment of any delinquent taxes, no interest shall be
+
+Sub. H. B. No. 646
+
+Page 73
+
+charged against such delinquent taxes while the undertaking
+
+remains in effect in compliance with section 323.31 of the
+
+Revised Code. If a valid undertaking becomes void, interest
+
+shall be charged against the delinquent taxes for the periods
+
+that interest was not permitted to be charged while the
+
+undertaking was in effect. The interest shall be charged on the
+
+day the undertaking becomes void and shall equal the amount of
+
+interest that would have been charged against the unpaid
+
+delinquent taxes outstanding on the dates on which interest
+
+would have been charged thereon under divisions (G)(1) and (2)
+
+of this section had the undertaking not been in effect.
+
+(3) If the full amount of the taxes due at either of the
+
+times prescribed by division (F) of this section is paid within
+
+ten days after such time, the county treasurer shall waive the
+
+collection of and the county auditor shall remit one-half of the
+
+penalty provided for in this division for failure to make that
+
+payment by the prescribed time.
+
+(4) The treasurer shall compile and deliver to the county
+
+auditor a list of all tax payments the treasurer has received as
+
+provided in division (G)(3) of this section. The list shall
+
+include any information required by the auditor for the
+
+remission of the penalties waived by the treasurer. The taxes so
+
+collected shall be included in the settlement next succeeding
+
+the settlement then in process.
+
+(H)(1) The county auditor shall compile annually a
+
+"delinquent manufactured home tax list" consisting of homes the
+
+county treasurer's records indicate have taxes that were not
+
+paid within the time prescribed by divisions (D)(3) and (F) of
+
+this section, have taxes that remain unpaid from prior years, or
+
+have unpaid tax penalties or interest that have been assessed.
+
+Sub. H. B. No. 646
+
+Page 74
+
+(2) Within thirty days after the settlement under division
+
+(H)(2) of section 321.24 of the Revised Code, the county auditor
+
+shall deliver a copy of the delinquent manufactured home tax
+
+list to the county treasurer. The auditor shall update and
+
+publish the delinquent manufactured home tax list annually in
+
+the same manner as delinquent real property tax lists are
+
+published. The county auditor may apportion the cost of
+
+publishing the list among taxing districts in proportion to the
+
+amount of delinquent manufactured home taxes so published that
+
+each taxing district is entitled to receive upon collection of
+
+those taxes, or the county auditor may charge the owner of a
+
+home on the list a flat fee established under section 319.54 of
+
+the Revised Code for the cost of publishing the list and, if the
+
+fee is not paid, may place the fee upon the delinquent
+
+manufactured home tax list as a lien on the listed home, to be
+
+collected as other manufactured home taxes.
+
+(3) When taxes, penalties, or interest are charged against
+
+a person on the delinquent manufactured home tax list and are
+
+not paid within sixty days after the list is delivered to the
+
+county treasurer, the county treasurer shall, in addition to any
+
+other remedy provided by law for the collection of taxes,
+
+penalties, and interest, enforce collection of such taxes,
+
+penalties, and interest by civil action in the name of the
+
+treasurer against the owner for the recovery of the unpaid taxes
+
+following the procedures for the recovery of delinquent real
+
+property taxes in sections 323.25 to 323.28 of the Revised Code.
+
+The action may be brought in municipal or county court, provided
+
+the amount charged does not exceed the monetary limitations for
+
+original jurisdiction for civil actions in those courts.
+
+It is sufficient, having made proper parties to the suit,
+for the county treasurer to allege in the treasurer's bill of
+
+Sub. H. B. No. 646
+
+Page 75
+
+particulars or petition that the taxes stand chargeable on the
+
+books of the county treasurer against such person, that they are
+
+due and unpaid, and that such person is indebted in the amount
+
+of taxes appearing to be due the county. The treasurer need not
+
+set forth any other matter relating thereto. If it is found on
+
+the trial of the action that the person is indebted to the
+
+state, judgment shall be rendered in favor of the county
+
+treasurer prosecuting the action. The judgment debtor is not
+
+entitled to the benefit of any law for stay of execution or
+
+exemption of property from levy or sale on execution in the
+
+enforcement of the judgment.
+
+Upon the filing of an entry of confirmation of sale or an
+
+order of forfeiture in a proceeding brought under this division,
+
+title to the manufactured or mobile home shall be in the
+
+purchaser. The clerk of courts shall issue a certificate of
+
+title to the purchaser upon presentation of proof of filing of
+
+the entry of confirmation or order and, in the case of a
+
+forfeiture, presentation of the county auditor's certificate of
+
+sale.
+
+(I) The total amount of taxes collected shall be
+
+distributed in the following manner: four per cent shall be
+
+allowed as compensation to the county auditor for the county
+
+auditor's service in assessing the taxes; two per cent shall be
+
+allowed as compensation to the county treasurer for the services
+
+the county treasurer renders as a result of the tax levied by
+
+this section. Such amounts shall be paid into the county
+
+treasury, to the credit of the county general revenue fund, on
+
+the warrant of the county auditor. Fees to be paid to the credit
+
+of the real estate assessment fund shall be collected pursuant
+
+to division (C) of section 319.54 of the Revised Code and paid
+
+into the county treasury, on the warrant of the county auditor.
+
+Sub. H. B. No. 646
+
+Page 76
+
+The balance of the taxes collected shall be distributed among
+
+the taxing subdivisions of the county in which the taxes are
+
+collected and paid in the same proportions that the amount of
+
+manufactured home tax levied by each taxing subdivision of the
+
+county in the current tax year bears to the amount of such tax
+
+levied by all such subdivisions in the county in the current tax
+
+year. The taxes levied and revenues collected under this section
+
+shall be in lieu of any general property tax and any tax levied
+
+with respect to the privilege of using or occupying a
+
+manufactured or mobile home in this state except as provided in
+
+sections 4503.04 and 5741.02 of the Revised Code.
+
+(J) An agreement to purchase or a bill of sale for a
+
+manufactured home shall show whether or not the furnishings and
+
+equipment are included in the purchase price.
+
+(K) If the county treasurer and the county prosecuting
+
+attorney agree that an item charged on the delinquent
+
+manufactured home tax list is uncollectible, they shall certify
+
+that determination and the reasons to the county board of
+
+revision. If the board determines the amount is uncollectible,
+
+it shall certify its determination to the county auditor, who
+
+shall strike the item from the list.
+
+(L)(1) The county auditor shall appraise at its true value
+
+any manufactured or mobile home in which ownership is
+
+transferred or which first acquires situs in this state on or
+
+after January 1, 2000, and any manufactured or mobile home the
+
+owner of which has elected, under division (D)(4) of this
+
+section, to have the home taxed under division (D)(2) of this
+
+section. The true value shall include the value of the home, any
+
+additions, and any fixtures, but not any furnishings in the
+
+home. In determining the true value of a manufactured or mobile
+
+Sub. H. B. No. 646
+
+Page 77
+
+home, the auditor shall consider all facts and circumstances
+
+relating to the value of the home, including its age, its
+
+capacity to function as a residence, any obsolete
+
+characteristics, and other factors that may tend to prove its
+
+true value.
+
+(2)(a) If a manufactured or mobile home has been the
+
+subject of an arm's length sale between a willing seller and a
+
+willing buyer within a reasonable length of time prior to the
+
+determination of true value, the county auditor shall consider
+
+the sale price of the home to be the true value for taxation
+
+purposes.
+
+(b) The sale price in an arm's length transaction between
+
+a willing seller and a willing buyer shall not be considered the
+
+true value of the home if either of the following occurred after
+
+the sale:
+
+(i) The home has lost value due to a casualty.
+
+(ii) An addition or fixture has been added to the home.
+
+(3) The county auditor shall have each home viewed and
+
+appraised at least once in each six-year period in the same year
+
+in which real property in the county is appraised pursuant to
+
+Chapter 5713. of the Revised Code, and shall update the
+
+appraised values in the third calendar year following the
+
+appraisal. The person viewing or appraising a home may enter the
+
+home to determine by actual view any additions or fixtures that
+
+have been added since the last appraisal. In conducting the
+
+appraisals and establishing the true value, the auditor shall
+
+follow the procedures set forth for appraising real property in
+
+sections 5713.01 and 5713.03 of the Revised Code.
+
+(4) The county auditor shall place the true value of each
+
+Sub. H. B. No. 646
+
+Page 78
+
+home on the manufactured home tax list upon completion of an
+
+appraisal.
+
+(5)(a) If the county auditor changes the true value of a
+
+home, the auditor shall notify the owner of the home in writing,
+
+delivered by mail or in person. The notice shall be given at
+
+least thirty days prior to the issuance of any tax bill that
+
+reflects the change. Failure to receive the notice does not
+
+invalidate any proceeding under this section.
+
+(b) Any owner of a home or any other person or party that
+
+would be authorized to file a complaint under division (A) of
+
+section 5715.19 of the Revised Code if the home was real
+
+property may file a complaint against the true value of the home
+
+as appraised under this section. The complaint shall be filed
+
+with the county auditor on or before the thirty-first day of
+
+March of the current tax year or the date of closing of the
+
+collection for the first half of manufactured home taxes for the
+
+current tax year, whichever is later. The auditor shall present
+
+to the county board of revision all complaints filed with the
+
+auditor under this section. The board shall hear and investigate
+
+the complaint and may take action on it as provided under
+
+sections 5715.11 to 5715.19 of the Revised Code.
+
+(c) If the county board of revision determines, pursuant
+
+to a complaint against the valuation of a manufactured or mobile
+
+home filed under this section, that the amount of taxes,
+
+assessments, or other charges paid was in excess of the amount
+
+due based on the valuation as finally determined, then the
+
+overpayment shall be refunded in the manner prescribed in
+
+section 5715.22 of the Revised Code.
+
+(d) Payment of all or part of a tax under this section for
+any year for which a complaint is pending before the county
+
+Sub. H. B. No. 646
+
+Page 79
+
+board of revision does not abate the complaint or in any way
+
+affect the hearing and determination thereof.
+
+(M) If the county auditor determines that any tax or other
+
+charge or any part thereof has been erroneously charged as a
+
+result of a clerical error as defined in section 319.35 of the
+
+Revised Code, the county auditor shall call the attention of the
+
+county board of revision to the erroneous charges. If the board
+
+finds that the taxes or other charges have been erroneously
+
+charged or collected, it shall certify the finding to the
+
+auditor. Upon receipt of the certification, the auditor shall
+
+remove the erroneous charges on the manufactured home tax list
+
+or delinquent manufactured home tax list in the same manner as
+
+is prescribed in section 319.35 of the Revised Code for
+
+erroneous charges against real property, and refund any
+
+erroneous charges that have been collected, with interest, in
+
+the same manner as is prescribed in section 319.36 of the
+
+Revised Code for erroneous charges against real property.
+
+(N) As used in this section and section 4503.061 of the
+Revised Code:
+
+(1) "Manufactured home taxes" includes taxes, penalties,
+
+and interest charged under division (C) or (G) of this section
+
+and any penalties charged under division (G) or (H)(5) of
+
+section 4503.061 of the Revised Code.
+
+(2) "Current taxes" means all manufactured home taxes
+
+charged against a manufactured or mobile home that have not
+
+appeared on the manufactured home tax list for any prior year.
+
+Current taxes become delinquent taxes if they remain unpaid
+
+after the last day prescribed for payment of the second
+
+installment of current taxes without penalty, whether or not
+
+they have been certified delinquent.
+
+Sub. H. B. No. 646
+
+Page 80
+
+(3) "Delinquent taxes" means:
+
+(a) Any manufactured home taxes that were charged against
+
+a manufactured or mobile home for a prior year, including any
+
+penalties or interest charged for a prior year and the costs of
+
+publication under division (H)(2) of this section, and that
+
+remain unpaid;
+
+(b) Any current manufactured home taxes charged against a
+
+manufactured or mobile home that remain unpaid after the last
+
+day prescribed for payment of the second installment of current
+
+taxes without penalty, whether or not they have been certified
+
+delinquent, including any penalties or interest and the costs of
+
+publication under division (H)(2) of this section.
+
+Sec. 4582.432. (A) As used in this section:
+
+(1) "Capital leaseback agreement" means the sale or
+
+transfer of property by a port authority to another person
+
+contemporaneously followed by the leasing of the property to the
+
+port authority.
+
+(2) "Data center" has the same meaning as defined in
+section 4941.01 of the Revised Code.
+(B) Notwithstanding any section of the Revised Code to the
+
+contrary, a port authority shall not enter into a capital
+
+leaseback agreement for a data center project located outside
+
+the authority's territorial jurisdiction.
+
+Sec. 4941.01. As used in this chapter:
+
+(A) "Closed-loop water or liquid cooling system" means a
+
+sealed cooling process in which the same water or coolant
+
+circulates continuously with de minimis withdrawal from waters
+
+of the state or discharge into waters of the state.
+
+Sub. H. B. No. 646
+
+Page 81
+
+(B) "Data center" means one or more buildings or physical
+
+facilities or infrastructure, located on a single real property
+
+parcel or on contiguous, adjacent, or otherwise aggregated real
+
+property parcels requiring peak demand capacity that is greater
+
+than twenty-five megawatts at a single building or physical
+
+location and that are used primarily or exclusively for digital
+
+information services such as the management, storage,
+
+processing, and dissemination of electronic data and information
+
+through the use of computer systems, servers, networking
+
+equipment, and related components, including equipment cooling
+
+systems, or virtual currency mining.
+
+(C) "Electric distribution utility" and "energy storage"
+
+have the same meanings as in section 4928.01 of the Revised
+
+Code.
+
+(D) "Former coal mine" means a location that was, but is
+
+no longer, used in connection with the extraction of coal from
+
+its natural deposit in the earth.
+
+(E) "Mercantile customer self-power system" has the same
+meaning as in section 4928.73 of the Revised Code.
+
+(F) "Preferred location" means any of the following:
+
+(1) Property that has been issued a covenant not to sue
+
+under section 3746.12 of the Revised Code;
+
+(2) A vacant space;
+
+(3) A former coal mine.
+
+(G) "Standard service offer" means a standard service
+
+offer under section 4928.141 of the Revised Code.
+
+(H) "Vacant space" means any building or floor of a
+
+building, which has been unoccupied, abandoned, idled, or
+
+Sub. H. B. No. 646
+
+Page 82
+
+underused for industrial, commercial, or institutional purposes
+
+for the twelve months immediately preceding the date that
+
+construction commences on a data center, excluding a temporary
+
+unoccupied state due to a change in tenants, pause of
+
+operations, or active renovation, rehabilitation, or other
+
+substantial improvements intended to return a building to
+
+operational use.
+
+(I)(1) "Virtual currency" means any type of digital unit
+
+that is used as a medium of exchange or a form of digitally
+
+stored value or that is incorporated into payment system
+
+technology and that may or may not have a centralized repository
+
+or administrator, including digital units of exchange that are
+
+created or obtained by computing or manufacturing effort.
+
+(2) "Virtual currency" does not include digital units of
+exchange that are used as follows:
+(a) Solely within online gaming platforms with no market
+or application outside of such gaming platforms;
+(b) Exclusively as part of a consumer affinity or rewards
+
+program, and can be applied solely as payment for purchases with
+
+the issuer or other designated merchants, but cannot be
+
+converted into or redeemed for fiat currency.
+
+(J) "Virtual currency mining" means the process by which
+
+individuals or other entities use data, computer code,
+
+calculations, and any other computing process to validate
+
+transactions involving virtual currency and earn virtual
+
+currency as compensation.
+
+Sec. 4941.02. (A) As of the effective date of this
+
+section, each new data center in this state with an aggregate
+
+monthly maximum demand of greater than one hundred megawatts
+
+Sub. H. B. No. 646
+
+Page 83
+
+that is not located on a preferred location, and each new data
+
+center in this state with an aggregate monthly maximum demand of
+
+greater than five hundred megawatts that is located on a
+
+preferred location, shall be supplied with all of its
+
+electricity using any or all of the following sources that must
+
+offset any consumption from the electrical grid by the data
+
+center:
+
+(1) One or more electric generating facilities constructed
+to supply electricity to the data center;
+(2) One or more generation or power supply arrangements to
+
+supply electricity to the data center, including any of the
+
+following:
+
+(a) Mercantile customer self-power systems;
+
+(b) Customer-generator projects;
+
+(c) Co-located load arrangements regulated by the federal
+
+energy regulatory commission;
+
+(d) Purchase power agreements;
+
+(e) Only if at least one of the sources described in
+
+division (A)(1) or divisions (A)(2)(a) to (d) of this section is
+
+used, qualified market solutions of a regional transmission
+
+organization approved by the federal energy regulatory
+
+commission and having the responsibility for maintaining
+
+reliability in all or part of this state.
+
+(3) Only if at least one of the sources described in
+
+division (A)(1) or divisions (A)(2)(a) to (d) of this section is
+
+used, service through a tariff approved by the public utilities
+
+commission under section 4941.04 of the Revised Code.
+
+(4) Capacity that is accredited by a regional transmission
+
+Sub. H. B. No. 646
+
+Page 84
+
+organization approved by the federal energy regulatory
+
+commission and having the responsibility for maintaining
+
+reliability in all or part of this state and is produced by an
+
+onsite energy storage facility. Capacity for purposes of
+
+division (A)(4) of this section is calculated using the
+
+effective load carrying capability set by the regional
+
+transmission organization.
+
+(B) An electric distribution utility shall have no
+
+obligation to provide a standard service offer to a data center
+
+subject to this section.
+
+(C) The nameplate capacity of any electric generating
+
+facility built, purchased, or upgraded for purposes of division
+
+(A)(1) of this section shall be determined by multiplying the
+
+nameplate capacity of the generating facility by the federal
+
+energy regulatory commission reliability factor.
+
+Sec. 4941.03. Notwithstanding any provision of the Revised
+Code to the contrary:
+
+(A) All direct costs associated with providing retail
+
+distribution and generation electric service to data centers and
+
+costs associated with complying with section 4941.02 of the
+
+Revised Code, shall be allocated and recovered solely from data
+
+center operators.
+
+(B) The full cost of any transmission electric service
+
+that a data center operator requires and the full cost of any
+
+transmission infrastructure built to serve them, regardless of
+
+whether they take the electric service that they request, as
+
+determined by the federal energy regulatory commission
+
+rulemaking in accordance with section 2107 of the "Bipartisan
+
+American Affordability and Jobs Act of 2026," Pub. L. 119-155,
+
+Sub. H. B. No. 646
+
+Page 85
+
+shall be allocated and recovered solely from data center
+
+operators.
+
+(C) No other electric service customer in this state,
+
+other than a data center operator, shall pay any amount
+
+described in division (A) or (B) of this section.
+
+(D) An electric distribution utility shall not provide a
+standard service offer to a data center.
+Sec. 4941.04. Notwithstanding any provision of the Revised
+Code to the contrary:
+(A) Except as provided in section 4941.05 of the Revised
+
+Code, not later than sixty days after the effective date of this
+
+section, each electric distribution utility that does not have a
+
+currently approved data center tariff that incorporates a
+
+separate set of terms and conditions for data center operators
+
+shall file a tariff with the public utilities commission that
+
+classifies data centers as a separate rate class and allocates
+
+electric service costs for data centers to data center
+
+operators. The data center tariff filing may set minimum
+
+requirements for any of the following regarding data centers:
+
+(1) Demand percentage;
+
+(2) Collateral;
+
+(3) Term length;
+
+(4) Exit and termination fees;
+
+(5) Any other factors deemed necessary and essential to
+
+ensure protection for all other electric service customers in
+
+this state.
+
+(B) The commission shall ensure that a tariff under this
+
+Sub. H. B. No. 646
+
+Page 86
+
+section complies with sections 4905.22 and 4941.03 of the
+
+Revised Code.
+
+Sec. 4941.05. (A) Except as provided in division (B) of
+
+this section, sections 4941.02 and 4941.04 of the Revised Code
+
+do not apply to data center operators, or the owner or
+
+developer, that have energized with an electric distribution
+
+utility prior to the effective date of this section.
+
+(B) Sections 4941.02 and 4941.04 of the Revised Code apply
+
+to a data center operator described in division (A) of this
+
+section if that operator makes a material capacity increase, as
+
+determined by the public utilities commission.
+
+(C) With respect to an electric distribution utility that
+
+already has an approved tariff that specifically addresses
+
+service to data center operators as of the effective date of
+
+this section, sections 4941.02 to 4941.04 of the Revised Code
+
+shall apply and the commission shall confirm that the existing
+
+tariff complies with sections 4941.02 to 4941.04 of the Revised
+
+Code.
+
+(D) If there is a public utility proposal for a new tariff
+
+to specifically address service to data center operators as of
+
+the effective date of this section, the commission shall
+
+consider the proposal under sections 4941.02 to 4941.04 of the
+
+Revised Code.
+
+Sec. 4941.06. (A) The public utilities commission shall
+
+adopt rules necessary to implement this chapter, including any
+
+necessary fees.
+
+(B) Notwithstanding any provision of section 121.95 of the
+
+Revised Code to the contrary, a regulatory restriction contained
+
+in a rule adopted under this section is not subject to sections
+
+Sub. H. B. No. 646
+
+121.95 to 121.953 of the Revised Code.
+
+Page 87
+
+Sec. 5705.29. This section does not apply to a subdivision
+
+or taxing unit for which the county budget commission has waived
+
+the requirement to adopt a tax budget pursuant to section
+
+5705.281 of the Revised Code. The tax budget shall present the
+
+following information:
+
+(A)(1) A statement of the necessary current operating
+
+expenses for the ensuing fiscal year for each department and
+
+division of the subdivision, classified as to personal services
+
+and other expenses, and the fund from which such expenditures
+
+are to be made. Except in the case of a school district, this
+
+estimate may include a contingent expense not designated for any
+
+particular purpose, and not to exceed three per cent of the
+
+total amount of appropriations for current expenses. In the case
+
+of a school district, this estimate may include a contingent
+
+expense not designated for any particular purpose and not to
+
+exceed thirteen per cent of the total amount of appropriations
+
+for current expenses.
+
+(2) A statement of the expenditures for the ensuing fiscal
+
+year necessary for permanent improvements, exclusive of any
+
+expense to be paid from bond issues, classified as to the
+
+improvements contemplated by the subdivision and the fund from
+
+which such expenditures are to be made;
+
+(3) The amounts required for the payment of final
+judgments;
+(4) A statement of expenditures for the ensuing fiscal
+
+year necessary for any purpose for which a special levy is
+
+authorized, and the fund from which such expenditures are to be
+
+made;
+
+Sub. H. B. No. 646
+
+Page 88
+
+(5) Comparative statements, so far as possible, in
+
+parallel columns of corresponding items of expenditures for the
+
+current fiscal year, including a statement of estimated expenses
+
+to the end of that fiscal year, and the two preceding fiscal
+
+years.
+
+(B)(1) An estimate of receipts from other sources than the
+
+general property tax during the ensuing fiscal year, which shall
+
+include an estimate of unencumbered balances at the end of the
+
+current fiscal year, and the funds to which such estimated
+
+receipts are credited;
+
+(2) The amount each fund requires from the general
+
+property tax, which shall be the difference between the
+
+contemplated expenditure from the fund and the estimated
+
+receipts, as provided in this section. The section of the
+
+Revised Code under which the tax is authorized shall be set
+
+forth.
+
+(3) Comparative statements, so far as possible, in
+
+parallel columns of taxes and other revenues for the current
+
+fiscal year and the two preceding fiscal years;
+
+(4) Comparative statements, so far as possible, in
+
+parallel columns of all funds in control of the subdivision for
+
+the current fiscal year and the two preceding fiscal years not
+
+already included in the tax budget pursuant to divisions (B)(1)
+
+to (3) of this section.
+
+(C)(1) The amount required for debt charges;
+
+(2) The estimated receipts from sources other than the tax
+
+levy for payment of such debt charges, including the proceeds of
+
+refunding bonds to be issued to refund bonds maturing in the
+
+next succeeding fiscal year;
+
+Sub. H. B. No. 646
+
+Page 89
+
+(3) The net amount for which a tax levy shall be made,
+
+classified as to bonds authorized and issued prior to January 1,
+
+1922, and those authorized and issued subsequent to such date,
+
+and as to what portion of the levy will be within and what in
+
+excess of the ten-mill limitation.
+
+(D) An estimate of amounts from taxes authorized to be
+
+levied in excess of the ten-mill limitation on the tax rate, and
+
+the fund to which such amounts will be credited, together with
+
+the sections of the Revised Code under which each such tax is
+
+exempted from all limitations on the tax rate.
+
+(E) If the taxing unit estimates that it will collect more
+
+revenue in the succeeding fiscal year than in the current fiscal
+
+year from any tax levied within the ten-mill limitation or due
+
+to the operation of division (E) of section 319.301 of the
+
+Revised Code, a declaration of the taxing unit's intent to
+
+collect the additional revenue or to forgo all or a portion of
+
+the additional revenue.
+
+(F)(1) A board of education may include in its budget for
+
+the fiscal year in which a levy proposed under section 5705.194,
+
+5705.199, 5705.21, 5705.213, or 5705.219, a property tax levy
+
+proposed under section 5748.09, or the original levy under
+
+section 5705.212 of the Revised Code is first extended on the
+
+tax list and duplicate an estimate of expenditures to be known
+
+as a voluntary contingency reserve balance, which shall not be
+
+greater than twenty-five per cent of the total amount of the
+
+levy estimated to be available for appropriation in such year.
+
+(2) A board of education may include in its budget for the
+
+fiscal year following the year in which a levy proposed under
+
+section 5705.194, 5705.199, 5705.21, 5705.213, or 5705.219, a
+
+property tax levy proposed under section 5748.09, or the
+
+Sub. H. B. No. 646
+
+Page 90
+
+original levy under section 5705.212 of the Revised Code is
+
+first extended on the tax list and duplicate an estimate of
+
+expenditures to be known as a voluntary contingency reserve
+
+balance, which shall not be greater than twenty per cent of the
+
+amount of the levy estimated to be available for appropriation
+
+in such year.
+
+(3) Except as provided in division (F)(4) of this section,
+
+the full amount of any reserve balance the board includes in its
+
+budget shall be retained by the county auditor and county
+
+treasurer out of the first semiannual settlement of taxes until
+
+the beginning of the next succeeding fiscal year, and thereupon,
+
+with the depository interest apportioned thereto, it shall be
+
+turned over to the board of education, to be used for the
+
+purposes of such fiscal year.
+
+(4) A board of education, by a two-thirds vote of all
+
+members of the board, may appropriate any amount withheld as a
+
+voluntary contingency reserve balance during the fiscal year for
+
+any lawful purpose, provided that prior to such appropriation
+
+the board of education has authorized the expenditure of all
+
+amounts appropriated for contingencies under section 5705.40 of
+
+the Revised Code. Upon request by the board of education, the
+
+county auditor shall draw a warrant on the district's account in
+
+the county treasury payable to the district in the amount
+
+requested.
+
+(G) Property tax revenue the taxing unit received in the
+
+preceding fiscal year and an estimate of such revenue that the
+
+taxing unit will receive in the current fiscal year from real
+
+property that is the site of, or constitutes, a data center, as
+
+that term is defined in section 122.17 of the Revised Code. Such
+
+information shall be presented in the aggregate as well as for
+
+Sub. H. B. No. 646
+
+Page 91
+
+each of the taxing unit's levies. Upon request, the county
+
+auditor shall furnish to the taxing unit the information
+
+required under division (G) of this section.
+
+Sec. 5709.94. (A) As used in this section:
+
+(1) "Data center" has the same meaning as in section
+
+122.17 of the Revised Code.
+(2) "Nonqualifying data center" means a data center that
+
+has an aggregate monthly maximum demand that is less than
+
+twenty-five megawatts.
+
+(3) "Qualifying data center" means a data center that is
+not a nonqualifying data center.
+(B) Notwithstanding anything in the Revised Code to the
+contrary:
+
+(1) Real or tangible personal property that is within the
+
+operational boundary of a nonqualifying data center may not be
+
+exempted from taxation pursuant to Chapters 725. and 1728. or
+
+sections 3735.65 to 3735.70, 5709.40 to 5709.43, 5709.61 to
+
+5709.69, 5709.73 to 5709.75, or 5709.78 to 5709.81 of the
+
+Revised Code, or any other section of the Revised Code under
+
+which a political subdivision authorizes the exemption of
+
+property from taxation, whether in whole or in part.
+
+Division (B)(1) of this section does not apply to an
+exemption authorized by section 5727.76 of the Revised Code.
+(2) Not more than fifty per cent of the increased value of
+
+real property or tangible personal property that is within the
+
+operational boundary of a qualifying data center may be exempted
+
+from taxation pursuant to Chapters 725. and 1728. or sections
+
+3735.65 to 3735.70, 5709.40 to 5709.43, 5709.61 to 5709.69,
+
+Sub. H. B. No. 646
+
+Page 92
+
+5709.73 to 5709.75, or 5709.78 to 5709.81 of the Revised Code,
+
+or any other section of the Revised Code under which a political
+
+subdivision authorizes the exemption of property from taxation,
+
+and only the increased value may be so exempted.
+
+Division (B)(2) of this section does not apply to an
+exemption authorized by section 5727.76 of the Revised Code.
+An ordinance or resolution creating an incentive district
+
+under division (C) of section 5709.40 or 5709.73 or division (B)
+
+of section 5709.78 of the Revised Code may apply a different
+
+exemption percentage to real property that is within the
+
+operational boundary of a qualifying data center than the
+
+exemption percentage that applies to other real property within
+
+the incentive district.
+
+Sec. 5739.031. (A) Upon application, the tax commissioner
+
+may issue a direct payment permit that authorizes a consumer to
+
+pay the sales tax levied by or pursuant to section 5739.02,
+
+5739.021, 5739.023, or 5739.026 of the Revised Code or the use
+
+tax levied by or pursuant to section 5741.02, 5741.021,
+
+5741.022, or 5741.023 of the Revised Code directly to the state
+
+and waives the collection of the tax by the vendor or seller if
+
+payment directly to the state would improve compliance and
+
+increase the efficiency of the administration of the tax. The
+
+commissioner may adopt rules establishing the criteria for the
+
+issuance of such permits.
+
+(B) Each permit holder, on or before the twenty-third day
+
+of each month, shall make and file with the tax commissioner a
+
+return for the preceding month in such form as is prescribed by
+
+the commissioner and shall pay the tax shown on the return to be
+
+due. The return shall show the sum of the prices of taxable
+
+merchandise used and taxable services received, the amount of
+
+Sub. H. B. No. 646
+
+Page 93
+
+tax due from the permit holder, the portion of the tax that is
+
+qualifying data center tax revenue, as defined in section
+
+5739.21 of the Revised Code, and such other information as the
+
+commissioner deems necessary. The commissioner, upon written
+
+request by the permit holder, may extend the time for making and
+
+filing returns and paying the tax. If the commissioner
+
+determines that a permit holder's tax liability is not such as
+
+to merit monthly filing, the commissioner may authorize the
+
+permit holder to file returns and pay the tax at less frequent
+
+intervals.
+
+Any permit holder required to file a return and pay the
+
+tax under this section whose total payment for any calendar year
+
+equals or exceeds the amount shown in section 5739.032 of the
+
+Revised Code shall make each payment required by this section in
+
+the second ensuing and each succeeding year electronically as
+
+prescribed by, and on or before the dates specified in, section
+
+5739.032 of the Revised Code, except as otherwise prescribed by
+
+that section.
+
+(C) For purposes of reporting and remitting the tax, the
+
+price of tangible personal property or services purchased by, or
+
+of tangible personal property produced by, the permit holder
+
+shall be determined under division (G) of section 5741.01 of the
+
+Revised Code. Except as otherwise provided in division (E) of
+
+section 5739.033 of the Revised Code, the situs of any purchase
+
+transaction made by the permit holder is the location where the
+
+tangible personal property or service is received by the permit
+
+holder.
+
+(D) It shall be the duty of every permit holder required
+
+to make a return and pay its tax under this section to keep and
+
+preserve suitable records of purchases together with invoices of
+
+Sub. H. B. No. 646
+
+Page 94
+
+purchases, bills of lading, asset ledgers, depreciation
+
+schedules, transfer journals, and such other primary and
+
+secondary records and documents in such form as the commissioner
+
+requires. All such records and other documents shall be open
+
+during business hours to the inspection of the tax commissioner,
+
+and shall be preserved for a period of four years, unless the
+
+commissioner, in writing, has authorized their destruction or
+
+disposal at an earlier date, or by order or by reason of a
+
+waiver of the four-year time limitation pursuant to section
+
+5739.16 of the Revised Code requires that they be kept longer.
+
+(E) A permit granted pursuant to this section shall
+
+continue to be valid until surrendered by the holder or canceled
+
+for cause by the tax commissioner.
+
+(F) Persons who hold a direct payment permit that has not
+
+been canceled shall not be required to issue exemption
+
+certificates and shall not be required to pay the tax as
+
+prescribed in sections 5739.03, 5739.033, and 5741.12 of the
+
+Revised Code. Such persons shall notify vendors and sellers from
+
+whom purchases of tangible personal property or services are
+
+made, of their direct payment permit number and that the tax is
+
+being paid directly to the state. Upon receipt of such notice,
+
+such vendor or seller shall be absolved from all duties and
+
+liabilities imposed by section 5739.03 or 5741.04 of the Revised
+
+Code with respect to sales of tangible personal property or
+
+services to such permit holder.
+
+Vendors and sellers who make sales upon which the tax is
+
+not collected by reason of the provisions of this section shall
+
+maintain records in such manner that the amount involved and
+
+identity of the purchaser may be ascertained. The receipts from
+
+such sales shall not be subject to the tax levied in section
+
+Sub. H. B. No. 646
+
+5739.10 of the Revised Code.
+
+Page 95
+
+Upon the cancellation or surrender of a direct payment
+
+permit, the provisions of sections 5739.03, 5741.04, and 5741.12
+
+of the Revised Code shall immediately apply to all purchases
+
+made subsequent to such cancellation or surrender by the person
+
+who previously held such permit, and such person shall so notify
+
+vendors and sellers from whom purchases of tangible personal
+
+property or services are made, in writing, prior to or at the
+
+time of the first purchase after such cancellation or surrender.
+
+Upon receipt of such notice, the vendor shall be subject to the
+
+provisions of sections 5739.03 and 5739.10 of the Revised Code
+
+and the seller shall be subject to the provisions of section
+
+5741.04 of the Revised Code, with respect to all sales
+
+subsequently made to such person. Failure of any such person to
+
+notify vendors or sellers from whom purchases of tangible
+
+personal property or services are made of the cancellation or
+
+surrender of a direct payment permit shall be considered as a
+
+refusal to pay the tax by the person required to issue such
+
+notice.
+
+Sec. 5739.12. (A)(1) Each person who has or is required to
+
+have a vendor's license, on or before the twenty-third day of
+
+each month, shall make and file a return for the preceding month
+
+in the form prescribed by the tax commissioner, and shall pay
+
+the tax shown on the return to be due. The return shall be filed
+
+electronically using the Ohio business gateway, as defined in
+
+section 718.01 of the Revised Code, the Ohio telefile system, or
+
+any other electronic means prescribed by the commissioner.
+
+Payment of the tax shown on the return to be due shall be made
+
+electronically in a manner approved by the commissioner. The
+
+commissioner may require a vendor that operates from multiple
+
+locations or has multiple vendor's licenses to report all tax
+
+Sub. H. B. No. 646
+
+Page 96
+
+liabilities on one consolidated return. The return shall show
+
+the amount of tax due from the vendor to the state for the
+
+period covered by the return, the portion of the tax that is
+
+qualifying data center tax revenue, as defined in section
+
+5739.21 of the Revised Code, and such other information as the
+
+commissioner deems necessary for the proper administration of
+
+this chapter. The commissioner may extend the time for making
+
+and filing returns and paying the tax, and may require that the
+
+return for the last month of any annual or semiannual period, as
+
+determined by the commissioner, be a reconciliation return
+
+detailing the vendor's sales activity for the preceding annual
+
+or semiannual period. The reconciliation return shall be filed
+
+by the last day of the month following the last month of the
+
+annual or semiannual period. The commissioner may remit all or
+
+any part of amounts or penalties that may become due under this
+
+chapter and may adopt rules relating thereto. Such return shall
+
+be filed electronically as directed by the tax commissioner, and
+
+payment of the amount of tax shown to be due thereon, after
+
+deduction of any discount provided for under this section, shall
+
+be made electronically in a manner approved by the tax
+
+commissioner.
+
+(2) Any person required to file returns and make payments
+
+electronically under division (A)(1) of this section may apply
+
+to the tax commissioner on a form prescribed by the commissioner
+
+to be excused from that requirement. For good cause shown, the
+
+commissioner may excuse the person from that requirement and may
+
+permit the person to file the returns and make the payments
+
+required by this section by nonelectronic means.
+
+(B)(1) If the return is filed and the amount of tax shown
+
+thereon to be due is paid on or before the date such return is
+
+required to be filed, the vendor shall be entitled to a discount
+
+Sub. H. B. No. 646
+
+Page 97
+
+of three-fourths of one per cent of the amount shown to be due
+
+on the return. The amount of the discount on the basis of sales
+
+other than the sales, including leases, of motor vehicles shall
+
+not exceed seven hundred fifty dollars per vendor's license for
+
+each month covered by the return.
+
+(2) A vendor that has selected a certified service
+
+provider as its agent shall not be entitled to the discount if
+
+the certified service provider receives a monetary allowance
+
+pursuant to section 5739.06 of the Revised Code for performing
+
+the vendor's sales and use tax functions in this state. Amounts
+
+paid to the clerk of courts pursuant to section 4505.06 of the
+
+Revised Code shall be subject to the applicable discount. The
+
+discount shall be in consideration for prompt payment to the
+
+clerk of courts and for other services performed by the vendor
+
+in the collection of the tax.
+
+(C)(1) Upon application to the tax commissioner, a vendor
+
+who is required to file monthly returns may be relieved of the
+
+requirement to report and pay the actual tax due, provided that
+
+the vendor agrees to remit to the commissioner payment of not
+
+less than an amount determined by the commissioner to be the
+
+average monthly tax liability of the vendor, based upon a review
+
+of the returns or other information pertaining to such vendor
+
+for a period of not less than six months nor more than two years
+
+immediately preceding the filing of the application. Vendors who
+
+agree to the above conditions shall make and file an annual or
+
+semiannual reconciliation return, as prescribed by the
+
+commissioner. The reconciliation return shall be filed
+
+electronically as directed by the tax commissioner, and payment
+
+of the amount of tax shown to be due thereon, after deduction of
+
+any discount provided in this section, shall be made
+
+electronically in a manner approved by the commissioner. Failure
+
+Sub. H. B. No. 646
+
+Page 98
+
+of a vendor to comply with any of the above conditions may
+
+result in immediate reinstatement of the requirement of
+
+reporting and paying the actual tax liability on each monthly
+
+return, and the commissioner may at the commissioner's
+
+discretion deny the vendor the right to report and pay based
+
+upon the average monthly liability for a period not to exceed
+
+two years. The amount ascertained by the commissioner to be the
+
+average monthly tax liability of a vendor may be adjusted, based
+
+upon a review of the returns or other information pertaining to
+
+the vendor for a period of not less than six months nor more
+
+than two years preceding such adjustment.
+
+(2) The commissioner may authorize vendors whose tax
+
+liability is not such as to merit monthly returns, as
+
+ascertained by the commissioner upon the basis of administrative
+
+costs to the state, to make and file returns at less frequent
+
+intervals. When returns are filed at less frequent intervals in
+
+accordance with such authorization, the vendor shall be allowed
+
+the discount provided in this section in consideration for
+
+prompt payment with the return, provided the return is filed and
+
+payment is made of the amount of tax shown to be due thereon, at
+
+the time specified by the commissioner, but a vendor that has
+
+selected a certified service provider as its agent shall not be
+
+entitled to the discount.
+
+(D) Any vendor who fails to file a return or to pay the
+
+full amount of the tax shown on the return to be due in the
+
+manner prescribed under this section and the rules of the
+
+commissioner may, for each such return, be required to forfeit
+
+and pay into the state treasury an additional charge not
+
+exceeding fifty dollars or ten per cent of the tax required to
+
+be paid for the reporting period, whichever is greater, as
+
+revenue arising from the tax imposed by this chapter, and such
+
+Sub. H. B. No. 646
+
+Page 99
+
+sum may be collected by assessment in the manner provided in
+
+section 5739.13 of the Revised Code. The commissioner may remit
+
+all or a portion of the additional charge and may adopt rules
+
+relating to the imposition and remission of the additional
+
+charge.
+
+(E) If the amount required to be collected by a vendor
+
+from consumers is in excess of the applicable percentage of the
+
+vendor's receipts from sales that are taxable under section
+
+5739.02 of the Revised Code, or in the case of sales subject to
+
+a tax levied pursuant to section 5739.021, 5739.023, or 5739.026
+
+of the Revised Code, in excess of the percentage equal to the
+
+aggregate rate of such taxes and the tax levied by section
+
+5739.02 of the Revised Code, such excess shall be remitted along
+
+with the remittance of the amount of tax due under section
+
+5739.10 of the Revised Code.
+
+(F) The commissioner, if the commissioner deems it
+
+necessary in order to insure the payment of the tax imposed by
+
+this chapter, may require returns and payments to be made for
+
+other than monthly periods.
+
+(G) Any vendor required to file a return and pay the tax
+
+under this section whose total payment for a year equals or
+
+exceeds the amount shown in division (A) of section 5739.122 of
+
+the Revised Code is subject to the accelerated tax payment
+
+requirements in divisions (B) and (C) of that section. For a
+
+vendor that operates from multiple locations or has multiple
+
+vendor's licenses, in determining whether the vendor's total
+
+payment equals or exceeds the amount shown in division (A) of
+
+that section, the vendor's total payment amount shall be the
+
+amount of the vendor's total tax liability for the previous
+
+calendar year for all of the vendor's locations or licenses.
+
+Sub. H. B. No. 646
+
+Sec. 5739.21. (A) One hundred per cent of all money
+
+Page 100
+
+deposited into the state treasury under sections 5739.01 to
+
+5739.31 of the Revised Code that is not required to be
+
+distributed as provided in section 5739.102 of the Revised Code
+
+or division (B) or (E) of this section shall be credited to the
+
+general revenue fund.
+
+(B)(1) In any case where any county or transit authority
+
+has levied a tax or taxes pursuant to section 5739.021,
+
+5739.023, or 5739.026 of the Revised Code, the tax commissioner
+
+shall, within forty-five days after the end of each month,
+
+determine and certify to the director of budget and management
+
+the amount of the proceeds of such tax or taxes received during
+
+that month from billings and assessments, or associated with tax
+
+returns or reports filed during that month, to be returned to
+
+the county or transit authority levying the tax or taxes. The
+
+amount to be returned to each county and transit authority shall
+
+be a fraction of the aggregate amount of money collected with
+
+respect to each area in which one or more of such taxes are
+
+concurrently in effect with the tax levied by section 5739.02 of
+
+the Revised Code. The numerator of the fraction is the rate of
+
+the tax levied by the county or transit authority and the
+
+denominator of the fraction is the aggregate rate of such taxes
+
+applicable to such area. The amount to be returned to each
+
+county or transit authority shall be reduced by the amount of
+
+any refunds of county or transit authority tax paid pursuant to
+
+section 5739.07 of the Revised Code during the same month, or
+
+transfers made pursuant to division (B)(2) of section 5703.052
+
+of the Revised Code.
+
+(2) On a periodic basis, using the best information
+
+available, the tax commissioner shall distribute any amount of a
+
+county or transit authority tax that cannot be distributed under
+
+Sub. H. B. No. 646
+
+Page 101
+
+division (B)(1) of this section. Through audit or other means,
+
+the commissioner shall attempt to obtain the information
+
+necessary to make the distribution as provided under that
+
+division and, on receipt of that information, shall make
+
+adjustments to distributions previously made under this
+
+division.
+
+(3) Eight and thirty-three one-hundredths of one per cent
+
+of the revenue collected from the tax due under division (A) of
+
+section 5739.029 of the Revised Code shall be distributed to the
+
+county where the sale of the motor vehicle is sitused under
+
+section 5739.033 of the Revised Code. The amount to be so
+
+distributed to the county shall be apportioned on the basis of
+
+the rates of taxes the county levies pursuant to sections
+
+5739.021 and 5739.026 of the Revised Code, as applicable, and
+
+shall be credited to the funds of the county as provided in
+
+divisions (A) and (B) of section 5739.211 of the Revised Code.
+
+(C) The aggregate amount to be returned to any county or
+
+transit authority shall be reduced by one per cent, which shall
+
+be certified directly to the credit of the local sales tax
+
+administrative fund, which is hereby created in the state
+
+treasury. For the purpose of determining the amount to be
+
+returned to a county and transit authority in which the rate of
+
+tax imposed by the transit authority has been reduced under
+
+section 5739.028 of the Revised Code, the tax commissioner shall
+
+use the respective rates of tax imposed by the county or transit
+
+authority that results from the change in the rates authorized
+
+under that section.
+
+(D) The director of budget and management shall transfer,
+
+from the same funds and in the same proportions specified in
+
+division (A) of this section, to the permissive tax distribution
+
+Sub. H. B. No. 646
+
+Page 102
+
+fund created by division (B)(1) of section 4301.423 of the
+
+Revised Code and to the local sales tax administrative fund, the
+
+amounts certified by the tax commissioner. The tax commissioner
+
+shall then, on or before the twentieth day of the month in which
+
+such certification is made, provide for payment of such
+
+respective amounts to the county treasurer and to the fiscal
+
+officer of the transit authority levying the tax or taxes. The
+
+amount transferred to the local sales tax administrative fund is
+
+for use by the tax commissioner in defraying costs incurred in
+
+administering such taxes levied by a county or transit
+
+authority.
+
+(E)(1) As used in division (E) of this section:
+
+(a) "Data center vendor" means a vendor that remits
+
+qualifying data center tax revenue, including a person that
+
+remits such revenue pursuant to a direct payment permit issued
+
+under section 5739.031 of the Revised Code.
+
+(b) "Data center" means a data center, as defined in
+section 122.17 of the Revised Code.
+(c) "Qualifying data center tax revenue" means revenue
+
+from a tax levied under section 5739.02 of the Revised Code on
+
+computer data center equipment, as that term is defined in
+
+section 122.175 of the Revised Code, for a data center.
+
+(2) Qualifying data center tax revenue remitted by a data
+
+center vendor on or after the effective date of this amendment
+
+shall be credited to the property tax reduction fund, which is
+
+created in the state treasury. Revenue in the property tax
+
+reduction fund shall be used by the department of taxation to
+
+reimburse subdivisions and taxing units for revenue forgone by
+
+property tax credits authorized in section 319.307 of the
+
+Sub. H. B. No. 646
+
+Revised Code.
+(3) The tax commissioner may adopt rules as necessary to
+administer division (E) of this section.
+Sec. 6111.70. (A) As used in this section, "data center"
+has the same meaning as in section 4941.01 of the Revised Code.
+(B)(1) A data center owner or operator shall install and
+
+Page 103
+
+utilize a wastewater quality monitoring system or wastewater
+
+quality testing procedure to monitor the data center's
+
+wastewater discharge in accordance with rules adopted under this
+
+section.
+
+(2) The environmental protection agency shall test, on a
+
+quarterly basis, each data center's wastewater discharge in a
+
+manner determined by the director of environmental protection
+
+and in accordance with division (D) of this section. The agency
+
+shall provide a copy of the testing results to the data center's
+
+owner or operator.
+
+(3) A data center owner or operator shall submit a
+
+quarterly report to the director regarding the data center's
+
+wastewater quality measurements from the prior quarter conducted
+
+in accordance with the wastewater testing and methodology plan
+
+required in rules adopted under this section. The quarterly
+
+report shall include the testing results described in division
+
+(B)(2) of this section and a description of any anomalies that
+
+the wastewater quality monitoring system or wastewater quality
+
+testing procedure detected during the respective quarter in
+
+accordance with rules adopted under this section.
+
+(C) Not later than sixty days after the effective date of
+
+this section, the director shall adopt rules in accordance with
+
+Chapter 119. of the Revised Code establishing a wastewater
+
+Sub. H. B. No. 646
+
+Page 104
+
+testing and methodology plan for data centers. Such rules also
+
+shall establish the manner in which a data center owner or
+
+operator must report wastewater quality data.
+
+(D) When conducting any testing under this section, the
+
+environmental protection agency or a data center owner or
+
+operator, as applicable, shall test water at the point the water
+
+enters the data center to establish the baseline contamination
+
+level for such water. The baseline contamination level shall be
+
+considered in determining compliance with any contamination
+
+standards established under this section or rules adopted under
+
+it. A data center is not responsible for mitigating
+
+contamination present in the water at the point of entry. A data
+
+center's wastewater testing and methodology plan shall address
+
+only contamination attributable to the operation of the data
+
+center, as measured by any net increase in contamination above
+
+the baseline contamination level.
+
+(E) Not later than the first day of February that occurs
+
+after the effective date of this section, and every first day of
+
+February thereafter, the director shall submit an annual report
+
+that compiles data received from findings and reports submitted
+
+under divisions (B) and (C) of this section to the chairs of the
+
+house of representatives and senate committees that consider
+
+energy legislation and natural resources legislation. The
+
+director shall publish the annual report on the agency's
+
+publicly accessible web site.
+
+(F) The director shall establish an annual fee to be paid
+
+by a data center owner or operator to the environmental
+
+protection agency to offset the costs of the agency in
+
+implementing this section. The fees shall not exceed the amount
+
+necessary to cover such costs. The fees shall be deposited into
+
+Sub. H. B. No. 646
+
+Page 105
+
+the environmental protection fund created under section 3745.015
+
+of the Revised Code.
+
+(G)(1) The director shall adopt rules in accordance with
+
+Chapter 119. of the Revised Code to administer and enforce this
+
+section, including defining "anomalies" for purposes of this
+
+section.
+
+(2) Notwithstanding any provision of section 121.95 of the
+
+Revised Code to the contrary, a regulatory restriction contained
+
+in a rule adopted under this section is not subject to sections
+
+121.95 to 121.953 of the Revised Code.
+
+(H)(1) The requirements of this section apply to both of
+the following:
+(a) Wastewater generated solely by industrial processes or
+cooling operations at a data center;
+
+(b) Wastewater generated by such industrial processes or
+
+cooling operations that is commingled with sanitary wastewater
+
+from ordinary sanitary wastewater sources such as restrooms,
+
+break rooms, or similar domestic uses.
+
+(2) The requirements of this section do not apply to
+
+wastewater consisting solely of ordinary sanitary wastewater
+
+from sources such as restrooms, break rooms, or similar domestic
+
+uses.
+
+Section 2. That existing sections 122.17, 122.175, 127.14,
+
+323.155, 3745.015, 4503.06, 5705.29, 5739.031, 5739.12, and
+
+5739.21 of the Revised Code are hereby repealed.
+
+Section 3. (A) The amendment by this act of section 122.17
+
+of the Revised Code applies to agreements entered into under
+
+that section on or after the effective date of this section.
+
+Sub. H. B. No. 646
+
+(B) The amendment by this act of section 5739.21 of the
+
+Page 106
+
+Revised Code applies to qualifying data center tax revenue, as
+
+defined in that section, remitted on or after the effective date
+
+of this section.
+
+(C) The amendment by this act of section 122.175 of the
+
+Revised Code applies to applications submitted under division
+
+(C) of that section on or after the effective date of this
+
+section.
+
+(D) The enactment by this act of section 5709.94 of the
+
+Revised Code applies to tax exemptions authorized or approved on
+
+or after the effective date of this section.

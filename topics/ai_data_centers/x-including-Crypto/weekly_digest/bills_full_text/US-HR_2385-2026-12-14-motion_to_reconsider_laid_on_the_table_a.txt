@@ -1,0 +1,817 @@
+AN ACT
+To establish the National Artificial Intelligence Research
+Resource, and for other purposes.
+
+Be it enacted by the Senate and House of Representa-
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+tives of the United States of America in Congress assembled,
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00001
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+SECTION 1. SHORT TITLE.
+
+This Act may be cited as the ‘‘Creating Resources
+
+for Every American To Experiment with Artificial Intel4 ligence Act of 2026’’ or the ‘‘CREATE AI Act of 2026’’.
+
+SEC. 2. DEFINITIONS.
+
+Section 5002 of the National Artificial Intelligence
+
+Initiative Act of 2020 (15 U.S.C. 9401; enacted as part
+of division E of the William M. (Mac) Thornberry Na9 tional Defense Authorization Act for Fiscal Year 2021
+(Public Law 116–283)) is amended—
+
+(1) by redesignating paragraphs (4), (5), (6),
+
+(7), (8), (9), (10), and (11) as paragraphs (5), (9),
+
+(10), (11), (12), (13), (14), and (15), respectively;
+
+(2) by inserting after paragraph (3) the fol-
+
+lowing new paragraph:
+
+‘‘(4) ARTIFICIAL INTELLIGENCE SYSTEM.—The
+
+term ‘artificial intelligence system’ means any data
+
+system, software, application, hardware, tool, service,
+
+or utility that operates in whole or in part using ar-
+
+tificial intelligence.’’;
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+(3) by inserting after paragraph (5), as so redesignated, the following new paragraphs:
+
+‘‘(6) EXECUTIVE AGENCY.—The term ‘Execu-
+
+tive agency’ has the meaning given such term in sec-
+
+tion 105 of title 5, United States Code.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00002
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(7) FEDERAL LABORATORY.—The term ‘Fed-
+
+eral laboratory’ has the meaning given such term in
+
+section 4 of the Stevenson-Wydler Technology Inno-
+
+vation Act of 1980 (15 U.S.C. 3703).
+
+‘‘(8) FOREIGN COUNTRY OF CONCERN.—The
+
+term ‘foreign country of concern’ has the meaning
+
+given such term in section 10638 of the Research
+
+and Development, Competition, and Innovation Act
+
+(Public Law 117–167; 42 U.S.C. 19237).’’; and
+
+(4) by adding at the end the following new
+paragraphs:
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+‘‘(16) NATIONAL
+
+ARTIFICIAL
+
+INTELLIGENCE
+
+RESEARCH RESOURCE; NAIRR.—The terms ‘National
+
+Artificial
+
+‘NAIRR’ have the meaning given the term ‘National
+
+Artificial Intelligence Research Resource’ in section
+
+5106(g).
+
+Intelligence
+
+Research
+
+Resource’
+
+‘‘(17) OPERATING ENTITY.—The term ‘Oper-
+
+ating Entity’ means the Operating Entity selected
+
+by the National Science Foundation as described in
+
+section 5601(c).
+
+‘‘(18) RESOURCE OF THE NAIRR.—The term
+
+‘resource of the NAIRR’ means a resource described
+
+in section 5602.’’.
+
+VerDate Sep 11 2014
+
+and
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00003
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+SEC. 3. NATIONAL ARTIFICIAL INTELLIGENCE RESEARCH
+
+RESOURCE.
+
+(a) IN GENERAL.—The National Artificial Intel-
+
+ligence Initiative Act of 2020 (15 U.S.C. 9401 et seq.;
+enacted as division E of the William M. (Mac) Thornberry
+National Defense Authorization Act for Fiscal Year 2021
+(Public Law 116–283)) is amended by adding at the end
+the following new title:
+
+‘‘TITLE LVI—NATIONAL ARTIFI10
+CIAL
+INTELLIGENCE
+RE11
+SEARCH RESOURCE
+
+‘‘Sec. 5601 Establishment of the NAIRR.
+‘‘Sec. 5602. Resources of the NAIRR.
+‘‘Sec. 5603. Policies and governance of the NAIRR.
+
+‘‘SEC. 5601 ESTABLISHMENT OF THE NAIRR.
+
+‘‘(a) ESTABLISHMENT.—If the Director of the Na-
+
+tional Science Foundation determines the NAIRR pilot
+program, as directed in Executive Order 14110 on the
+Safe, Secure and Trustworthy Development and Use of
+Artificial Intelligence (October 30, 2023), is successful,
+the Director, in coordination with the with the Interagency
+Committee under section 5103, shall establish the Na20 tional Artificial Intelligence Research Resource to carry
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+out the following:
+
+‘‘(1) Advance artificial intelligence research,
+and research that employs artificial intelligence.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00004
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(2) Develop artificial intelligence skills for the
+United States workforce.
+
+‘‘(3) Expand capacity for artificial intelligence
+
+research in the United States.
+
+‘‘(b) ACTIVITIES.—In carrying out subsection (a), the
+
+NAIRR shall connect United States researchers and edu7 cators to computational, data, software, and educational
+resources provided by Executive agencies, State govern9 ments, or nongovernmental entities.
+
+‘‘(c) DUTIES.—The Director of the National Science
+
+Foundation shall oversee the functions of the NAIRR. In
+overseeing the NAIRR, the Director may carry out the
+following:
+
+‘‘(1) Make an award, on a competitive and
+
+merit-review basis, to a nongovernmental organiza-
+
+tion, to be designated as the Operating Entity,
+
+which will be responsible for operation of the
+
+NAIRR.
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+‘‘(2) Oversee compliance with the contractual
+obligations of the Operating Entity.
+
+‘‘(3) Oversee and work with the Operating En-
+
+tity to coordinate asset allocation and utilization, in-
+
+cluding resource contributions from participating
+
+Federal agencies and through partnerships with non-
+
+Federal entities.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00005
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(d) OPERATING ENTITY ACTIVITIES.—The activi-
+
+ties of the Operating Entity shall include the following:
+
+‘‘(1) Coordinating the provisioning of resources
+of the NAIRR.
+
+‘‘(2) Maintaining a portal and associated services for users to access resources of the NAIRR.
+
+‘‘(3) Developing policies and procedures for the
+NAIRR.
+
+‘‘(4) Hiring and managing a staff (including ex-
+
+perts in cyber infrastructure management, data
+
+science, research design, privacy, ethics, civil rights
+
+and civil liberties, and legal and policy matters) to
+
+support the operations of the NAIRR.
+
+‘‘(5) Continually modernizing NAIRR infrastructure.
+
+‘‘(6) Publishing publicly available annual re-
+
+ports reviewing the performance of the NAIRR, the
+
+resources of the NAIRR, and the NAIRR govern-
+
+ance structures.
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+‘‘(7) Establishing and administering training to
+new users on the following:
+
+‘‘(A) Accessing a resource of the NAIRR.
+
+‘‘(B) Research design.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00006
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(C) Issues related to privacy, ethics, civil
+
+rights and civil liberties, safety, and trust-
+
+worthiness of artificial intelligence systems.
+
+‘‘(8) Making resources of the NAIRR available
+
+to other Federal agencies and Congress (including
+
+legislative branch employees), for the purpose of
+
+educating Federal Government officials and employ-
+
+ees about artificial intelligence.
+
+‘‘(9) Other routine operational matters as de-
+
+termined appropriate by the Director.
+
+‘‘(e) RESTRICTION.—The Director of the National
+
+Science Foundation shall ensure staff hired and managed
+under this subsection are citizens, nationals, or lawful per14 manent residents of the United States.
+
+‘‘SEC. 5602. RESOURCES OF THE NAIRR.
+
+‘‘(a) IN GENERAL.—The Director of the National
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+Science Foundation shall carry out the following:
+
+‘‘(1) Federate, coordinate, and provision re-
+
+sources of the NAIRR, including computational re-
+
+sources, data, software, models, testbeds, educational
+
+resources, and other resources determined appro-
+
+priate by the Director.
+
+‘‘(2) Establish processes to manage the acquisi-
+
+tion and integration from Federal agencies, State
+
+governments, nongovernmental entities, or other en-
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00007
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+tities of new resources of the NAIRR, and intake of
+
+in-kind contribution of resources into the NAIRR.
+
+‘‘(3) Establish policies on and review resources
+
+of the NAIRR for concerns related to ethics, privacy,
+
+security, safety, civil rights, and civil liberties pursu-
+
+ant to section 5603.
+
+‘‘(4) Retire or provide plans to phase out re-
+
+sources of the NAIRR which are no longer available
+
+or needed.
+
+‘‘(5) Publicly report a summary of categories of
+
+available resources of the NAIRR, categories of
+
+sources of such resources of the NAIRR, and issues
+
+related to resources of the NAIRR.
+
+‘‘(b) PARTNERSHIPS.—The Director of the National
+
+Science Foundation shall seek to partner with institutions
+of higher education, nonprofit research organizations, in17 dustry, private sector organizations, and civil society orga18 nizations to facilitate access to resources from in-kind con19 tributions for eligible users.
+
+‘‘SEC. 5603. POLICIES AND GOVERNANCE OF THE NAIRR.
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+‘‘(a) USER ELIGIBILITY.—
+
+‘‘(1) ELIGIBLE USERS.—Subject to paragraph
+
+(3), the following users shall be eligible for access to
+
+the NAIRR:
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00008
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(A) A researcher, educator, or student
+
+based in the United States who is affiliated
+
+with a qualified entity described in paragraph
+
+(2).
+
+‘‘(B) An employee of a qualified entity de-
+
+scribed in clause (iii) or (iv) of paragraph
+
+(2)(B) with a demonstrable mission-need.
+
+‘‘(2) QUALIFIED ENTITY.—A ‘qualified entity’
+
+described in this paragraph is an entity that satisfies
+
+the following:
+
+‘‘(A) Is based in the United States, includ-
+
+ing territories or possessions of the United
+
+States.
+
+‘‘(B) Is one of the following:
+
+‘‘(i) An institution of higher edu-
+
+cation.
+
+‘‘(ii) A nonprofit institution (as such
+
+term is defined in section 4 of the Steven-
+
+son-Wydler Technology Innovation Act of
+
+(15 U.S.C. 3703)).
+
+‘‘(iii) An Executive agency.
+
+‘‘(iv) A federally funded research and
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+development center.
+
+‘‘(v) A small business concern (as
+
+such term is defined in section 3 of the
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00009
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+Small Business Act (15 U.S.C. 632), not-
+
+withstanding section 121.103 of title 13,
+
+Code of Federal Regulations) that has re-
+
+ceived funding from an Executive agency,
+
+including through the Small Business In-
+
+novation Research Program or the Small
+
+Business Technology Transfer Program
+
+(as described in section 9 of the Small
+
+Business Act (15 U.S.C. 638)).
+
+‘‘(vi) A category of entity that the Di-
+
+rector of the National Science Foundation
+
+and the Director of the Office of Science
+
+and Technology Policy determine shall be
+
+eligible.
+
+‘‘(vii) A consortium composed of enti-
+
+ties described in clauses (i) through (vi).
+
+‘‘(3) PROHIBITION.—A qualified entity may not
+
+operate within a foreign country of concern.
+
+‘‘(b) OPEN SOURCE AND INTEROPERABILITY.—The
+
+Director of the National Science Foundation shall estab21 lish guidelines to encourage resources developed to admin22 ister the NAIRR or that are contributed to the NAIRR,
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+to the extent practicable, to be open source and interoper24 able across platforms.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00010
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+‘‘(c) FEE SCHEDULE.—The Director of the National
+
+Science Foundation may establish a fee schedule for ac3 cess to the NAIRR. Fees charged under this subsection
+may be retained and used for the purposes of this title.
+The Director may only charge fees specified in such fee
+schedule. Such fee schedule—
+
+‘‘(1) shall—
+
+‘‘(A) include a free tier of access based on
+
+appropriated funds and anticipated costs and
+
+demand; and
+
+‘‘(B) ensure that the primary purpose of
+
+the NAIRR is to support research; and
+
+‘‘(2) may—
+
+‘‘(A) differ by type of eligible user and
+
+type of qualified entity described in subsection
+
+(a); and
+
+‘‘(B) include cost-based charges for eligible
+
+users to purchase resources of the NAIRR be-
+
+yond the resources included in a free or sub-
+
+sidized tier referred to in paragraph (1)(A).
+
+‘‘(d) RESEARCH SECURITY.—The Director of the Na-
+
+tional Science Foundation shall ensure the activities aukjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+thorized in this section are carried out in accordance with
+the provisions of subtitle D of title VI of the Research
+and Development, Competition, and Innovation Act (42
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00011
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+U.S.C. 19231 et seq.; enacted as part of division B of Pub2 lic Law 117–167) and section of 223 of the William Mac
+Thornberry National Defense Authorization Act for Fiscal
+Year 2021 (42 U.S.C. 6605).’’.
+
+(b) CLERICAL AMENDMENT.—The table of contents
+
+in section 2(b) of the William M. (Mac) Thornberry Na7 tional Defense Authorization Act for Fiscal Year 2021
+(Public Law 116–283) is amended by inserting after the
+items relating to title LV the following:
+‘‘TITLE LVI—NATIONAL ARTIFICIAL INTELLIGENCE RESEARCH
+RESOURCE
+‘‘Sec. 5601. Establishment of the NAIRR.
+‘‘Sec. 5602. Resources of the NAIRR.
+‘‘Sec. 5603. Policies and Governance of the NAIRR.’’.
+
+SEC. 4. CONFORMING AMENDMENTS.
+
+(a) NATIONAL ARTIFICIAL INTELLIGENCE INITIA-
+
+TIVE ACT OF 2020.—The National Artificial Intelligence
+
+Initiative Act of 2020 is amended—
+
+(1) in section 5103 (15 U.S.C. 9413)—
+
+(A) in subsection (d)(2), by amending sub-
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+paragraph (G) to read as follows:
+
+‘‘(G) support, coordinate, and assess inter-
+
+agency programs related to artificial intelligence
+
+research, development, and demonstration au-
+
+thorized under this title, including the network
+
+of artificial intelligence research institutes de-
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00012
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+scribed in section 5201(b)(7)(B) and the
+
+NAIRR described in section 5601;’’; and
+
+(B) by adding at end the following new
+
+subsection:
+
+‘‘(f) PROVISION OF RESOURCES FOR ARTIFICIAL INTELLIGENCE
+
+RESEARCH.—As practicable and appro-
+
+priate, each Federal agency comprising the Interagency
+Committee is authorized to participate in and provide re9 sources or funding for resources for the following:
+
+‘‘(1) The network of artificial intelligence re-
+
+search institutes described in section 5201(b)(7)(B).
+
+‘‘(2) The NAIRR described in section 5601.’’;
+
+(2) in paragraph (7) of section 5201(b) (15
+
+U.S.C. 9431(b)), by adding at the end the following
+
+new subparagraph:
+
+‘‘(C) RELATION TO NAIRR.—Institutes es-
+
+tablished under this section shall coordinate
+
+with the National Artificial Intelligence Re-
+
+search Resource (NAIRR) established under
+
+section 5601 to provide and receive resources of
+
+the NAIRR.’’; and
+
+(3) in section 5501 (15 U.S.C. 9461), by—
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+(A) redesignating subsections (j) and (k)
+
+as subsections (k) and (l), respectively; and
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00013
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+(B) inserting after subsection (i) the fol-
+
+lowing new subsection:
+‘‘(j) NAIRR.—As practicable and appropriate, the
+
+Secretary shall support the development, management,
+and resources of the National Artificial Intelligence Re6 search Resource (NAIRR) established under section
+5601.’’.
+
+(b) NATIONAL INSTITUTE
+
+OF
+
+STANDARDS
+
+AND
+
+TECHNOLOGY ACT.—Subsection (b) of section 22A of the
+National Institute of Standards and Technology Act (15
+U.S.C. 278h-1) is amended—
+
+(1) in paragraph (4), by striking ‘‘and’’ after
+the semicolon;
+
+(2) in paragraph (5), by striking the period and
+inserting ‘‘; and’’; and
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+(3) by adding at the end the following new
+paragraph:
+
+‘‘(6) as practicable and appropriate, support the
+
+development, management, and resources of the
+
+NAIRR established under section 5601 of the Na-
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00014
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS
+
+tional Artificial Intelligence Initiative Act of 2020
+
+(Public Law 116–283).’’.
+Passed the House of Representatives December 14,
+2026.
+
+kjohnson on DSK7ZCZBW3PROD with $$_JOB
+
+Attest:
+
+KEVIN F. MCCUMBER,
+Clerk.
+
+VerDate Sep 11 2014
+
+23:47 Dec 15, 2026
+
+Jkt 079200
+
+Frm 00015
+
+Fmt 6652
+
+Sfmt 6201
+
+E:\BILLS\H2385.RFS

@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 13",
+    "legislative_session": "2027",
+    "title": "TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR DATA CENTERS; AND TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT."
+  },
+  "id": "SB 13",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-15T19:39:43+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB13&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "SB 13"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/SB13/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/SB13/action_logs.jsonl#20261215T193943Z.classification.introduction.upper"
+  },
+  "timestamp": "20261215T193943Z"
+}

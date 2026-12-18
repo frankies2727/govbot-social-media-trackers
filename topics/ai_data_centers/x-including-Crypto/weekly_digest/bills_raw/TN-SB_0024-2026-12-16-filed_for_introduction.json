@@ -1,0 +1,36 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 0024",
+    "legislative_session": "115",
+    "subject": [
+      "General",
+      "Local Government"
+    ],
+    "title": "Local Government, General - As introduced, prohibits the construction of a new data center until the plans for the data center have been submitted to and approved by the affected local governmental entities; authorizes persons affected by the location of a data center to request the affected local governmental entity to hold a public hearing on any proposed new construction prior to its approval. - Amends TCA Title 7, Chapter 70 and Title 68, Chapter 211."
+  },
+  "id": "SB 0024",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-16",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0024&ga=115"
+        }
+      ]
+    },
+    "bill_id": "SB 0024"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/SB0024/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/SB0024/action_logs.jsonl#20261216T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261216T000000Z"
+}

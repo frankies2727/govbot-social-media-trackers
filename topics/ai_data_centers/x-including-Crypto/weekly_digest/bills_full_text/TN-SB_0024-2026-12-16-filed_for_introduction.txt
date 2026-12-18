@@ -1,0 +1,129 @@
+AN ACT to amend Tennessee Code Annotated, Title 7,
+Chapter 70 and Title 68, Chapter 211, relative to
+approval for data centers.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 7, Chapter 70, is amended by adding
+the following as a new section:
+7-70-103.
+(a) Construction shall not be initiated for a new data center until the plans for the
+new data center have been submitted to and approved by:
+(1) The county legislative body in which the proposed data center is
+located, if the new construction is located in an unincorporated area that is not
+within one (1) mile of a municipality;
+(2) Both the county legislative body and the governing body of the
+municipality in which the proposed data center is located, if the new construction
+is located in an incorporated area; or
+(3) Both the county legislative body of the county in which the proposed
+data center is located and the governing body of each municipality that is located
+within one (1) mile of the proposed data center.
+(b) In order to inform interested persons in the area of a proposed data center,
+public notice must be circulated by each legislative or governing body within the
+geographical area of the data center approval by any of the following means:
+(1) Posting on the website of the county, municipality, and any other
+applicable government entity nearest the data center under consideration; or
+
+SB0024
+
+(2) Publishing in local newspapers and periodicals, or, if appropriate, in a
+daily newspaper of general circulation.
+(c) Public notice of the proposed data center approval must include the
+following:
+(1) Name, address, and telephone number of the local municipality,
+county, official, department, or agency reviewing the application;
+(2) Name and address of the proposed data center owner and data
+center operator;
+(3) Location and size of the proposed data center;
+(4) Brief description of the type of operation to be operated at the data
+center, the location of the data center, and the projected peak electric demand, in
+megawatts, during the first three (3) years of operation;
+(5) A description of the time frame and procedures for making a final
+determination on the data center application approval or disapproval; and
+(6) Address and telephone number of the premises at which persons
+may obtain further information, request copies of data on the data center, and
+inspect this data.
+(d) A copy of the public notice and fact sheet shall be sent to any person who
+specifically requests one. A copy of each notice of application and fact sheet must also
+be sent to those persons who have requested the addition of their names to a mailing
+list.
+(e) Interested persons may submit written comments on the proposed data
+center within thirty (30) days of the public notice or a greater period as is allowed. All
+written comments submitted must be retained and made available to the county or
+
+municipality, as applicable, in its final determination of approval or disapproval of the
+proposed site.
+(f) Interested persons may request in writing that the county legislative body,
+municipal governing body, or both, as applicable, hold a public hearing on any proposed
+new construction for a data center prior to approval of the new construction. The
+request must be filed within the period allowed for public comment and must indicate the
+interest of the party filing it and the reason why a hearing is warranted. If there is a
+significant public interest in having a hearing, one (1) hearing must be held in the
+geographical area of the proposed data center. Instances of doubt should be resolved in
+favor of holding a hearing. The comments made at the hearing must be transcribed or
+recorded to assist in the final determination of approval of the proposed new data center.
+(g) No less than fifteen (15) days in advance of the hearing, public notice of the
+hearing must be circulated at least as widely as was the notice of the proposed data
+center approval. The procedure for circulation of public notice for the hearing must
+include the following:
+(1) Publication on the website of the county, municipality, and any other
+applicable government entity nearest the geographical area of the proposed data
+center location; and
+(2) Sending notice to all persons who received a copy of the notice or
+fact sheet for the proposed data center approval and any person who specifically
+requests a copy of the notice of the hearing.
+(h) Each notice of a public hearing must include at least the following contents:
+(1) Name, address, and telephone number of the municipal or county
+official, department, or agency that was responsible for the review of the
+application;
+
+(2) Name and address of each proposed data center owner or operator
+who will be heard at the hearing;
+(3) A description of the proposed data center;
+(4) A brief reference to the public notice issued for each proposed data
+center;
+(5) Information regarding the time and location for the hearing;
+(6) The purpose of the hearing;
+(7) A concise statement of the issues raised by the persons requesting
+the hearing;
+(8) Address and telephone number of the premises at which interested
+persons may obtain further information, request a copy of each draft permit,
+request a copy of each fact sheet, and inspect and copy forms and related
+documents; and
+(9) A brief description of the nature of the hearing, including the rules and
+procedures to be followed.
+(i)
+(1) In addition to all other notice requirements of this section, the
+proposed data center owner shall provide notice to persons owning property
+within a three-mile radius of the data center no less than fifteen (15) days in
+advance of any hearing scheduled in accordance with this section by having
+signs erected on all roads leading directly to the proposed data center site. The
+signs must contain the information required in subdivision (i)(2), be erected on
+the roads at the perimeter of the three-mile radius, and be clearly visible to
+persons traveling into the area.
+
+(2) The signs must be at least three feet (3') high and five feet (5') wide
+and include the following in legible type:
+(A) Name of the local city or county official reviewing the
+application, as applicable;
+(B) Name and address of the proposed data center owner and
+operator;
+(C) Location and size of the proposed data center;
+(D) Brief description of the type of operation to be operated at the
+data center and the projected peak electric demand, in megawatts, during
+the first three (3) years of operation;
+(E) A description of the time frame for making a final
+determination on the data center application approval or disapproval; and
+(F) Address and telephone number of the premises at which
+persons may obtain further information, request copies of data on the
+data center, and inspect this data.
+(3) The county in which the data center is proposed to be located may
+erect and maintain the signs, and remove the signs within ten (10) days of the
+completion of all hearings related to the application for the proposed data center.
+(4) All costs associated with the erection of the signs, including their
+design, construction, delivery, and removal must be borne by the proposed data
+center owner.
+(5) A violation of this subsection (i) is a Class B misdemeanor punishable
+by a fine only of up to five hundred dollars ($500). Each day a violation occurs
+constitutes a separate offense.
+
+SECTION 2. This act takes effect upon becoming a law, the public welfare
+requiring it.
