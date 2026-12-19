@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1028",
+    "legislative_session": "2027",
+    "title": "TO PROHIBIT COLLECTION OF RETIREMENT BENEFITS BY JUDGES WHO HAVE BEEN CONVICTED OF A PUBLIC TRUST CRIME."
+  },
+  "id": "HB 1028",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-15T15:43:18+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1028&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "HB 1028"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1028/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1028/action_logs.jsonl#20261215T154318Z.classification.introduction.lower"
+  },
+  "timestamp": "20261215T154318Z"
+}

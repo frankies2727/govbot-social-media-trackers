@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Places a one year moratorium on the issuance of data center permits; requires utilities to establish an independent classification of service for large data centers; sets energy efficiency goals for data centers; provides for benefits for host communities; sets labor standards for the construction of data centers."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A11560",
+    "legislative_session": "2025-2026",
+    "title": "Enacts the responsible data center development act"
+  },
+  "id": "A11560",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-receipt"
+      ],
+      "description": "DELIVERED TO GOVERNOR",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A11560?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/A11560"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=A11560&term=2025"
+        }
+      ]
+    },
+    "bill_id": "A11560"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A11560/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A11560/action_logs.jsonl#20261211T000000Z.classification.executive-receipt.lower"
+  },
+  "timestamp": "20261211T000000Z"
+}
