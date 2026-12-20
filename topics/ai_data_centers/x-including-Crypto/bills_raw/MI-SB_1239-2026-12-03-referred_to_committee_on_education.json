@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 1239",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Communications: artificial intelligence",
+      "Education: other"
+    ],
+    "title": "Education: other; policies regarding artificial intelligence; require schools to create. Amends 1976 PA 451 (MCL 380.1 - 380.1852) by adding sec. 1314."
+  },
+  "id": "SB 1239",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "REFERRED TO COMMITTEE ON EDUCATION",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1239"
+        }
+      ]
+    },
+    "bill_id": "SB 1239"
+  },
+  "sources": {
+    "bill": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/SB1239/metadata.json",
+    "log": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/SB1239/action_logs.jsonl#20261203T000000Z_referred_to_committee_on_education"
+  },
+  "timestamp": "20261203T000000Z",
+  "posted_text": "🧠 MI SB 1239 — Michigan Schools Must Plan How AI Grades Students\n\nBy 2027, Michigan schools will need to create policies about how teachers and students use artificial intelligence, specifically focusing on how AI can be used to grade student work. The rules will cover how students can use AI in class, how teachers can use it for grading – with full disclosure to students – and what happens if a student is suspected of misusing AI. ...\n...",
+  "posted_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1239",
+  "posted_url": "https://x.com/i/web/status/2134651492032479610"
+}

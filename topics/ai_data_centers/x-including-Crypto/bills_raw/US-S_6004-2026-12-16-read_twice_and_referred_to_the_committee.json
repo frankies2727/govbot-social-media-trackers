@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 6004",
+    "legislative_session": "119",
+    "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes."
+  },
+  "id": "S 6004",
+  "log": {
+    "action": {
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-16T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6004.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/6004"
+        }
+      ]
+    },
+    "bill_id": "S 6004"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/S6004/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/S6004/action_logs.jsonl#20261216T050000Z_read_twice_and_referred_to_the_committee_on_commerce_science_and_transportation"
+  },
+  "timestamp": "20261216T050000Z",
+  "posted_text": "🧠 US S 6004 — A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes. ...\n...",
+  "posted_link": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+  "posted_url": "https://x.com/i/web/status/2134650342130475321"
+}
