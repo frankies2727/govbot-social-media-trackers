@@ -1,0 +1,57 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Exempts a charter school, a nonpublic school, and a public school from provisions concerning citizenship and immigration status information.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 31",
+    "legislative_session": "2027",
+    "subject": [
+      "EDUCATION; Generally",
+      "FEDERAL GOVERNMENT; Citizenship and Immigration",
+      "SCHOOLS; Charter Schools",
+      "SCHOOLS; Generally",
+      "SCHOOLS; Private Schools"
+    ],
+    "title": "Schools."
+  },
+  "id": "SB 31",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on K-12 Education",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "K-12 Education",
+          "organization_id": "~{\"name\": \"K-12 Education\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/31"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0031"
+        }
+      ]
+    },
+    "bill_id": "SB 31"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB31/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB31/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_k12_education"
+  },
+  "timestamp": "20270119T000000Z"
+}

@@ -1,0 +1,33 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 4674",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "State agencies (existing): state",
+      "Vehicles: registration"
+    ],
+    "title": "Vehicles: registration; vehicle registration of deceased vehicle owner; allow next of kin to renew under certain circumstances, and modify procedures regarding deceased lessees. Amends sec. 236 of 1949 PA 300 (MCL 257.236)."
+  },
+  "id": "HB 4674",
+  "log": {
+    "action": {
+      "description": "returned from Senate without amendment with immediate effect",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-22",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4674"
+        }
+      ]
+    },
+    "bill_id": "HB 4674"
+  },
+  "sources": {
+    "bill": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB4674/metadata.json",
+    "log": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB4674/action_logs.jsonl#20261222T000000Z_returned_from_senate_without_amendment_with_immediate_effect"
+  },
+  "timestamp": "20261222T000000Z"
+}

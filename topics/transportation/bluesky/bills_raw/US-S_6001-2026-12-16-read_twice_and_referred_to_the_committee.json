@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 6001",
+    "legislative_session": "119",
+    "title": "A bill to establish a green transportation infrastructure grant program, and for other purposes."
+  },
+  "id": "S 6001",
+  "log": {
+    "action": {
+      "description": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-16T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6001.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/6001"
+        }
+      ]
+    },
+    "bill_id": "S 6001"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/S6001/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/S6001/action_logs.jsonl#20261216T050000Z_read_twice_and_referred_to_the_committee_on_commerce_science_and_transportation"
+  },
+  "timestamp": "20261216T050000Z"
+}

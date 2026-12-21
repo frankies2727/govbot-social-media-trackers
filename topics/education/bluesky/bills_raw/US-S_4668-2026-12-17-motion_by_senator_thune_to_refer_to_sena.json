@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S 4668",
+    "legislative_session": "119",
+    "title": "Protect College Sports Act of 2026"
+  },
+  "id": "S 4668",
+  "log": {
+    "action": {
+      "description": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-17T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4668.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/senate-bill/4668"
+        }
+      ]
+    },
+    "bill_id": "S 4668"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/S4668/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/S4668/action_logs.jsonl#20261217T050000Z_motion_by_senator_thune_to_refer_to_senate_committee_on_commerce_science_and_transportation_the_hous"
+  },
+  "timestamp": "20261217T050000Z"
+}

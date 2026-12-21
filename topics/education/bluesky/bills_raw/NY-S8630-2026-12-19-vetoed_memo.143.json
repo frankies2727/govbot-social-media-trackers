@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires each board of education to adopt a written policy for reconsideration of school library materials and make such policy available on its website; requires such policies to include provisions for the creation of a reconsideration committee to review complaints regarding school library materials; requires the commissioner of education to develop one or more model policies for school districts."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S8630",
+    "legislative_session": "2025-2026",
+    "title": "Enacts the \"freedom to read act\""
+  },
+  "id": "S8630",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-veto"
+      ],
+      "description": "VETOED MEMO.143",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-19",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S8630?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/S8630"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=S08630&term=2025"
+        }
+      ]
+    },
+    "bill_id": "S8630"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S8630/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/S8630/action_logs.jsonl#20261219T000000Z_vetoed_memo143"
+  },
+  "timestamp": "20261219T000000Z"
+}
