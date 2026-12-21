@@ -1,0 +1,618 @@
+A BILL TO BE ENTITLED
+AN ACT TO PROVIDE SOCIAL MEDIA PROTECTIONS FOR CHILDREN UNDER
+SIXTEEN YEARS OF AGE, TO REQUIRE THE STATE BOARD OF EDUCATION TO
+UPDATE COMPUTER SCIENCE STANDARDS TO INCLUDE INSTRUCTION ON
+ARTIFICIAL INTELLIGENCE (AI), TO REQUIRE THE DEPARTMENT OF PUBLIC
+INSTRUCTION TO ADOPT A MODEL AI POLICY, TO REQUIRE GOVERNING
+BODIES OF PUBLIC SCHOOL UNITS TO ADOPT POLICIES ON AI USE, TO
+REQUIRE THE DEPARTMENT OF PUBLIC INSTRUCTION TO ESTABLISH A
+FRAMEWORK FOR EVALUATING GENERATIVE AI-POWERED EDUCATIONAL
+TOOLS USED IN PUBLIC SCHOOLS, AND TO REQUIRE THE DEPARTMENT OF
+PUBLIC INSTRUCTION TO PARTNER WITH THE FRIDAY INSTITUTE TO
+DEVELOP EDUCATOR AND ADMINISTRATOR TRAINING ON THE USE OF AI.
+The General Assembly of North Carolina enacts:
+PART I. SOCIAL MEDIA PROTECTIONS FOR CHILDREN
+SECTION 1.(a) The General Statutes are amended by adding a new Chapter to read:
+"Chapter 114B.
+"Social Media Protections for Children.
+"§ 114B-1. Title; definitions.
+(a)
+Title. – This Chapter shall be known and may be cited as the "Social Media Protection
+for Children Act."
+(b)
+Definitions. – The following definitions apply in this Chapter:
+(1)
+Account holder. – A person who opens an account or creates a profile or is
+identified by the addictive social media platform by a unique identifier while
+using or accessing an addictive platform when the addictive platform knows
+or has reason to believe the person is a resident of this State.
+(2)
+Addictive social media platform or addictive platform. – An online forum,
+website, or application that satisfies all of the following criteria:
+a.
+Has as its primary purpose or function to provide a forum for users to
+upload content or view uploaded content of other users.
+b.
+Had ten percent (10%) or more of its daily active users who are
+younger than 16 years of age spend on average at least two hours per
+
+*H301-v-6*
+
+General Assembly Of North Carolina
+
+(3)
+
+Page 2
+
+Session 2025
+
+day on the online forum, website, or application on the days when
+using the online forum, website, or application during the previous 12
+months or, if the online forum, website, or application did not exist
+during the previous 12 months, during the previous month.
+c.
+Employs algorithms that analyze user data or information on users to
+select content for users.
+d.
+Has any of the following addictive features:
+1.
+Infinite scrolling, which means either (i) continuously loading
+content or content that loads as the user scrolls down the page
+without the need to open a separate page or (ii) seamless
+content or the use of pages with no visible or apparent end or
+page breaks.
+2.
+Push notifications or alerts sent by the online forum, website,
+or application to inform a user about specific activities or
+events related to the user's account that cannot be disabled.
+3.
+Displays personal interactive metrics that indicate the number
+of times other users have clicked a button to indicate their
+reaction to content or have shared or reposted the content.
+4.
+Auto-play video or video that begins to play without the user
+first clicking on the video or on a play button for that video.
+5.
+Live-streaming or a function that allows a user or advertiser to
+broadcast live video content in real time.
+e.
+Is not an online service, website, or application where the exclusive
+function is email, audio communication, or direct messaging
+consisting of text, photographs, pictures, images, audio, or videos
+shared only between the sender and the recipients, without displaying
+or posting publicly or to other users not specifically identified as the
+recipients by the sender.
+Anonymous age verification. – A commercially reasonable method used by a
+government agency or a business for the purpose of age verification that meets
+all of the following:
+a.
+Is conducted by a nongovernmental, independent third party organized
+under the laws of a state of the United States that meets all of the
+following criteria:
+1.
+Has its principal place of business in a state of the United
+States.
+2.
+Is not owned or controlled by an entity formed in a foreign
+country or by a government of a foreign country, unless the
+entity meets at least one of the following criteria:
+I.
+The entity has received a determination from the
+Committee of Foreign Investment in the United States
+(CFIUS) that there are no unresolved national security
+concerns with respect to the entity in connection to a
+matter submitted to CFIUS and which CFIUS
+concluded all action pursuant to Section 721 of the
+Defense Production Act of 1950, as amended.
+II.
+The entity has a national security agreement with
+CFIUS and maintains the validity of the national
+security agreement.
+
+House Bill 301-Sixth Edition
+
+General Assembly Of North Carolina
+
+Session 2025
+
+III.
+
+The entity is a United States domiciled subsidiary of an
+entity that meets the criteria of sub-sub-subdivisions I.
+or II. of this sub-sub-subdivision.
+b.
+Does not do any of the following:
+1.
+Retain personal identifying information used to verify age once
+the age of an account holder or a person seeking an account has
+been verified.
+2.
+Use personal identifying information used to verify age for any
+other purpose.
+c.
+Does all of the following:
+1.
+Keep anonymous any personal identifying information used to
+verify age. The information may not be shared or otherwise
+communicated to any person.
+2.
+Protect personal identifying information used to verify age
+from unauthorized or illegal access, destruction, use,
+modification, or disclosure through reasonable security
+procedures and practices appropriate to the nature of the
+personal information.
+(4)
+Child. – A person who is under 16 years of age.
+(5)
+Daily active users. – The number of unique users in the United States who
+used the online forum, website, or application at least eighty percent (80%) of
+the days during the previous 12 months or, if the online forum, website, or
+application did not exist during the previous 12 months, the number of unique
+users in the United States who used the online forum, website, or application
+at least eighty percent (80%) of the days during the previous month.
+(6)
+Resident. – A person who lives in this State for more than six months of the
+year.
+(7)
+Standard age verification. – Any commercially reasonable method of age
+verification approved by the addictive social media platform.
+(8)
+User data. – Any data collected by an addictive social media platform about
+an account holder.
+"§ 114B-2. Social media protections for children.
+(a)
+Addictive Social Media Platform Contract. – For the purposes of this section, if an
+addictive social media platform allows an account holder to use the addictive platform, the parties
+have entered into a contract.
+(b)
+Children Under 14 Years of Age. – An addictive social media platform shall prohibit
+a child who is younger than 14 years of age from entering into a contract with the addictive
+platform to become an account holder and shall do all of the following:
+(1)
+Terminate an account held by a child under 14 years of age after providing the
+account holder 30 days to dispute the termination.
+(2)
+Permanently delete all personal information held by the addictive platform
+relating to the terminated account, unless there are legal requirements to
+maintain the information.
+(c)
+Children 14 or 15 Years of Age. – An addictive social media platform shall prohibit
+a child who is 14 or 15 years of age from entering into a contract with the addictive platform to
+become an account holder unless the child's parent or guardian provides consent for the child to
+become an account holder and shall do all of the following:
+(1)
+Terminate an account held by an account holder who is 14 or 15 years of age
+and who does not have a parent or guardian's consent after providing the
+account holder 30 days to dispute the termination.
+
+House Bill 301-Sixth Edition
+
+Page 3
+
+General Assembly Of North Carolina
+
+Session 2025
+
+(2)
+
+Allow the parent or guardian of an account holder who is 14 or 15 years of
+age to request that the child's account be terminated. Termination must be
+effective within 10 business days after the request.
+(3)
+Permanently delete all personal information held by the addictive platform
+relating to the terminated account unless there are legal requirements to
+maintain the information.
+(d)
+Unfair and Deceptive Trade Practice. – A violation of this section is an unfair and
+deceptive trade practice under G.S. 75-1.1 and is enforceable under Chapter 75 of the General
+Statutes, subject to all of the following:
+(1)
+The action may solely be brought by the Attorney General against an addictive
+social media platform.
+(2)
+In addition to the civil penalty under G.S. 75-15.2, the Attorney General may
+collect a civil penalty of up to fifty thousand dollars ($50,000) per violation
+and reasonable attorneys' fees and court costs.
+(3)
+If an addictive social media platform's failure to comply with this section is a
+consistent pattern of knowing or reckless conduct, the court may assess
+punitive damages against the addictive platform.
+(e)
+Private Right of Action. – An addictive social media platform that knowingly or
+recklessly violates this section is liable to the child account holder, including court costs and
+reasonable attorneys' fees. Claimants may be awarded up to ten thousand dollars ($10,000) in
+damages. Any action brought under this subsection may only be brought on behalf of a child
+account holder. A civil action for a claim under this subsection must be brought within one year
+from the date the complainant knew, or reasonably should have known, of the alleged violation.
+(f)
+Civil Penalties. – The clear proceeds of civil penalties provided for in this section
+shall be remitted to the Civil Penalty and Forfeiture Fund in accordance with G.S. 115C-457.2.
+(g)
+Jurisdiction. – For purposes of bringing an action under this section, an addictive
+social media platform that allows a child to create an account on the addictive platform is
+considered to be both engaged in substantial and not isolated activities within this State and
+operating, conducting, engaging in, or carrying on a business and doing business in this State,
+and is therefore subject to the jurisdiction of the courts of this State.
+(h)
+Nonexclusive Remedies. – This section does not preclude any other available remedy
+at law or in equity.
+"§ 114B-3. Age verification for addictive social media platforms.
+(a)
+Age Verification Requirement. – An addictive social media platform shall use either
+anonymous age verification or standard age verification to verify that an account holder is 16
+years of age or older and, except as provided in G.S. 114B-2(c), prevent creation of an account
+by a person younger than 16 years of age. The addictive platform shall offer anonymous age
+verification and standard age verification, and a person attempting to create an account may select
+which method will be used to verify the person's age.
+(b)
+Unfair and Deceptive Trade Practice. – Any violation of subsection (a) of this section
+is an unfair and deceptive trade practice under G.S. 75-1.1 and is enforceable under Chapter 75
+of the General Statutes, subject to all of the following:
+(1)
+The action may solely be brought by the Attorney General on behalf of a
+resident child against an addictive social media platform.
+(2)
+In addition to the civil penalty under G.S. 75-15.2, the Attorney General may
+collect a civil penalty of up to fifty thousand dollars ($50,000) per violation
+and reasonable attorneys' fees and court costs.
+(3)
+If an addictive social media platform's failure to comply with this section is a
+consistent pattern of knowing or reckless conduct, the court may assess
+punitive damages against the addictive platform.
+
+Page 4
+
+House Bill 301-Sixth Edition
+
+General Assembly Of North Carolina
+
+Session 2025
+
+(c)
+Civil Penalties. – The clear proceeds of civil penalties provided for in this section
+shall be remitted to the Civil Penalty and Forfeiture Fund in accordance with G.S. 115C-457.2.
+(d)
+Jurisdiction. – For purposes of bringing an action under this section, an addictive
+social media platform that allows a child to create an account on the addictive platform is
+considered to be both engaged in substantial and not isolated activities within this State and
+operating, conducting, engaging in, or carrying on a business and doing business in this State,
+and is therefore subject to the jurisdiction of the courts of this State.
+(e)
+Nonexclusive Remedies. – This section does not preclude any other available remedy
+at law or in equity.
+"§ 114B-3.5. Prohibit use or sale of user data.
+(a)
+Prohibited Uses of a Child's User Data. – An addictive social media platform shall
+not do any of the following with a child's user data:
+(1)
+Use the user data to inform content recommendations to the child. This
+requirement is not intended to prevent content recommendations from being
+shown as a direct result of explicit actions, such as showing posts from
+accounts a child follows in a chronological feed, but it is intended to prevent
+any data, including follows, from being used in an algorithm to generate
+algorithmic recommendations.
+(2)
+Use the user data to inform what commercial advertisements or promotions
+are shown to the child. This requirement is not intended to prevent the
+showing of advertisements or promotions that are shown to the child based
+upon explicit actions, such as being based on the results of a search initiated
+by the user on the platform.
+(3)
+Sell the child's user data to a third party.
+(b)
+Exceptions. – This section does not apply to any of the following:
+(1)
+An addictive social media platform engaging in any actions identified in
+subsection (a) of this section in reliance on the user's age verification pursuant
+to G.S. 114B-3.
+(2)
+An addictive social media platform's use of a child's user data to block access
+to inappropriate or harmful content to the child.
+(c)
+Unfair and Deceptive Trade Practice. – Any violation of subsection (a) of this section
+is an unfair and deceptive trade practice under G.S. 75-1.1 and is enforceable under Chapter 75
+of the General Statutes, subject to all of the following:
+(1)
+The action may solely be brought by the Attorney General on behalf of a
+resident child against an addictive social media platform.
+(2)
+In addition to the civil penalty under G.S. 75-15.2, the Attorney General may
+collect a civil penalty of up to fifty thousand dollars ($50,000) per violation
+and reasonable attorneys' fees and court costs.
+(3)
+If an addictive social media platform's failure to comply with this section is a
+consistent pattern of knowing or reckless conduct, the court may assess
+punitive damages against the addictive platform.
+(d)
+Civil Penalties. – The clear proceeds of civil penalties provided for in this section
+shall be remitted to the Civil Penalty and Forfeiture Fund in accordance with G.S. 115C-457.2.
+(e)
+Jurisdiction. – For purposes of bringing an action under this section, an addictive
+social media platform that allows a child to create an account on the addictive platform is
+considered to be both engaged in substantial and not isolated activities within this State and
+operating, conducting, engaging in, or carrying on a business and doing business in this State,
+and is therefore subject to the jurisdiction of the courts of this State.
+(f)
+Nonexclusive Remedies. – This section does not preclude any other available remedy
+at law or in equity.
+"§ 114B-4. Rules; construction; severability.
+House Bill 301-Sixth Edition
+
+Page 5
+
+General Assembly Of North Carolina
+
+Session 2025
+
+(a)
+The Attorney General may adopt rules to implement this Chapter.
+(b)
+It is the intent of the General Assembly that this Chapter be liberally construed for the
+protection of children.
+(c)
+An internet service provider or its affiliates or subsidiaries, a search engine, a cloud
+service provider, a connected-device manufacturer or seller, or an operating-system developer or
+provider, does not violate this Chapter solely for manufacturing, selling, configuring, preloading,
+updating, securing, or providing access or connection to or from an addictive social media
+platform not under the provider's control, including transmission, downloading, intermediate
+storage, or access software, to the extent the provider is not otherwise an addictive social media
+platform.
+(d)
+If any provision of this Chapter or its application to any person or circumstances is
+held invalid, the invalidity does not affect other provisions or applications of this Chapter which
+can be given effect without the invalid provision or application and, to this end, the provisions of
+this Chapter are severable."
+SECTION 1.(b) This section becomes effective January 1, 2027, and applies to
+causes of action arising on or after that date.
+PART II. MODIFY COMPUTER SCIENCE STANDARDS
+SECTION 2.(a) G.S. 115C-81.90 is amended by adding a new subsection to read:
+"(a1) Instruction on Artificial Intelligence Literacy. – The State Board shall adopt
+age-appropriate standards for instruction on artificial intelligence (AI) literacy for grades
+kindergarten through 12. All courses offered pursuant to this section shall include instruction on
+AI literacy aligned with the standards adopted by the State Board. Notwithstanding the regular
+review of content standards required by G.S. 115C-12(9c), the State Board shall review and
+update these standards every two years to keep up with advancements in AI. The standards shall
+include at least the following:
+(1)
+Responsible and ethical use of AI.
+(2)
+Limitations of AI tools.
+(3)
+Evaluation and verification of outputs provided by AI tools.
+(4)
+Data and privacy concerns related to AI tools.
+(5)
+Best practices and safety when interacting with AI or AI chatbots."
+SECTION 2.(b) Notwithstanding the regular review of content standards pursuant
+to G.S. 115C-12(9c), the State Board of Education shall revise the standard course of study for
+computer science for grades kindergarten through 12 to include artificial intelligence literacy in
+accordance with G.S. 115C-81.90(a1), as enacted by this section. The State Board shall adopt the
+revised standards for implementation beginning with the 2028-2029 school year.
+SECTION 2.(c) The State Board of Education, in consultation with the Department
+of Public Instruction, shall update the lists of approved courses required by G.S. 115C-81.90(b)
+and (c) to reflect course alignment with the revised computer science standards adopted pursuant
+to subsection (b) of this section. The State Board shall update the lists for use beginning with the
+2028-2029 school year.
+SECTION 2.(d) The Department of Public Instruction shall report to the Joint
+Legislative Education Oversight Committee by December 15, 2028, on the following related to
+the adoption of revised computer science standards in accordance with subsection (b) of this
+section:
+(1)
+Adoption and implementation of the revised standards.
+(2)
+Alignment of courses on the approved courses lists as updated pursuant to
+subsection (c) of this section.
+(3)
+Any difficulties with the implementation of the revised standards.
+PART III. PUBLIC SCHOOL UNIT AI POLICIES
+Page 6
+
+House Bill 301-Sixth Edition
+
+General Assembly Of North Carolina
+
+Session 2025
+
+SECTION 3.(a) Part 3A of Article 8 of Chapter 115C of the General Statutes is
+amended by adding a new section to read:
+"§ 115C-102.13. Artificial intelligence policies.
+The Department of Public Instruction shall develop a model artificial intelligence (AI) policy
+to serve as guidance to public school units when developing their AI policies. At a minimum, the
+model policy shall include the following:
+(1)
+A definition of AI, generative AI, and AI tools.
+(2)
+Guidance on how to develop the AI literacy of students and school staff. AI
+literacy shall include education about nonconsensual intimate imagery.
+(3)
+Data privacy and security measures to protect students and staff, including
+protecting personally identifiable information, when using AI.
+(4)
+Standards of ethical and acceptable use of AI and AI chatbots in an
+educational setting, including standards of academic integrity when using AI."
+SECTION 3.(b) G.S. 115C-47 is amended by adding a new subdivision to read:
+"(73) To adopt an AI use policy. – Local boards of education shall adopt a policy
+on the use of artificial intelligence by students and staff for educational
+purposes after review of the model policy developed by the Department of
+Public Instruction pursuant to G.S. 115C-102.13."
+SECTION 3.(c) G.S. 115C-150.12C is amended by adding a new subdivision to
+read:
+"(39) To adopt an AI use policy. – The board of trustees shall adopt a policy on the
+use of artificial intelligence by students and staff for educational purposes
+after review of the model policy developed by the Department of Public
+Instruction pursuant to G.S. 115C-102.13."
+SECTION 3.(d) G.S. 115C-218.33 is amended by adding a new subsection to read:
+"(c) A charter school shall adopt a policy on the use of artificial intelligence by students
+and staff for educational purposes after review of the model policy developed by the Department
+of Public Instruction pursuant to G.S. 115C-102.13."
+SECTION 3.(e) G.S. 115C-238.66 is amended by adding a new subdivision to read:
+"(18c) To adopt an AI use policy. – The board of directors shall adopt a policy on the
+use of artificial intelligence by students and staff for educational purposes
+after review of the model policy developed by the Department of Public
+Instruction pursuant to G.S. 115C-102.13."
+SECTION 3.(f) G.S. 116-239.8 is amended by adding a new subdivision to read:
+"(21c) To adopt an AI use policy. – The chancellor shall adopt a policy regarding the
+use of artificial intelligence by students and staff for educational purposes
+after review of the model policy developed by the Department of Public
+Instruction pursuant to G.S. 115C-102.13."
+SECTION 3.(g) This section is effective when it becomes law. The Department of
+Public Instruction shall develop the model policy required by G.S. 115C-102.13, as enacted by
+this section, no later than December 31, 2026. The Superintendent shall ensure that all public
+school units have access to the model policy developed by the Department by no later than
+January 15, 2027. Governing bodies of public school units shall adopt the policies required by
+subsections (b) through (f) of this section by no later than June 30, 2027.
+PART IV. AI TOOL EVALUATION FRAMEWORK
+SECTION 4.(a) Part 3A of Article 8 of Chapter 115C of the General Statutes is
+amended by adding a new section to read:
+"§ 115C-102.14. Department responsibilities regarding artificial intelligence tools.
+(a)
+The Department of Public Instruction shall establish and maintain an evaluation
+framework that provides criteria and guiding considerations for evaluating generative artificial
+House Bill 301-Sixth Edition
+
+Page 7
+
+General Assembly Of North Carolina
+
+Session 2025
+
+intelligence-powered educational tools (AI tools). The Department shall review and update the
+framework at least every two years and update the criteria to reflect changes in technology,
+evidence, or educational practice. The framework shall address at least the following:
+(1)
+Student data privacy, security, and transparency.
+(2)
+Alignment with the standard course of study.
+(3)
+Accessibility for all students.
+(b)
+The Department shall maintain a publicly available list of AI tools that have been
+reviewed under the framework established in accordance with subsection (a) of this section.
+(c)
+The Department shall establish procurement guidance, qualified vendor lists, and
+other mechanisms to support and incentivize the adoption of AI tools that have been reviewed
+under the framework established in accordance with subsection (a) of this section.
+(d)
+The Department shall maintain a publicly available list of all AI tools being used in
+public school units."
+SECTION 4.(b) This section is effective when it becomes law.
+PART V. EDUCATOR AND ADMINISTRATOR TRAINING ON THE USE OF AI
+SECTION 5.(a) The Department of Public Instruction shall partner with the Friday
+Institute for Educational Innovation at North Carolina State University (Friday Institute) to
+design, produce, and support implementation of a suite of tool-agnostic online training modules
+and related training resources. Modules and resources shall address at least the following:
+(1)
+AI fundamentals for educators, including the following:
+a.
+What AI is and is not.
+b.
+The basics of generative AI.
+c.
+Strengths and limitations of AI as a learning tool.
+d.
+AI "hallucinations," or when AI tools reference information that is
+inaccurate or nonexistent.
+(2)
+Responsible instructional use of AI, such as the following:
+a.
+Lesson planning.
+b.
+Differentiated instruction.
+c.
+Student feedback.
+d.
+Productivity workflows and how AI can improve productivity.
+e.
+Appropriate boundaries for AI usage.
+(3)
+Verification and quality control, including the following:
+a.
+Fact-checking information provided by an AI program.
+b.
+Evaluation of sources provided by an AI program.
+c.
+Documenting prompts and outputs from an AI program.
+d.
+Educator accountability for decisions based on input from an AI
+program.
+(4)
+Academic integrity and assessment redesign to account for greater student
+access to AI tools.
+(5)
+Data privacy and security regarding AI tools.
+(6)
+Bias in AI systems, including the following:
+a.
+How bias enters into AI systems.
+b.
+The effect of those biases on disparately impacted communities.
+c.
+How to mitigate the effects of bias when using AI tools.
+d.
+Inclusive classroom use.
+(7)
+Accessible usage with special populations, including supports and
+differentiation for the following populations:
+a.
+Students with disabilities.
+b.
+Limited English proficient students.
+
+Page 8
+
+House Bill 301-Sixth Edition
+
+General Assembly Of North Carolina
+
+Session 2025
+
+(8)
+
+Ethical use and professional responsibility for educators, including the
+following:
+a.
+Transparency with students and families about the use of AI tools.
+b.
+Appropriate decision making in the classroom regarding the use of AI
+tools.
+c.
+Avoiding overreliance on AI tools.
+SECTION 5.(b) The Friday Institute shall produce at least the following:
+(1)
+A suite of self-paced modules that require a minimum of 10 hours of seat time
+to complete.
+(2)
+A facilitator guide to be provided to administrators in each public school unit
+to help facilitate the professional learning developed pursuant to subsection
+(a) of this section.
+(3)
+Model classroom resources to be provided to teachers.
+(4)
+A package to be provided to public school unit professional learning staff to
+develop a "train-the-trainer" model within public school units.
+SECTION 5.(c) All resources developed pursuant to subsection (b) of this section
+shall be made available to public school units by June 30, 2027, using professional development
+platforms and structures currently in use by the Department of Public Instruction.
+SECTION 5.(d) All teachers employed by local school administrative units, charter
+schools, or laboratory schools shall complete the professional development provided pursuant to
+this section by June 30, 2028.
+SECTION 5.(e) The Department of Public Instruction shall report to the Joint
+Legislative Education Oversight Committee by December 15, 2028, on the following:
+(1)
+The number of modules delivered by the Friday Institute and implemented in
+public school units.
+(2)
+Educator participation in modules, based on metrics available to the
+Department.
+(3)
+Any recommended updates to the professional learning provided pursuant to
+this section.
+(4)
+Any additional supports needed for continuing implementation.
+PART VI. EFFECTIVE DATE
+SECTION 6. Except as otherwise provided, this act is effective when it becomes
+law.
+
+House Bill 301-Sixth Edition
+
+Page 9

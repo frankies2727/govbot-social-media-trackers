@@ -1,0 +1,67 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Provides that a person that manufactures, distributes, mails, transports, delivers, prescribes, or provides an abortion inducing drug is jointly and severally liable for: (1) the wrongful death of an unborn child or pregnant woman from the use of an abortion inducing drug; and (2) personal injury of an unborn child or pregnant woman from the use of the abortion inducing drug. Allows the mother or father of an unborn child to bring a wrongful death action for the wrongful death of the unborn child from the use of abortion inducing drugs. Provides affirmative defenses. Allows for qui tam actions against certain persons.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 33",
+    "legislative_session": "2027",
+    "subject": [
+      "CIVIL LAW AND PROCEDURE; Generally",
+      "CIVIL LAW AND PROCEDURE; Liabilities, Damages, and Penalties",
+      "CIVIL LAW AND PROCEDURE; Rules of Trial Procedure",
+      "CIVIL LAW AND PROCEDURE; Wrongful Death",
+      "FEDERAL GOVERNMENT; United States Constitution",
+      "HEALTH CARE FACILITIES; Hospitals",
+      "HEALTH CARE FACILITIES; Pharmacies",
+      "HEALTH CARE PROFESSIONALS; Doctors and Physicians",
+      "HEALTH CARE PROFESSIONALS; Generally",
+      "HEALTH CARE PROFESSIONALS; Pharmacists",
+      "HEALTH CARE PROFESSIONALS; Physician Assistants",
+      "HEALTH; Abortion",
+      "HEALTH; Prescription Drugs and Medications",
+      "STATE ELECTED OFFICIALS; Attorney General",
+      "STATE GOVERNMENT; Constitution"
+    ],
+    "title": "Abortion inducing drugs."
+  },
+  "id": "SB 33",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Judiciary",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Judiciary",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/33"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0033"
+        }
+      ]
+    },
+    "bill_id": "SB 33"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB33/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB33/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_judiciary"
+  },
+  "timestamp": "20270119T000000Z"
+}

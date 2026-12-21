@@ -1,0 +1,71 @@
+AN ACT to amend Tennessee Code Annotated, Title 39,
+Chapter 12, relative to organized crime.
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF TENNESSEE:
+SECTION 1. Tennessee Code Annotated, Title 39, Chapter 12, Part 2, is amended by
+adding the following as a new section:
+39-12-211. Prohibited Criminal Organizations.
+(a) The following entities are declared to be prohibited criminal organizations:
+(1) An organization, other than a licensed hospital, that violates 18
+U.S.C. § 1461 by using the mails for the mailing, carriage in the mails, or delivery
+of:
+(A) An article or thing designed, adapted, or intended for
+producing an elective abortion; or
+(B) An article, instrument, substance, drug, medicine, or thing
+which is advertised or described in a manner calculated to lead another to
+use or apply it for producing an elective abortion;
+(2) An organization, other than a licensed hospital, that violates 18
+U.S.C. § 1462 by:
+(A) Using an express company or other common carrier or
+interactive computer service for carriage in interstate or foreign commerce
+of a drug, medicine, article, or thing designed, adapted, or intended for
+producing an elective abortion;
+
+HB0042
+
+(B) Knowingly taking or receiving, from such express company or
+other common carrier or interactive computer service, a matter or thing
+described in subdivision (a)(2)(A);
+(3) An organization, other than a licensed hospital, that performs an
+elective abortion or provides an abortion-inducing drug to a pregnant woman
+seeking an elective abortion; and
+(4) Any affiliate of an organization described in subdivisions (a)(1)–(3).
+(b) A prohibited criminal organization described in subsection (a) shall not
+operate or do business in this state.
+(c) A person may bring a civil action against a prohibited criminal organization
+described in subsection (a) that operates or does business in this state. The person
+bringing the action shall be referred to as the qui tam relator. An action brought under
+this section must be brought in the name of the qui tam relator, who is an assignee of
+this state's claim for relief. Notwithstanding another law to the contrary, if a qui tam
+relator brings suit under this section, then the transfer of this state's claim to the qui tam
+relator is absolute, with the state retaining no interest in the subject matter of the claim.
+A qui tam relator who brings suit against a prohibited criminal organization described in
+subsection (a) that operates or does business in this state is entitled to recover:
+(1) Declaratory and injunctive relief;
+(2) A civil penalty of one hundred thousand dollars ($100,000); and
+(3) Court costs and reasonable attorney's fees.
+(d) Notwithstanding another law to the contrary, this section is enforced
+exclusively through the qui tam relator actions described in subsection (c). A direct or
+indirect enforcement of this section shall not be taken or threatened by the state, a
+political subdivision, a district attorney general or county attorney, or an officer or
+
+employee of this state or a political subdivision against a person or entity, by any means
+whatsoever. A violation of this section does not justify or trigger the enforcement of
+another law or type of adverse consequence under another law, except as provided in
+subsection (c). This section does not preclude or limit the enforcement of another law or
+regulation against conduct that is independently prohibited by such other law or
+regulation, and that would remain prohibited by such other law or regulation in the
+absence of this section.
+(e) As used in this section:
+(1) "Affiliate" means a person or entity who enters into with another
+person or entity a legal relationship created or governed by at least one (1)
+written instrument, including a certificate of formation, a franchise agreement,
+standards of affiliation, bylaws, or a license, that demonstrates:
+(A) Common ownership, management, or control between the
+parties to the relationship;
+(B) A franchise granted by the person or entity to the affiliate; or
+(C) The granting or extension of a license or other agreement
+authorizing the affiliate to use the other person's or entity's brand name,
+trademark, service mark, or other registered identification mark; and
+(2) "Elective abortion" means an abortion that would constitute a criminal
+abortion under § 39-15-213 if performed in Tennessee.
+SECTION 2. This act takes effect July 1, 2027, the public welfare requiring it.

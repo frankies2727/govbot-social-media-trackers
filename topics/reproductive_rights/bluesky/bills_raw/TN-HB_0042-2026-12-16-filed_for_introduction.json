@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 0042",
+    "legislative_session": "115",
+    "subject": [
+      "Abortion"
+    ],
+    "title": "Abortion - As introduced, prohibits an organization that uses the mail, an express company, or a common carrier to deliver an article, thing, or drug designed, adapted, or intended to produce an elective abortion from operating in this state; creates a civil action to enforce the prohibition, which may only be brought by a qui tam relator on behalf of the state with the state retaining no interest in the claim. - Amends TCA Title 39, Chapter 12."
+  },
+  "id": "HB 0042",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed for introduction",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-16",
+      "session_id": "115",
+      "sources": [
+        {
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0042&ga=115"
+        }
+      ]
+    },
+    "bill_id": "HB 0042"
+  },
+  "sources": {
+    "bill": "tn-115/country:us/state:tn/sessions/115/bills/HB0042/metadata.json",
+    "log": "tn-115/country:us/state:tn/sessions/115/bills/HB0042/action_logs.jsonl#20261216T000000Z_filed_for_introduction"
+  },
+  "timestamp": "20261216T000000Z"
+}
