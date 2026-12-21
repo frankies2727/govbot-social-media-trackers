@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 6589",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "Environmental protection: air pollution"
+    ],
+    "title": "Environmental protection: air pollution; emergency affirmative defense provisions; repeal. Amends secs. 5506 & 5523 of 1994 PA 451 (MCL 324.5506 & 324.5523) & repeals sec. 5527 of 1994 PA 451 (MCL 324.5527)."
+  },
+  "id": "HB 6589",
+  "log": {
+    "action": {
+      "classifications": [
+        "referral-committee"
+      ],
+      "description": "referred to Committee on Natural Resources and Tourism",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-17",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6589"
+        }
+      ]
+    },
+    "bill_id": "HB 6589"
+  },
+  "sources": {
+    "bill": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6589/metadata.json",
+    "log": "mi-2025-2026/country:us/state:mi/sessions/2025-2026/bills/HB6589/action_logs.jsonl#20261217T000000Z_referred_to_committee_on_natural_resources_and_tourism"
+  },
+  "timestamp": "20261217T000000Z",
+  "posted_text": "🌫️ Environment & Climate\nMI HB 6589 — Michigan Businesses Get 7 Days' Notice for Minor Air Permit Changes\n\nMichigan businesses now have an easier way to adjust emissions within their operating permits. The bill introduces a streamlined process allowing businesses to notify the Department of Environment, Great Lakes, and Land Protection and the U.S. ...\n...",
+  "posted_link": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6589",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhMN0yRDQBe"
+}
