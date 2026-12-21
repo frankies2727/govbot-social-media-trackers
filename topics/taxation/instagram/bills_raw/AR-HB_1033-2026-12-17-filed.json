@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1033",
+    "legislative_session": "2027",
+    "title": "TO AMEND THE LAW CONCERNING THE NET OPERATING LOSS INCOME TAX DEDUCTION; AND TO INCREASE THE CARRY-FORWARD PERIOD FOR THE NET OPERATING LOSS INCOME TAX DEDUCTION."
+  },
+  "id": "HB 1033",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-17T17:15:01+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1033&ddBienniumSession=2027%2F2027R"
+        }
+      ]
+    },
+    "bill_id": "HB 1033"
+  },
+  "sources": {
+    "bill": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1033/metadata.json",
+    "log": "ar-2027/country:us/state:ar/sessions/2027/bills/HB1033/action_logs.jsonl#20261217T171501Z.classification.introduction.lower"
+  },
+  "timestamp": "20261217T171501Z",
+  "posted_text": "🧾 AR HB 1033 — Arkansas Businesses Could Keep Losses Longer\n\nArkansas businesses could significantly extend the time they can deduct net operating losses.\n\nThis bill changes the rules, allowing companies to carry forward losses for up to twenty years under certain conditions.\n\nCurrently, Arkansas limits this carry-forward period to just ten years.\n\nThe changes would apply to losses starting in 2020, with a shorter eight-year window for losses incurred in 2020, and a longer twenty-year window for losses starting in 2027.\n\nThe bill also adjusts the carry-forward period for specific industries, including steel manufacturers and qualified medical companies, potentially offering a major tax advantage to businesses facing economic challenges.\n\nDec. 17, 2026: Filed.\n\n🔗 Read the full bill: https://www.arkleg.state.ar.us/Bills/Detail?id=HB1033&ddBienniumSession=2027%2F2027R\n\n#Taxation #Arkansas #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1033&ddBienniumSession=2027%2F2027R",
+  "posted_url": "https://www.instagram.com/p/DhOIoNPI9u2/"
+}

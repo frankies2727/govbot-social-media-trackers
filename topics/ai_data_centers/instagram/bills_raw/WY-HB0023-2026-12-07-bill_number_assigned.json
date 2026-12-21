@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "AN ACT relating to trade and commerce; authorizing the state banking commissioner to impose civil penalties for violations relating to virtual currency kiosks; and providing for an effective date.",
+        "note": "digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB0023",
+    "legislative_session": "2027",
+    "title": "Virtual currency kiosks-civil penalties."
+  },
+  "id": "HB0023",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1"
+      ],
+      "description": "Bill Number Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"executive\"}",
+      "occurred_at": "2026-12-07T23:43:50+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://wyoleg.gov/Legislation/2027/HB0023"
+        }
+      ]
+    },
+    "bill_id": "HB0023"
+  },
+  "sources": {
+    "bill": "wy-2027/country:us/state:wy/sessions/2027/bills/HB0023/metadata.json",
+    "log": "wy-2027/country:us/state:wy/sessions/2027/bills/HB0023/action_logs.jsonl#20261207T234350Z_bill_number_assigned"
+  },
+  "timestamp": "20261207T234350Z",
+  "posted_text": "💰 WY HB0023 — Wyoming to Hit Virtual Currency Kiosk Operators with Fines\n\nStarting July 1, 2027, Wyoming will give the state banking commissioner the power to fine anyone operating a virtual currency kiosk who breaks the rules.\n\nThe commissioner can assess a penalty determined by their discretion, considering factors like the severity of the violation, the operator's good faith, and their financial resources.\n\nThis means kiosk operators will need to follow the state's regulations to avoid potential fines.\n\nDec. 7, 2026: Bill Number Assigned.\n\n🔗 Read the full bill: https://www.wyoleg.gov/Legislation/2027/HB0023\n\n#AIDataCentersCrypto #Wyoming #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.wyoleg.gov/Legislation/2027/HB0023",
+  "posted_url": "https://www.instagram.com/p/DhOKLO1Iyoo/"
+}

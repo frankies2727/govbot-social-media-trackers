@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1431",
+    "legislative_session": "90R",
+    "subject": [
+      "Abortion (I0005)",
+      "Crimes--Against Persons--Sexual (I0171)",
+      "PREGNANCY & CHILDBIRTH (S0294)"
+    ],
+    "title": "Relating to exceptions to and the repeal of certain laws prohibiting abortion."
+  },
+  "id": "HB 1431",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-09",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1431.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1431"
+        }
+      ]
+    },
+    "bill_id": "HB 1431"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1431/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1431/action_logs.jsonl#20261209T000000Z_filed"
+  },
+  "timestamp": "20261209T000000Z",
+  "posted_text": "🩺 TX HB 1431 — Texas Expands Abortion Exceptions for Rape Survivors\n\nThe bill creates a new exception to Texas’s abortion ban, allowing a pregnant patient to obtain an abortion if the pregnancy resulted from sexual assault covered by specific Penal Code sections.\n\nIt clarifies that filing a police report, providing forensic evidence, or pursuing prosecution are not required.\n\nAdditionally, the bill modifies existing laws to explicitly protect abortions performed under this new exception and prevents the state from restricting abortion regulations as long as they are at least as strict as Texas’s current laws.\n\nDec. 9, 2026: Filed.\n\n🔗 Read the full bill: https://capitol.texas.gov/\n\n#ReproductiveRights #Texas #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://capitol.texas.gov/",
+  "posted_url": "https://www.instagram.com/p/DhOHqo9IyWN/"
+}

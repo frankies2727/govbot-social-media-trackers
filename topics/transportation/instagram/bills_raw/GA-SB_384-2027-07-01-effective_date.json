@@ -1,0 +1,49 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "A BILL to be entitled an Act to amend Article 2 of Chapter 9 of Title 12 and Title 40 of the Official Code of Georgia Annotated, relating to motor vehicle emission inspection and maintenance and motor vehicles and traffic, respectively, so as to provide for an optional five-year motor vehicle registration and revalidation for certain motor vehicles; to revise and provide for definitions; to provide for conforming changes; to provide for related matters; to provide for an effective date; to repeal conflicting laws; and for other purposes.",
+        "note": "description"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 384",
+    "legislative_session": "2025_26",
+    "subject": [
+      "MOTOR VEHICLES AND TRAFFIC"
+    ],
+    "title": "Motor Vehicle; optional five-year motor vehicle registration and revalidation for certain motor vehicles; provide"
+  },
+  "id": "SB 384",
+  "log": {
+    "action": {
+      "description": "Effective Date",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2027-07-01",
+      "session_id": "2025_26",
+      "sources": [
+        {
+          "note": "api",
+          "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl"
+        },
+        {
+          "note": "api",
+          "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl"
+        },
+        {
+          "url": "https://www.legis.ga.gov/legislation/72158"
+        }
+      ]
+    },
+    "bill_id": "SB 384"
+  },
+  "sources": {
+    "bill": "ga-2025_26/country:us/state:ga/sessions/2025_26/bills/SB384/metadata.json",
+    "log": "ga-2025_26/country:us/state:ga/sessions/2025_26/bills/SB384/action_logs.jsonl#20270701T000000Z_effective_date"
+  },
+  "timestamp": "20270701T000000Z",
+  "posted_text": "🚗 GA SB 384 — Georgia Could Let You Register Cars Every 5 Years\n\nGeorgia is considering a change that would allow some drivers to register their vehicles every five years instead of annually.\n\nThis new option would apply to certain vehicles, including electric vehicles, mopeds, and golf carts.\n\nImportantly, this change would prohibit refunds or credits on registration fees.\n\nOwners of prestige or specialty license plates wouldn't be able to take advantage of the longer registration period.\n\nThe bill also clarifies rules around registering repossessed vehicles and provides for free license plates for active and retired National Guard members and reservists.\n\nJuly 1, 2027: Effective Date.\n\n🔗 Read the full bill: https://www.legis.ga.gov/Legislation/en-US/display/20252026/SB/384\n\n#Transportation #Georgia #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://www.legis.ga.gov/Legislation/en-US/display/20252026/SB/384",
+  "posted_url": "https://www.instagram.com/p/DhOJk4kow49/"
+}
