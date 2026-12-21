@@ -1,0 +1,58 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Allows an individual to affiliate with a political party when registering to vote. Requires the text: \"Would you like to choose your political party? If you wish to vote in a primary election, you must first choose your political party affiliation and may only vote that party's ballot in the primary election.\" and a blank space for the applicant to list a party affiliation to be included on a voter registration form. Provides that a voter may only vote at a primary election if the voter has affiliated with a political party not later than 119 days before the date of the primary election. Requires a voter to vote at the primary election held by the political party with which the voter is affiliated. Provides an exception to allow an individual who: (1) has moved to Indiana later than 119 days before the date of the primary election from another state; and (2) is 17 years of age but will be at least 18 years of age on the day of the next general, municipal, or special election; to register to vote and affiliate with a political party later than 119 days before the primary election, and vote at a primary election. Allows a voter to change party affiliation less than 119 days before the primary election and vote in a primary election if the voter has moved to a new election district less than 119 days before the primary election and the voter transfers the voter's registration record. Requires a county voter registration office to automatically affiliate certain voters with a political party and to allow all voters to affiliate or change political party affiliation. Allows a voter to affiliate with a political party when transferring the voter's registration record. Requires a voter who casts a provisional ballot to make an affidavit identifying the voter's political party affiliation.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 30",
+    "legislative_session": "2027",
+    "subject": [
+      "AGENCIES; Election Division and Election Commission",
+      "ELECTIONS; Conducting Elections (Excluding Recounts)",
+      "ELECTIONS; Generally",
+      "ELECTIONS; Political Parties",
+      "ELECTIONS; Primary Elections",
+      "ELECTIONS; Voter Registration"
+    ],
+    "title": "Primary elections."
+  },
+  "id": "SB 30",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Elections",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Elections",
+          "organization_id": "~{\"name\": \"Elections\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/30"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0030"
+        }
+      ]
+    },
+    "bill_id": "SB 30"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB30/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB30/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_elections"
+  },
+  "timestamp": "20270119T000000Z"
+}

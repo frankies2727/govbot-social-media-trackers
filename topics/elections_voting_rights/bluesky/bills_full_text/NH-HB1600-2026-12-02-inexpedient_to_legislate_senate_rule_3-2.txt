@@ -1,0 +1,179 @@
+19Feb2026...0626h
+19Feb2026...0771h
+26Mar2026...1097h
+2026SESSION
+26-3188
+08/07
+1600-FN
+HOUSEBILL
+ANACT relativetoaccesstothecentralizedvoterregistrationdatabaseonelectiondays.
+COMMITTEE: ElectionLaw
+─────────────────────────────────────────────────────────────────
+AMENDEDANALYSIS
+This bill requires thesecretaryof state, town, and cityclerks toensure that eachpollingplace in
+thestate has access to the statewide centralized voter registration database on each state, local, and
+federalelectiondayduringtheoperatinghoursofthatpollingplace.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+19Feb2026...0626h
+19Feb2026...0771h
+26Mar2026...1097h 26-3188
+08/07
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetoaccesstothecentralizedvoterregistrationdatabaseonelectiondays.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 Department of State; Centralized Voter Registration Records. Amend RSA 654:12, VI to read
+asfollows:
+VI. The department of state shall provide access to data from centralized voter registration
+records, records from the department of safety, and New Hampshire vital records provided in
+accordance with RSA 654:45 to assist voters in providing proof of citizenship, age, domicile, and
+identity to the city and town clerks. The secretary of state shall work with the city and town clerks
+to ensure direct or indirect access on election day at the polling location to the statewide
+centralized voter registration database on each state, local, and federal election day
+during the operating hours of that polling place. If proof of age, citizenship, domicile, or
+identity information of a voter is provided pursuant to this section, it shall satisfy that registration
+requirement for that qualification. Absence of data shall not disqualify a person. It shall be the
+applicant's responsibility to provide appropriate additional proof of their qualifications as required
+bythischapter.
+2 CentralizedVoterRegistrationDatabase. AmendRSA654:45toreadasfollows:
+654:45 CentralizedVoterRegistrationDatabase.
+I.(a) The secretary of state [is authorized to] shall plan, develop, equip, establish, site, and
+maintain a statewide centralized voter registration database and communications system,
+hereinafter referred to as the voter database, connecting users throughout the state. The voter
+databaseshallincludethecurrentinformationonthevoterregistrationforms,theacceptedabsentee
+ballot applications, the voter checklists, and voter actions as recorded on the marked checklist
+maintained by each city, ward, and town in the state. The database shall maintain addresses in
+accordance with United States Postal Service standardized addresses as described in the current
+USPSPublication28.
+(b) The secretary of state shall provide for a verification process that voters sharing a
+place and date of birth, along with a substantially similar name to include nicknames or likely
+maiden/married name changes, are unique voters. Should any voter appear to be a duplicate, that
+information shall be forwarded to the supervisors of the checklist of the cities or towns involved for
+review and confirmation. The supervisor of the checklist shall notify the secretary of state of the
+result of such review, and should the records show that a single individual may have voted more
+
+-Page2-
+than once in any election such information shall be forwarded to the attorney general for further
+investigationorprosecution.
+II. Any election official in the state authorized by this chapter to have direct access to the
+voter database may obtain immediate electronic access to the information contained in the voter
+database related to individuals registered or registering to vote in the election official's jurisdiction.
+The office of the clerk is hereby designated as a database access point for each town or city. The
+secretary of state may authorize additional database access points in a town or city, including
+electiondayaccesspointsatpollingplacesduringtheoperationalhoursofthepollingplace.
+III. The voter database shall, upon certification by the secretary of state, be the official
+recordofeligiblevotersfortheconductofallelectionsheldinthisstate.
+IV.(a) Thevoterdatabaseshallhavethefollowingminimumcomponents:
+(1) An electronic communications system that provides access for election officials
+fromatleastonepointineachcityandtownwithinthestate.
+(2) Aninteractivecomputerprogramallowinglocalelectionofficialsaccesstorecords
+contained in the database with a process to add, delete, modify, or print a voter registration record
+related to the election official's jurisdiction. The system shall be designed so that there can be
+regular updates to the database, the records reflect the name of each registered voter with no
+duplication, and the names of ineligible voters are removed. The system shall contain safeguards to
+ensurethatthenamesofproperlyregisteredvotersarenotremovedinerror.
+(b) Voter database record data shall be verified by matching the records with those of
+the department of safety and the federal Social Security Administration as are required by law, and
+with the records of the state agency or division charged with maintaining vital records. For this
+purpose the voter registration record database [may] shall be linked to the state agency or division
+chargedwithmaintainingvitalrecordsandthedepartmentofsafety,providedthatnolinkedagency
+or division may save or retain voter information or use it for purposes other than verifying the
+accuracyof theinformation tobe entered or contained inthe voter database. The link authorized by
+this subparagraph shall not allow the department of state or election officials direct access to the
+motor vehicle registration or driver's license records maintained by the division of motor vehicles;
+provided that such link shall authorize the department of state to identify voter records with out-of-
+state driver's license information where the record cannot be matched to an in-state driver's license
+obtained within the deadline provided in RSA 263:35. The secretary of state shall [authorize]
+provide,viaasecureelectronictransmission,thereleaseofinformationfromthevoterdatabase
+necessary for the department of safety to notify an individual pursuant to RSA 263:35, II. The
+commissioner of safety [may authorize the release of] shall provide, via a secure electronic
+transmission, information from motor vehicle registration and driver's license records to the extent
+that the information is necessary to department of state and department of safety cooperation in a
+joint notification to individuals of apparent discrepancies in their records to the extent that the
+
+-Page3-
+information is necessary to resolve those discrepancies or to complete voter registration. The
+commissioner of safety and the secretary of state [are authorized to] shall enter into an agreement
+that establishes the services to be provided by the department of safety and the cost for those
+services. [The department of safety shall not be required to provide any services under this
+subparagraph unless an agreement is in place and there are sufficient funds in the election fund to
+pay the cost for the services.] The system shall facilitate the completion, identification, and
+correction of voter registration records, including but not limited to when a registered voter has died
+orhasbeendisenfranchisedpursuanttopartI,article11oftheNewHampshireconstitutionorRSA
+654:5 through RSA 654:6, or when the domicile address does not match the address provided by the
+sameindividualtothedepartmentofsafetyortoverifycitizenshipforvoterregistration.
+(c) Access by local election officials to the voter database shall be limited to the
+supervisors of the checklist, city registrars and deputy registrars, and town or city clerks and their
+deputies, as determined bythesecretaryof state. Access bylocal electionofficials shall besubject to
+the limitations of paragraph VI, and shall be limited to the records of individuals who are currently
+registered to vote in the official's jurisdiction and individuals who are applying to register to vote in
+theofficial'sjurisdiction.
+(d) Beginning July 1, 2022, the secretary of state shall, no less than annually, cause
+voterrecordstobecheckedwiththeUnitedStatesPostalServicefor changesofaddress. All records
+identified as moving shall be provided to the city or town supervisors of the checklist for verification
+pursuanttoRSA654:39,III.
+V. Thesecretaryofstateshall:
+(a) Specify the employees of the department of state authorized to access records
+containedinthevoterdatabase,subjecttothelimitationsofparagraphVI.
+(b) Provideadequatetechnologicalsecuritymeasurestodeterunauthorizedaccesstothe
+recordscontainedinthevoterdatabase.
+(c) Issueguidelinestoimplementthevoterdatabase.
+VI. The voter database shall be private and confidential and shall not be subject to RSA 91-
+AandRSA654:31,norshallitoranyoftheinformationcontainedthereinbedisclosedpursuanttoa
+subpoena or civil litigation discovery request. The secretary of state is authorized to provide voter
+database record data to the administrative office of the courts to assist in the preparation of master
+jury lists pursuant to RSA 500-A and to the clerk of the District Court of the United States for the
+DistrictofNewHampshiretoassistinthepreparationoffederalcourtjurylists. Thevoterchecklist
+for a town or city shall be available pursuant to RSA 654:31. Any person who discloses information
+from the voter database in any manner not authorized by this section shall be guilty of a
+misdemeanor.
+VII. The city and town clerk shall enter, maintain, and keep up to date election official
+contact information and polling place information as determined by the secretary of state in the
+
+-Page4-
+statewide centralized voter registration database for use by the secretary of state in effecting
+electionlaws.
+VIII.(a) The secretary of state may enter into an agreement to share voter information or
+data from the statewide centralized voter registration database for the purpose of comparing
+duplicate voter information with other states or groups of states. The secretary of state shall only
+provideinformationthatis necessaryformatchingduplicatevoterinformationwithotherstates and
+shall take precautions to make sure that information in the database is secure in a manner
+consistent with RSA 654:45, VI. The secretary of state [may] shall solicit input from the
+department of safety and the department of information technology and shall ensure that any
+information or data shared between the agencies that is of a confidential nature remains
+confidential.
+(b) The secretary of state shall investigate any duplicate matches of voters resulting
+from any comparisons of the statewide centralized voter registration database with other states. If
+theinvestigationresultsintheinabilitytoconfirmtheeligibilityofapersonorpersonswhovoted,or
+thereisreasontobelieveapersonorpersonsvotedwhowerenoteligible,thesecretaryofstateshall
+forwardtheresultstotheattorneygeneralforfurtherinvestigationorprosecution.
+(c) Upon completion of any investigation authorized under RSA 654:45, VIII(b), the
+attorney general and the secretary of state shall forward a report summarizing the results of the
+investigation to the speaker of the house of representatives, the president of the senate, the
+majority and minority leaders of the house of representatives and the senate, and the
+chairpersonsoftheappropriatehouseandsenatestandingcommitteeswithjurisdictionoverelection
+law.
+IX. [Repealed.]
+3 New Paragraph; Motor Vehicles; Records and Certification. Amend RSA 260:14 by inserting
+afterparagraphIII-ethefollowingnewparagraph:
+III-f. Motorvehiclerecordsrelevanttovoterregistrationshallbeprovidedtothesecretaryof
+state pursuant to RSA 654:45. These records may be further transferred by the secretary of state or
+otherwisemadeavailablebythesecretaryofstatetocityortownclerks,supervisorsofthechecklist,
+orotherelectionofficialsforpurposesofvoterregistration.
+4 EffectiveDate. ThisactshalltakeeffectJuly30,2026.
+
+LBA
+26-3188
+03/27/2026
+HB1600-FN-FISCALNOTE
+ASAMENDEDBYTHEHOUSE(AMENDMENT#2026-1097h)
+ANACT relativetoaccesstothecentralizedvoterregistrationdatabaseonelectiondays.
+FISCALIMPACT:
+TheOfficeofLegislativeBudgetAssistantstatesthisbillhasnofiscalimpactonstate,county
+andlocalexpendituresorrevenue.
+AGENCIESCONTACTED:
+DepartmentofState
