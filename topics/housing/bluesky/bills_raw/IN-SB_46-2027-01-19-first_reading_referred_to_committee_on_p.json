@@ -1,0 +1,50 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Prohibits an owner, operator, or caretaker of a mobile home community from banning or restricting the use of window air conditioning units. Prohibits a landlord from banning or restricting a window air conditioning unit in a rental premises under certain conditions.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 46",
+    "legislative_session": "2027",
+    "title": "Restrictions on window air conditioning units."
+  },
+  "id": "SB 46",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Public Policy",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Public Policy",
+          "organization_id": "~{\"name\": \"Public Policy\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/46"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0046"
+        }
+      ]
+    },
+    "bill_id": "SB 46"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB46/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB46/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_public_policy"
+  },
+  "timestamp": "20270119T000000Z"
+}

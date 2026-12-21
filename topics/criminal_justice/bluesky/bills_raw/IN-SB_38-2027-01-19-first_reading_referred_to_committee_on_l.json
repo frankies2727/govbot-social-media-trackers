@@ -1,0 +1,58 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Repeals the law allowing a sheriff's spouse to be employed as prison matron for the county. Provides that, beginning July 1, 2027, a sheriff's spouse may not be employed as prison matron for the county. Permits a sheriff's spouse who is employed as prison matron for the county on June 30, 2027, to continue as prison matron until the end of the sheriff's term.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 38",
+    "legislative_session": "2027",
+    "subject": [
+      "CORRECTIONS; Adult Inmates and Facilities",
+      "CORRECTIONS; Generally",
+      "CORRECTIONS; Juvenile Inmates and Facilities",
+      "COUNTY GOVERNMENT",
+      "LAW ENFORCEMENT; County Sheriffs' Departments",
+      "LOCAL ELECTED OFFICIALS; Sheriffs"
+    ],
+    "title": "Prison matrons."
+  },
+  "id": "SB 38",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Local Government",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Local Government",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/38"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0038"
+        }
+      ]
+    },
+    "bill_id": "SB 38"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB38/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB38/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_local_government"
+  },
+  "timestamp": "20270119T000000Z"
+}

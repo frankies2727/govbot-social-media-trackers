@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "AN ACT relating to criminal procedure; amending the maximum length of terms of probation for misdemeanor offenses; making conforming amendments; and providing for an effective date.",
+        "note": "digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SF0016",
+    "legislative_session": "2027",
+    "title": "Maximum probation period for misdemeanor offenses."
+  },
+  "id": "SF0016",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1"
+      ],
+      "description": "Bill Number Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"executive\"}",
+      "occurred_at": "2026-12-08T17:05:27+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://wyoleg.gov/Legislation/2027/SF0016"
+        }
+      ]
+    },
+    "bill_id": "SF0016"
+  },
+  "sources": {
+    "bill": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0016/metadata.json",
+    "log": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0016/action_logs.jsonl#20261208T170527Z_bill_number_assigned"
+  },
+  "timestamp": "20261208T170527Z"
+}
