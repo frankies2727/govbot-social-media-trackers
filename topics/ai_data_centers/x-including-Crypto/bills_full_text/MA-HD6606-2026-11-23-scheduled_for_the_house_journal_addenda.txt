@@ -1,0 +1,2987 @@
+An Act Relative to Justice, Equity and Accountability in Law
+Enforcement in the Commonwealth” (the Act), was signed into law. The Act created G.L. c. 6, §
+220, which became effective on July 1, 2021, and imposes limitations and requirements on law
+enforcement agencies requesting or performing facial recognition searches and establishes
+reporting requirements for law enforcement agencies and the Executive Office of Public Safety
+and Security (EOPSS).
+A “facial recognition search” is defined in the statute as “a computer search using facial
+recognition to attempt to identify an unidentified person by comparing an image containing the
+face of the unidentified person to a set of images of identified persons; provided, however, that a
+set of images shall not include moving images or video data.” G.L. c. 6, § 220(a). As of July 1,
+2021, law enforcement agencies requesting or performing a facial recognition search may only do
+so via written request and only based on two statutory justifications: court order or emergency.
+G.L. c. 6, § 220(b). This requirement of a written request for limited purposes does not apply “to
+the department of state police when performing investigatory functions related to the issuance of
+identification documents by the registrar of motor vehicles.” G.L. c. 6, § 220(b).
+Beginning July 1, 2021, law enforcement agencies were required to document certain
+information about facial recognition searches requested by law enforcement agencies, and report
+
+that information to EOPSS on a quarterly basis. G.L. c. 6, § 220(c). The Act requires law
+enforcement agencies to provide the following information 1:
+(i)
+
+a copy of any written request made for a facial recognition search;
+
+(ii)
+
+the date and time of the request;
+
+(iii)
+
+the number of matches returned, if any;
+
+(iv)
+
+the database searched;
+
+(v)
+
+the name and position of the requesting individual and employing law enforcement
+agency;
+
+(vi)
+
+the reason for the request, including, but not limited to any underlying suspected
+crime;
+
+(vii)
+
+the entity to which the request was submitted; and
+
+(viii) data detailing the individual characteristics included in the facial recognition request.
+The Act requires EOPSS to publish on its website annually the documentation provided to EOPSS
+on a quarterly basis by law enforcement agencies and the following information:
+(i)
+
+the total number of facial recognition search requests made by other law
+enforcement agencies to the department of state police, disaggregated by law
+enforcement agency;
+
+(ii)
+
+the total number of facial recognition searches performed by the department of state
+police, disaggregated by law enforcement agency on whose behalf the search was
+performed; and
+
+(iii)
+
+the total number of facial recognition searches requested and performed by the state
+police;
+
+Such documentation shall not be a public record. G.L. c. 6, § 220(c).
+
+(iv)
+
+the total number of facial recognition search requests made by the department of
+state police to the Federal Bureau of Investigation, disaggregated by law
+enforcement agency on whose behalf the requests were made; and
+
+(v)
+
+the total number of facial recognition searches performed by the Federal Bureau of
+Investigation on behalf of Massachusetts law enforcement agencies.
+
+Quarterly Documentation and Information About Facial Recognition Searches Requested
+and Performed by Law Enforcement Agencies Between September 1, 2025, and September
+8, 2026, Pursuant to G.L. c. 6, § 220(c) & (d).
+The department of state police received a total of 143 requests to utilize facial recognition
+technology between September 1, 2025, and September 8, 2026. Of the 143 requests, sixty-three
+were pursuant to a court order. Photographs were submitted with all of the requests received and
+the department’s database, Issuance 360, was used to perform all of the searches. Sixty-three of
+the searches yielded at least one potential match. The department of state police did not make any
+facial recognition requests of any type to the Federal Bureau of Investigation between September
+1, 2025 and September 8, 2026.
+The table below includes the information required by G.L. c. 6, § 220(c) & (d) broken down
+by category.
+
+Copy of
+Written
+Request
+
+Date of
+Request
+
+No,
+Deceased
+Person
+
+9/14/2025
+
+Number
+of
+Potential
+Matches
+Returned
+
+Database
+Searched
+
+Name / Department
+
+Requesting
+Case/File #
+
+Reason/
+Suspected
+Crime
+
+Entity to
+Which
+Submitted
+
+Data Detailing
+Individual
+Characteristics
+
+Issuance 360
+
+Brett Johnson, MSP
+
+2025-104477
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2511SW021
+
+9/16/2025
+
+Issuance 360
+
+Christopher DeVito,
+Billerica PD
+
+25-2017
+
+Bank Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2501SW227
+
+9/18/2025
+
+Issuance 360
+
+Villiard Michael,
+Mashantucket
+Pequot Tribal PD
+
+250002392
+
+MV Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2501SW228
+
+9/18/2025
+
+Issuance 360
+
+Jeffrey Munoz, RI
+State Police
+
+2025-125323
+
+ID Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2559SW011
+
+9/24/2025
+
+Issuance 360
+
+Det. Kim Jones,
+Marshfield PD
+
+25-6145-OF
+
+Credit Card
+Fraud /
+Uttering
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2505SW236
+
+9/26/2025
+
+Issuance 360
+
+Jason Abramoski,
+MSP
+
+2025-FINV335
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2568SW031
+
+10/2/2025
+
+Issuance 360
+
+John Chase, Sterling
+PD
+
+25-6248-OF
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes, 25-SW604
+
+10/7/2025
+
+Issuance 360
+
+James Menz, Quincy
+PD
+
+25030770
+
+A&B Serious
+Injury
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes, 2501601-OF
+
+10/7/2025
+
+Issuance 360
+
+Kyle Berube,
+Dartmouth PD
+
+25-1601-OF
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+SW251OF2
+
+10/14/202
+
+Issuance 360
+
+Andrew Johnson,
+Barnstable PD
+
+25-1509-OF
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2518FR001
+
+10/17/202
+
+Issuance 360
+
+David Dumont, MSP
+
+2025-ATrp9913
+
+Larceny from
+Building
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+25SW234
+
+10/23/202
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+25-025768
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2543SW000
+
+10/23/202
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+26-1576-OF
+
+Shoplifting
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+102220251
+NEP
+
+10/27/202
+
+Issuance 360
+
+Nick Chmielinski,
+Bridgewater PD
+
+25-13040OF
+
+Larceny and
+identity fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+11/12/202
+
+Issuance 360
+
+Christopher Roberts,
+South Hadley PD
+
+25-253-OF
+
+Breaking and
+Entering
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2501SW274
+
+11/17/202
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2025-HTrp11456
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2560SW001
+
+11/19/202
+
+Issuance 360
+
+Dennis Tavares,
+Mattapoisett PD
+
+25-612-OF
+25-61
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+11/20/202
+
+Issuance 360
+
+Sgt. Beau Lirette,
+MSP
+
+2025-134117
+
+RMV Identity
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+11/21/202
+
+Issuance 360
+
+Anthony DiCarlo,
+MSP
+
+2025-1343/118
+
+RMV
+Document
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+11/24/202
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2025-1343/119
+
+State to State
+Fraud
+Investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+11/25/202
+
+Issuance 360
+
+Anthony DiCarlo,
+MSP
+
+2025-1343/114
+
+State to State
+Investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2514SWO2
+
+11/26/202
+
+Issuance 360
+
+Justin LeDuc, MSP
+
+2025-ATrp9727
+
+Firearms
+Offenses
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+David Dumont, MSP
+
+N/A
+
+Created in
+Error
+Identity Fraud
+(RMV FR
+Case)
+
+MSP
+
+N/A
+
+Yes
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2025-134128
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+Issuance 360
+
+Ryan Smith, NY
+State Police
+
+NY2501185
+
+Unidentified
+deceased
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+12/4/2025
+
+Issuance 360
+
+David Dumont, MSP
+
+Created in
+Error
+Created in
+Error
+Created in
+Error
+2025-134131
+
+Created in
+Error
+Created in
+Error
+Created in
+Error
+Identity Fraud
+
+MSP
+
+N/A
+
+Yes
+
+12/5/2025
+
+Issuance 360
+
+David Dumont, MSP
+
+MSP
+
+N/A
+
+Yes
+
+12/5/2025
+
+Issuance 360
+
+David Dumont, MSP
+
+MSP
+
+N/A
+
+Yes
+
+12/10/202
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2584GJ001
+
+12/12/202
+
+Issuance 360
+
+ADA Alyssa Tochka,
+Suffolk County DA's
+Office
+
+I212038020
+
+Sex
+Trafficking,
+Rape,
+Photographin
+g
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2511SW029
+
+12/12/202
+
+Issuance 360
+
+Det. Christopher
+DeVito, Billerica PD
+
+25-3223
+
+Narcotics
+Investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+12/17/202
+
+Issuance 360
+
+Don Cormier,
+Somerset PD
+
+25-814-OF
+
+Check Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2557SW557
+
+12/22/202
+
+Issuance 360
+
+William Bento,
+Walpole PD
+
+25WAL1657-OF
+
+Shoplifting
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+12/24/202
+
+Issuance 360
+
+Brendan Cullen, MA
+Attorney General's
+Office
+
+1315654
+
+Bank Fraud
+(Identity
+Fraud &
+Larceny)
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+25SW324
+
+12/29/202
+
+Issuance 360
+
+Det. Nicholas
+Atcheson,
+Barnstable PD
+
+25-236-OF
+
+Bank Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2536SW252
+
+1/2/2026
+
+Issuance 360
+
+Justin LeDuc, MSP
+
+2025-ATrp11742
+
+Armed
+Assault to
+Murder
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2689SW008
+
+1/8/2026
+
+Issuance 360
+
+Nehme Rizk, MSP
+
+2026-DTrp148
+
+Failure to
+Stop
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+1/8/2026
+
+Issuance 360
+
+Sgt. Beau Lirette,
+MSP
+
+2025-134135
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+1/13/2026
+
+Issuance 360
+
+Richard Aguiar, Fall
+River PD
+
+26-34-FI
+
+94C
+investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+1/20/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2025-1342/36
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+1/21/2026
+
+Issuance 360
+
+Chad Doucette, MSP
+
+2026-13420
+
+Fraudulent
+use of a
+Credit Card
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+1/21/2026
+
+Issuance 360
+
+Alex Myers, Auburn
+PD
+
+26-62-OF
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-13423
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2654SW002
+
+Issuance 360
+
+Domenic Scopa,
+Wellesley PD
+
+25-1198-OF
+
+Fraudulent
+MA License
+& Credit Card
+Misuse
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+01222FRET
+D-1
+
+Issuance 360
+
+Matthew Santos,
+MSP
+
+2026-DTrp562
+
+Malicious
+Property
+Damage and
+Assault &
+Battery
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+26SW00025
+
+1/23/2026
+
+Issuance 360
+
+Daniel Lamoreaux,
+Auburn PD
+
+25-1707-OF
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2649SW21
+
+1/30/2026
+
+Issuance 360
+
+Justin Brown, MSP
+
+2026-HTrp770
+
+Assault
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/2/2026
+
+Issuance 360
+
+N/A
+
+N/A
+
+2/6/2026
+
+Issuance 360
+
+Created in
+Error
+Fraudulent
+MA License
+
+MSP
+
+Yes
+
+Sgt. Beau Lirette,
+MSP
+Rayshawn SantosFuentes, MSP
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+2/8/2026
+
+Issuance 360
+
+Keith Custadio, MSP
+
+2026-104-1,
+2026-10485
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/10/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-13448
+
+Fraud MA
+credential
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/10/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-13447
+
+Fraud MA
+credential
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/11/2026
+
+Issuance 360
+
+James Melberg,
+MSP
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/18/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+Billerica PD
+Incident #233670433
+7914769;
+North
+Andover PD
+Incident #233708229
+5038155
+2026-13452
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+2/18/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-13454
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+2026-13445
+
+Yes
+
+2/27/2026
+
+Issuance 360
+
+Anthony DiCarlo,
+MSP
+
+2026-13466
+
+Identity Theft
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+3/4/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-13468
+
+Credit Card
+Fraud/
+Identity Theft,
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+3/5/2026
+
+Issuance 360
+
+Heather Cheever,
+Stoughton PD
+
+25STU1185-OF
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+26SW0135
+
+3/13/2026
+
+Issuance 360
+
+Paul Donnelly,
+Weymouth PD
+
+26-17469
+
+Fraudulent
+Identities
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+3/17/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-13488
+
+RMV Fraud /
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+3/18/2026
+
+Issuance 360
+
+John Pina, MSP
+
+2026-104154
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+3/18/2026
+
+Issuance 360
+
+Ian Andrade, MSP
+
+2026-199155
+
+Sexually
+suggestive
+comments/
+Mitigate the
+risk of Child
+Exploitation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+3/19/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-13490
+
+Fraudulent
+MA license
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2614SW004
+
+3/19/2026
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-13446
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2647FR000
+
+3/26/2026
+
+Issuance 360
+
+Justin Brooks,
+Bedford PD
+
+2026-2869
+
+Stolen MV
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2647FR000
+
+4/1/2026
+
+Issuance 360
+
+Justin Brooks,
+Bedford PD
+
+2026-02869
+
+MV Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+4/6/2026
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-13456
+
+MA
+Fraudulent
+Licenses
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+266DW0051
+
+4/16/2026
+
+Issuance 360
+
+Jeremy Trefry,
+Northborough PD
+
+CFS# 264445
+
+Shoplifting
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+4/21/2026
+
+Issuance 360
+
+Kimberly Jones,
+Marshfield PD
+
+26-4601-OF
+
+B&E,
+Larceny, and
+Larceny of
+Motor Vehicle
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+4/22/2026
+
+Issuance 360
+
+N/A
+
+N/A
+
+4/23/2026
+
+Issuance 360
+
+2026-134104
+
+Created in
+Error
+RMV State to
+State
+
+MSP
+
+Yes
+
+Matthew McCarthy,
+MSP
+Rayshawn SantosFuentes, MSP
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-13499
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-13481
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-13493
+
+Fraudulent
+Activities
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2631SW006
+
+Issuance 360
+
+Jasson Ferreira,
+Rehoboth PD
+
+26-237-OF
+
+MV Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2659SW73
+
+Issuance 360
+
+Zachary Francis,
+Kingston PD
+
+26-348-OF
+
+Enticement of
+a Child
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2683630002
+
+Issuance 360
+
+Michele Granda,
+Plymouth County
+DA's Office
+
+2026DTRP-1914
+
+Identity and
+Bank Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134112
+
+RMV, Identity
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/5/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-13492
+
+RMV, Identity
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/7/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134115
+
+Identity Theft
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/7/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134106
+
+Identity Theft
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/18/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134118
+
+RMV, Identity
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134122
+
+Identity
+Fraud,
+Unauthorized
+use of MV
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+N/A
+
+Fraudulent
+MA Driver's
+License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-13481
+
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2651SW63
+
+Issuance 360
+
+Michael Maher,
+Waltham PD
+
+26011275
+
+Bank Fraud
+investigation
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2673GJ001
+
+Issuance 360
+
+Brett Johnson, MSP
+
+2026-104266
+
+Unidentified
+victims of
+suspected
+sexual
+assaults
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+N/A
+
+Identity Theft
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-13458
+
+Uttering
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-134116
+
+State to State
+invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2652SW003
+
+5/22/2026
+
+Issuance 360
+
+Ryan Carvalho,
+Harvard University
+PD
+
+2026-863
+
+Attempted
+Kidnapping
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/26/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134129
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+5/26/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-134132
+
+RMV State to
+State
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/1/2026
+
+Issuance 360
+
+Peter Gillis, Braintree
+PD
+
+255035319
+1064113
+
+Fraudulent
+Massachuset
+ts ID, ID
+Theft, CC
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/3/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134141
+
+RMV Fraud,
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2667SW008
+
+6/3/2026
+
+Issuance 360
+
+Jeremy Trefry,
+Northborough PD
+
+26-7594
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2654SW018
+
+6/5/2026
+
+Issuance 360
+
+Patrick Carr,
+Wellesley PD
+
+26-307-OF
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/9/2026
+
+Issuance 360
+
+Richard O’Donnell,
+Inspector General's
+Office
+
+2026-134150
+
+Counterfeit
+MA License /
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2659SW99
+
+6/10/2026
+
+Issuance 360
+
+Det. Kim Jones,
+Marshfield PD
+
+26-6486
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/10/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134153
+
+RMV Fraud,
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/11/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-134145
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/22/2026
+
+Issuance 360
+
+Sgt. Beau Lirette,
+MSP
+
+2026-13472
+
+RMV Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/22/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134159
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/23/2026
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-134160
+
+Identity fraud,
+Fraudulent
+MA Driver's
+License
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+6/29/2026
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-134131
+
+Identity fraud,
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2632SW389
+
+7/1/2026
+
+Issuance 360
+
+Det. Donald Cormier,
+Somerset PD
+
+26-219-AR,
+26-220-AR,
+26-221-AR,
+26-222-AR,
+26-223-AR
+
+Identity
+Fraud, Bank
+Fraud,
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/6/2026
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-134164
+
+Fraudulent
+MA ID
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/7/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134157
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes, 26-SW392
+
+7/7/2026
+
+Issuance 360
+
+Det. Mark Cimildoro,
+Milton PD
+
+26-004273
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/10/2026
+
+Issuance 360
+
+Det. Sean Bannon,
+South Hackensack
+PD
+
+I-2026007232
+
+Fraud MA
+License
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+7/10/2026
+
+Issuance 360
+
+Katherine Sullivan,
+MSP
+
+2026-104368
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/13/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134169
+
+RMV Fraud,
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/13/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134169
+
+RMV Fraud,
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+26SW0138
+
+7/15/2026
+
+Issuance 360
+
+Zackery Newman,
+MSP
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2668SW002
+
+7/15/2026
+
+Issuance 360
+
+John Chase, Sterling
+PD
+
+26STE54918-OF
+
+Breaking and
+Entering
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/16/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134171
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2657SW287
+
+7/20/2026
+
+Issuance 360
+
+Michael Garrity, MSP
+
+2026-HTrp8106
+
+Stolen MV
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+7/20/2026
+
+Issuance 360
+
+Andrew Rubenskas,
+MSP
+
+2026-134176
+
+Identity Theft,
+Check Fraud,
+Fraudulent
+MA License
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+7/27/2026
+
+Issuance 360
+
+Ryan Palmer, MSP
+
+2026-112437
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2652FR002
+
+7/27/2026
+
+Issuance 360
+
+Scott Lucas, MSP
+
+2026-htrp8258
+
+Larceny,
+Credit Card
+Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2650FR01
+
+7/29/2026
+
+Issuance 360
+
+Jillian Donnelly,
+Everett PD
+
+970946/D50
+
+Aggravated
+assault and
+battery
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Rayshawn SantosFuentes, MSP
+
+2026-134184
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134186
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2605SW125
+
+Issuance 360
+
+Ilya Toumilovich,
+MSP
+
+2026-FINV175
+
+Larceny
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2618ffr001
+
+Issuance 360
+
+Scott McCabe,
+Lawrence PD
+
+26003430
+
+Rape,
+Indecent A&B
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2618FR002
+/
+2618FR003
+No,
+Deceased
+Person
+
+Issuance 360
+
+Matthew Demos,
+MSP
+
+2026-TDU91
+
+94C
+Violations
+
+MSP
+
+Photos were
+submitted with
+request
+
+Issuance 360
+
+Jenny Rincon, MSP
+
+2026-114151
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes,
+2601SW119
+
+8/11/2026
+
+Issuance 360
+
+Andrew Garvin,
+Kingston PD
+
+16KIN-106OF
+
+Homicide,
+Sale of
+Controlled
+Drug
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/11/2026
+
+Issuance 360
+
+David D'angelo,
+Gloucester PD
+
+26GLO16395-AR
+
+Narcotics
+distribution,
+A&B with
+Deadly
+Weapon
+
+MSP
+
+Photos were
+submitted with
+request
+
+No,
+Deceased
+Person
+
+8/15/2026
+
+Issuance 360
+
+Thomas Sullivan,
+MSP
+
+2026-108415
+
+Deceased
+Person
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/17/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134177
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/20/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134199
+
+Identity Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/20/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-13493
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/21/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134108
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/24/2026
+
+Issuance 360
+
+Jonathan Dindo,
+MSP
+
+2026-134200
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/24/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes, 2026Htrp-9119
+
+8/26/2026
+
+Issuance 360
+
+Matthew Wabrek,
+MSP
+
+2026-Htrp9119
+
+Lottery Fraud
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/26/2026
+
+Issuance 360
+
+David Dumont, MSP
+
+N/A
+
+MSP
+
+N/A
+
+Yes,
+266SW0124
+
+8/27/2026
+
+Issuance 360
+
+Caitlin Bolles,
+Bellingham PD
+
+26-805-OF
+
+Created in
+Error
+Sexual
+Assault
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/28/2026
+
+Issuance 360
+
+Theodore Gregg,
+MSP
+
+2026-134204
+
+State to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+8/31/2026
+
+Issuance 360
+
+Matthew McCarthy,
+MSP
+
+2026-134203
+
+Identity
+Fraud, State
+to State
+Invest.
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes
+
+9/2/2026
+
+Issuance 360
+
+Peter Koerber,
+Newton PD
+
+26-039427
+
+B&E
+
+MSP
+
+Photos were
+submitted with
+request
+
+Yes, 2649SW-177
+
+9/3/2026
+
+Issuance 360
+
+Juliet Shinney, MSP
+
+2026-CTrp7363
+
+Lewd,
+Wanton and
+Lascivious
+Behavior
+
+MSP
+
+Photos were
+submitted with
+request

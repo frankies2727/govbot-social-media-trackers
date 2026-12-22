@@ -1,0 +1,67 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires an applicant requesting approval to construct a data center to also submit a decommissioning plan, disposal and recycling plan, decommissioning cost estimate, and financial guarantee sufficient to cover the cost estimate. Specifies continuing requirements throughout the life of the data center. Provides that, if a county planning authority determines that a data center has remained inactive for a continuous period of at least 15 months, the data center is, as a general rule, presumed abandoned and must be decommissioned and restored to predevelopment conditions. Allows a county planning authority to draw on the financial guarantee to complete decommissioning and site restoration in certain circumstances.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 20",
+    "legislative_session": "2027",
+    "subject": [
+      "BOARDS, COMMISSIONS, AND COUNCILS; Board of Zoning Appeal",
+      "BUILDINGS AND BUILDING REGULATIONS",
+      "COUNTY GOVERNMENT",
+      "ECONOMIC DEVELOPMENT",
+      "PROPERTY; Abandoned or Unclaimed Property",
+      "PROPERTY; Generally",
+      "PROPERTY; Real Estate",
+      "TECHNOLOGY; Artificial Intelligence and Robotics",
+      "TECHNOLOGY; Communication (Including Internet, Phone Lines, Print Media, Radio, and Television)",
+      "TECHNOLOGY; Computers, Cell Phones, and Devices",
+      "TECHNOLOGY; Generally",
+      "ZONING AND PLANNING"
+    ],
+    "title": "Decommissioning data centers."
+  },
+  "id": "SB 20",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Utilities",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Utilities",
+          "organization_id": "~{\"name\": \"Utilities\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/20"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0020"
+        }
+      ]
+    },
+    "bill_id": "SB 20"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB20/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB20/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_utilities"
+  },
+  "timestamp": "20270119T000000Z",
+  "posted_text": "🧠 IN SB 20 — Indiana Could Soon Require Data Centers to Plan for Shutdown\n\nThis bill would mean that any company building a new data center in Indiana would need to submit a plan outlining how they’ll remove equipment, restore the land, and pay for the decommissioning process – including a hefty financial guarantee. ...\n...",
+  "posted_link": "https://iga.in.gov/2027/bills/sb20",
+  "posted_url": "https://x.com/i/web/status/2135378397711016043"
+}

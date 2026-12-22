@@ -1,0 +1,222 @@
+Decommissioning data centers. Requires an applicant
+requesting approval to construct a data center to also submit a
+decommissioning plan, disposal and recycling plan, decommissioning
+cost estimate, and financial guarantee sufficient to cover the cost
+estimate. Specifies continuing requirements throughout the life of the
+data center. Provides that, if a county planning authority determines
+that a data center has remained inactive for a continuous period of at
+least 15 months, the data center is, as a general rule, presumed
+abandoned and must be decommissioned and restored to
+predevelopment conditions. Allows a county planning authority to draw
+on the financial guarantee to complete decommissioning and site
+restoration in certain circumstances.
+Effective: July 1, 2027.
+
+Randolph Lonnie M
+January 19, 2027, read first time and referred to Committee on Utilities.
+
+IN 20—LS 6063/DI 144
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+
+A BILL FOR AN ACT to amend the Indiana Code concerning local
+government.
+
+Be it enacted by the General Assembly of the State of Indiana:
+
+SECTION 1. IC 36-7-42 IS ADDED TO THE INDIANA CODE AS
+A NEW CHAPTER TO READ AS FOLLOWS [EFFECTIVE JULY
+1, 2027]:
+Chapter 42. Decommissioning Data Centers
+Sec. 1. For purposes of this chapter, "applicant" means a person
+that submits a written request to a county planning authority for
+approval to construct a data center.
+Sec. 2. For purposes of this chapter, "county planning
+authority" means the agency, officer, board, council, or
+commission of a local unit of government that has the authority to
+approve the construction of a data center.
+Sec. 3. For purposes of this chapter, "data center" has the
+meaning set forth in IC 8-1-45-3.
+Sec. 4. (a) For purposes of this chapter, "inactive" means a
+condition in which a data center, or a substantial portion of a data
+center, has ceased normal operations for a continuous period of
+time, as evidenced by one (1) or more of the following:
+
+IN 20—LS 6063/DI 144
+
+(1) Electrical consumption is limited to baseline levels
+necessary solely for security, safety, or minimal maintenance.
+(2) The absence of active data processing, storage, or
+transmission for commercial or institutional purposes.
+(3) The absence of onsite personnel other than for security,
+inspection, or maintenance.
+(4) Written confirmation by the owner or operator that
+operations have ceased or have been suspended.
+(b) A temporary shutdown for routine maintenance, equipment
+replacement, emergency repairs, or force majeure events is not
+inactivity, as long as the shutdown does not exceed twelve (12)
+consecutive months.
+Sec. 5. (a) For purposes of this chapter, "material removal"
+means the removal, dismantling, or permanent deactivation of data
+center infrastructure that:
+(1) reduces the operational capacity of the data center by at
+least twenty-five percent (25%);
+(2) involves removal of primary electrical, mechanical,
+cooling, or structural systems;
+(3) results in the permanent closure of a building or a major
+functional component of the data center; or
+(4) constitutes partial or full decommissioning of the data
+center.
+(b) Routine maintenance, repair, or like-for-like equipment
+replacement is not material removal.
+Sec. 6. (a) An applicant shall submit a decommissioning plan
+with the applicant's written request for approval to construct a
+data center.
+(b) The decommissioning plan must:
+(1) demonstrate the applicant's ability to remove all
+equipment and facilities at the conclusion of operations or the
+useful life of the data center; and
+(2) include:
+(A) removal of all installations, structures, and
+foundations;
+(B) removal of all electrical transmission and utility
+components;
+(C) removal and proper handling of all specialized
+information technology assets; and
+(D) restoration of soil conditions and vegetation.
+(c) An applicant shall also provide a detailed decommissioning
+cost estimate prepared by a third party professional engineer
+
+IN 20—LS 6063/DI 144
+
+registered under IC 25-31 who:
+(1) is approved by the county planning authority in a written
+instrument; and
+(2) has demonstrated experience in data center or industrial
+facility decommissioning.
+The cost estimate must identify all parties responsible for
+decommissioning and must account for all labor, equipment,
+transportation, disposal, recycling, remediation, and site
+restoration costs necessary to restore the site to predevelopment
+conditions. Estimated costs may not be offset by potential salvage
+value of any equipment.
+(d) The decommissioning plan and cost estimate:
+(1) must be updated and recalculated every five (5) years
+throughout the life of the data center; and
+(2) are subject to county planning authority review and
+approval.
+Each update must be reflected in an adjusted financial guarantee
+amount under section 7(c) of this chapter, if applicable.
+Sec. 7. (a) An applicant shall provide a financial guarantee
+sufficient to cover the full approved decommissioning cost estimate
+provided under section 6(c) of this chapter. Acceptable forms of
+financial guarantee include a performance bond, letter of credit,
+escrow account, or other negotiable surety approved by the county
+planning authority.
+(b) The financial guarantee must be:
+(1) submitted for review to the county planning authority; and
+(2) approved by the county planning authority before issuance
+of any building permits for the data center.
+(c) The financial guarantee must remain in effect for the entire
+operational life of the data center and must be adjusted in
+accordance with each five (5) year updated cost estimate under
+section 6(d) of this chapter.
+(d) If a data center owner or operator fails to:
+(1) decommission the data center in accordance with the
+approved decommissioning plan; or
+(2) submit the required five (5) year cost estimate update;
+the county planning authority may draw upon the financial
+guarantee and retain a third party contractor to complete
+decommissioning and site restoration.
+Sec. 8. (a) Throughout the life of the data center, components
+and systems may be replaced, upgraded, removed, or retired,
+including servers, processors, storage systems, networking
+
+IN 20—LS 6063/DI 144
+
+equipment, cooling systems, racks, fire suppression systems,
+security components, cabling, generators, and related
+infrastructure.
+(b) In addition to the decommissioning plan, an applicant shall
+submit a disposal and recycling plan addressing how the materials
+described in subsection (a) will be handled during ongoing
+operations.
+(c) The disposal and recycling plan must address at least the
+following:
+(1) Secure data sanitization methods, including wiping,
+degaussing, and physical destruction.
+(2) Secure removal, transportation, and documented chain of
+custody.
+(3) Compliance with applicable data protection, privacy, and
+environmental regulations.
+(4) Use of certified recycling, resale, or information
+technology asset disposition (ITAD) vendors, where
+applicable.
+(d) Disposal or recycling activities may occur incrementally or
+as part of a full-scale decommissioning.
+(e) Except for routine maintenance and like-for-like
+replacements, the owner or operator of a data center shall notify
+the county planning authority of significant disposal, recycling, or
+material removal activities so that the county planning authority
+is able to determine whether additional building permits, zoning
+approvals, or demolition permits are required.
+Sec. 9. (a) Except as provided in subsection (b), if a county
+planning authority determines that a data center has remained
+inactive for a continuous period of at least fifteen (15) months, the
+data center is presumed abandoned. A county planning authority
+may make a determination under this subsection based on utility
+records, site inspections, sworn statements, or other objective
+evidence.
+(b) A data center is not presumed abandoned under subsection
+(a) if the county planning authority has, after a public hearing,
+authorized the continuous period of inactivity.
+(c) A data center that is presumed abandoned under this section
+must be decommissioned in accordance with this chapter. If
+decommissioned, the data center site must be restored to
+predevelopment conditions, unless otherwise approved by the
+county planning authority.
+Sec. 10. (a) The owner or operator of a data center shall notify
+
+IN 20—LS 6063/DI 144
+
+the county planning authority by certified mail, return receipt
+requested, of the proposed date of discontinued operations and the
+anticipated timeline for decommissioning and removal.
+(b) Notice under subsection (a) must be provided at least ninety
+(90) days before the proposed date of discontinued operations,
+unless otherwise approved by the county planning authority.
+(c) Decommissioning and removal must be completed in
+compliance with the approved decommissioning plan.
+(d) The county planning authority may approve reasonable
+amendments or modifications to an approved decommissioning
+plan, if the amendments do not materially reduce the scope or
+effectiveness of decommissioning.
+(e) A data center that is presumed abandoned under section 9 of
+this chapter must be fully decommissioned and removed within one
+(1) year of the date abandonment is established by the county
+planning authority.
+Sec. 11. (a) Decommissioning must include at least the following:
+(1) Physical removal from the site of all above and below
+grade installations, structures, equipment, security barriers,
+fencing, and electrical or communications transmission lines.
+(2) Recycling, reuse, or lawful disposal of all solid waste,
+hazardous waste, and regulated materials in compliance with
+all applicable local, state, and federal laws and regulations.
+(3) Site stabilization and revegetation sufficient to minimize
+erosion and restore the site to predevelopment conditions.
+(b) The county planning authority may authorize the owner or
+operator to leave approved landscaping elements or designated
+below grade foundations in place where removal would increase
+erosion risk or cause unnecessary environmental disturbance.
+
+IN 20—LS 6063/DI 144

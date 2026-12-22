@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 1919",
+    "legislative_session": "119",
+    "title": "Anti-CBDC Surveillance State Act"
+  },
+  "id": "HR 1919",
+  "log": {
+    "action": {
+      "description": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-18T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1919.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/1919"
+        }
+      ]
+    },
+    "bill_id": "HR 1919"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/HR1919/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/HR1919/action_logs.jsonl#20261218T050000Z_received_in_the_senate_and_read_twice_and_referred_to_the_committee_on_banking_housing_and_urban_aff"
+  },
+  "timestamp": "20261218T050000Z",
+  "posted_text": "🪙 US HR 1919 — Congress Could Block the Fed From Creating a Digital Dollar\n\nThis bill would prevent the Federal Reserve from offering financial products or services directly to individuals or maintaining accounts on their behalf. It also prohibits the Fed from issuing a central bank digital currency, or any similar digital asset, and restricts the Board of Governors from testing or developing such a currency. ...\n...",
+  "posted_link": "https://www.congress.gov/bill/119th-congress/house-bill/1919",
+  "posted_url": "https://x.com/i/web/status/2135375631848509864"
+}
