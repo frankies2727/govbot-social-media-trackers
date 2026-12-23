@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1473",
+    "legislative_session": "90R",
+    "subject": [
+      "DROPOUTS & AT-RISK STUDENTS (S0088)",
+      "Education--Higher--Admission & Attendance (I0257)",
+      "Education--Higher--General (I0231)",
+      "HIGHER EDUCATION COORDINATING BOARD, TEXAS (V4280)"
+    ],
+    "title": "Relating to a survey of students who withdraw from or fail to register for courses at a public institution of higher education before completing a certificate program, degree program, or other credential program."
+  },
+  "id": "HB 1473",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-11",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1473.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1473"
+        }
+      ]
+    },
+    "bill_id": "HB 1473"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1473/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1473/action_logs.jsonl#20261211T000000Z_filed"
+  },
+  "timestamp": "20261211T000000Z"
+}

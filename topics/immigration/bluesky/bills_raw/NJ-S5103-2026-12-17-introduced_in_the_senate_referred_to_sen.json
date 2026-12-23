@@ -1,0 +1,39 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "S5103",
+    "legislative_session": "222",
+    "subject": [
+      "HIGHER ED"
+    ],
+    "title": "Prohibits use of State funds by institutions of higher education for legal representation of undocumented immigrants."
+  },
+  "id": "S5103",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Introduced in the Senate, Referred to Senate Higher Education Committee",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-17T05:00:00+00:00",
+      "session_id": "222",
+      "sources": [
+        {
+          "url": "https://www.njleg.state.nj.us/bill-search/2026/S5103"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/leg-databases/"
+        }
+      ]
+    },
+    "bill_id": "S5103"
+  },
+  "sources": {
+    "bill": "nj-222/country:us/state:nj/sessions/222/bills/S5103/metadata.json",
+    "log": "nj-222/country:us/state:nj/sessions/222/bills/S5103/action_logs.jsonl#20261217T050000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261217T050000Z"
+}

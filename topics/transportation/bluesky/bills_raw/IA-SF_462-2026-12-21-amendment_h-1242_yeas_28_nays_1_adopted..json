@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SF 462",
+    "legislative_session": "2025-2026",
+    "subject": [
+      "courts",
+      "criminal history",
+      "district courts",
+      "federal government",
+      "firearms",
+      "public safety department",
+      "weapons"
+    ],
+    "title": "A bill for an act relating to weapons, including mandatory minimum sentences relating to the control, possession, receipt, or transportation of a firearm or offensive weapon by a felon, and the sharing of identifying information of persons prohibited from acquiring a pistol or revolver by court order, and providing penalties."
+  },
+  "id": "SF 462",
+  "log": {
+    "action": {
+      "description": "Amendment H-1242, yeas 28, nays 1 adopted. H.J. 12/21.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-21",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=SF 462&ga=91"
+        }
+      ]
+    },
+    "bill_id": "SF 462"
+  },
+  "sources": {
+    "bill": "ia-2025-2026/country:us/state:ia/sessions/2025-2026/bills/SF462/metadata.json",
+    "log": "ia-2025-2026/country:us/state:ia/sessions/2025-2026/bills/SF462/action_logs.jsonl#20261221T000000Z_amendment_h1242_yeas_28_nays_1_adopted_hj_1221"
+  },
+  "timestamp": "20261221T000000Z"
+}

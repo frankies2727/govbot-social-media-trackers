@@ -1,0 +1,57 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires the department of agriculture to provide staff and administrative support to the Indiana FFA Association and to work collaboratively with and act as a liaison with certain entities to promote, support, and develop school based agricultural education in Indiana.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 50",
+    "legislative_session": "2027",
+    "subject": [
+      "AGENCIES; Department of Agriculture (ISDA)",
+      "AGRICULTURE; Generally",
+      "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Charitable Organizations and Nonprofits",
+      "BUSINESS ORGANIZATIONS AND ASSOCIATIONS; Generally",
+      "SCHOOLS; Vocational Education (Including Apprenticeships and Workforce Training)"
+    ],
+    "title": "Administrative support for the FFA."
+  },
+  "id": "SB 50",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Agriculture",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Agriculture",
+          "organization_id": "~{\"name\": \"Agriculture\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/50"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0050"
+        }
+      ]
+    },
+    "bill_id": "SB 50"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB50/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB50/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_agriculture"
+  },
+  "timestamp": "20270119T000000Z"
+}

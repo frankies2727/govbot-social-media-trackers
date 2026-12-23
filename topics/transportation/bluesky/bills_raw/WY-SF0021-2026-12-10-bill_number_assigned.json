@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SF0021",
+    "legislative_session": "2027",
+    "title": "State parks-bicycle recreational trail fees."
+  },
+  "id": "SF0021",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1"
+      ],
+      "description": "Bill Number Assigned",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"executive\"}",
+      "occurred_at": "2026-12-10T19:05:43+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://wyoleg.gov/Legislation/2027/SF0021"
+        }
+      ]
+    },
+    "bill_id": "SF0021"
+  },
+  "sources": {
+    "bill": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0021/metadata.json",
+    "log": "wy-2027/country:us/state:wy/sessions/2027/bills/SF0021/action_logs.jsonl#20261210T190543Z_bill_number_assigned"
+  },
+  "timestamp": "20261210T190543Z"
+}

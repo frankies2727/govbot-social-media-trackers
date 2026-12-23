@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC1083",
+    "legislative_session": "2027",
+    "subject": [
+      "Courts",
+      "Crimes",
+      "Federal Government",
+      "Motor Vehicles"
+    ],
+    "title": "Prohibit transporting illegal aliens"
+  },
+  "id": "LC1083",
+  "log": {
+    "action": {
+      "description": "(LC) Draft in Legal Review",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-23T02:03:50+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC1083"
+        }
+      ]
+    },
+    "bill_id": "LC1083"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC1083/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC1083/action_logs.jsonl#20261223T020350Z_lc_draft_in_legal_review"
+  },
+  "timestamp": "20261223T020350Z"
+}
