@@ -1,0 +1,67 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Suits Against the Government ;  Increases statutory limits on liability for tort claims against state & its agencies & subdivisions; authorizes subdivision of state to settle claim in excess of statutory limit without legislative action regardless of insurance coverage limits; prohibits insurance policy from conditioning benefits on enactment of claim bill; specifies that limitations in effect on date claim accrues apply to that claim; revises period within which certain claims must be presented; revises exceptions relating to instituting tort claims against state or agencies or subdivisions; revises period after which failure of certain entities to make final disposition of claim shall be deemed final denial of claim for certain purposes; revises statute of limitations for tort claims against state or agencies or subdivisions & exceptions thereto.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 33",
+    "legislative_session": "2027",
+    "subject": [
+      "agriculture, horticulture, and animal industry",
+      "civil practice and procedure",
+      "civil rights",
+      "county organization and intergovernmental relations",
+      "criminal procedure and corrections",
+      "insurance",
+      "k-20 education code",
+      "limitations",
+      "military affairs and related matters",
+      "motor vehicles",
+      "natural resources; conservation, reclamation, and use",
+      "planning and development",
+      "public business",
+      "public health",
+      "public lands and property",
+      "public officers, employees, and records",
+      "public transportation",
+      "railroads and other regulated utilities",
+      "real and personal property",
+      "regulation of professions and occupations",
+      "regulation of trade, commerce, investments, and solicitations",
+      "social welfare",
+      "taxation and finance",
+      "torts"
+    ],
+    "title": "Suits Against the Government"
+  },
+  "id": "HB 33",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-04",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2027/33/ByCategory"
+        }
+      ]
+    },
+    "bill_id": "HB 33"
+  },
+  "sources": {
+    "bill": "fl-2027/country:us/state:fl/sessions/2027/bills/HB33/metadata.json",
+    "log": "fl-2027/country:us/state:fl/sessions/2027/bills/HB33/action_logs.jsonl#20261204T000000Z_filed"
+  },
+  "timestamp": "20261204T000000Z",
+  "posted_text": "🌲 FL HB 33 — Suits against the government\n\nDec. 4, 2026: Filed.\n\n🔗 Read the full bill: https://flsenate.gov/Session/Bill/2027/33\n\n#EnvironmentClimate #Florida #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://flsenate.gov/Session/Bill/2027/33",
+  "posted_url": "https://www.instagram.com/p/DhTS5YUGNJF/"
+}

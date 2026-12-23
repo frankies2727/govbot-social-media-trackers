@@ -41,6 +41,10 @@
     "DE|SB 300|2026-06-25|Amendment HA 7 to SS 1 - Stricken in Hou",
     "DE|SB 300|2026-06-25|Amendment HA 8 to SS 1 - Stricken in Hou",
     "DE|SB 300|2026-06-25|Amendment HA 9 to SS 1 - Stricken in Hou",
+    "IA|SF 462|2026-12-21",
+    "IA|SF 462|2026-12-21|Amendment H-1242, yeas 28, nays 1 adopte",
+    "IA|SF 462|2026-12-21|Amendment H-1242, yeas 3, nays 1 adopted",
+    "IA|SF 462|2026-12-21|Passed House, yeas 7, nays 0. H.J. 12/21",
     "IL|SB3410|2026-07-02",
     "IL|SB3410|2026-07-02|Pursuant to Senate Rule 3-9(b) / Referre",
     "MA|S3017|2026-08-06",
@@ -88,7 +92,8 @@
     "OH": "2026-10-07T22:29:38.742318+00:00",
     "PA": "2026-10-28T22:19:21.811902+00:00",
     "MI": "2026-11-11T23:52:19.638427+00:00",
-    "NV": "2026-12-09T18:22:15.942286+00:00"
+    "NV": "2026-12-09T18:22:15.942286+00:00",
+    "IA": "2026-12-23T18:07:59.515817+00:00"
   },
-  "last_run": "2026-12-09T18:27:07.120426+00:00"
+  "last_run": "2026-12-23T18:14:40.491191+00:00"
 }

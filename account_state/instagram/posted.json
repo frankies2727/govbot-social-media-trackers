@@ -114,6 +114,11 @@
     "CA|SB887|2026-09-21|Approved by the Governor.",
     "CA|SB998|2026-09-27",
     "CA|SB998|2026-09-27|Approved by the Governor.",
+    "DC|CER26-0279|2026-12-15",
+    "DC|CER26-0279|2026-12-15|",
+    "DC|CER26-0279|2026-12-15|Approved with Resolution Number ACR26-02",
+    "DC|CER26-0279|2026-12-15|Final Reading, CC",
+    "DC|CER26-0279|2026-12-15|Retained by the Council",
     "DC|CER26-0287|2026-12-15",
     "DC|CER26-0287|2026-12-15|Retained by the Council",
     "DE|HB 344|2026-06-30|Reported Out of Committee (Finance) in S",
@@ -162,7 +167,11 @@
     "DE|SJR 19|2026-06-30|",
     "DE|SJR 19|2026-06-30|Laid On Table in House",
     "DE|SJR 19|2026-06-30|Lifted From Table in House",
+    "FL|HB 33|2026-12-04",
+    "FL|HB 33|2026-12-04|Filed",
     "FL|SB 2D|2026-04-29|Died in Information Technology Budget & ",
+    "FL|SB 46|2026-12-07",
+    "FL|SB 46|2026-12-07|Filed",
     "FL|SB 4F|2026-06-24|Approved by Governor",
     "GA|HB 1020|2026-07-01|Effective Date",
     "GA|HB 1272|2026-07-01",
@@ -177,6 +186,10 @@
     "GA|SB 552|2026-07-01|Effective Date",
     "IA|HF 2788|2026-04-29|Amendment H-8432 filed. H.J. 04/29.",
     "IA|HF 2788|2026-04-29|Amendment H-8433 filed. H.J. 04/29.",
+    "IA|SF 462|2026-12-21",
+    "IA|SF 462|2026-12-21|Amendment H-1242, yeas 28, nays 1 adopte",
+    "IA|SF 462|2026-12-21|Amendment H-1242, yeas 3, nays 1 adopted",
+    "IA|SF 462|2026-12-21|Passed House, yeas 7, nays 0. H.J. 12/21",
     "IL|HB3852|2026-08-17",
     "IL|HB3852|2026-08-17|Added Co-Sponsor Rep. Scott Doody",
     "IL|HJRCA27|2026-07-01",
@@ -687,7 +700,6 @@
     "|HR 9368|2026-06-24|Ordered to be Reported (Amended) by the "
   ],
   "runs": {
-    "34158181974-1": 4,
     "34395179196-1": 4,
     "34893321340-1": 4,
     "35141993627-1": 4,
@@ -716,7 +728,8 @@
     "48364928667-1": 4,
     "49351059073-1": 4,
     "49862560673-1": 4,
-    "50860825992-1": 4
+    "50860825992-1": 4,
+    "51397552613-1": 4
   },
-  "last_run": "2026-12-21T18:49:13.250476+00:00"
+  "last_run": "2026-12-23T18:41:34.997017+00:00"
 }

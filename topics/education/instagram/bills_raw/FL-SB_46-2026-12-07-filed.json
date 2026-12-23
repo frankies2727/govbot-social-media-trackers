@@ -1,0 +1,46 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Use of Substances Affecting Cognitive Function;  Requiring medical examiners to take specified actions when performing an autopsy on a decedent who is a violent offender; requiring that autopsy reports for such individuals include certain findings and information; requiring that certain patient records be released to law enforcement agencies without patient authorization under certain circumstances; requiring school safety specialists to provide school district staff with certain training on the adverse effects of specified drugs and substances; requiring safe-school officers to complete certain training on the adverse effects of specified drugs and substances, etc.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 46",
+    "legislative_session": "2027",
+    "subject": [
+      "k-20 education code",
+      "public health",
+      "regulation of professions and occupations"
+    ],
+    "title": "Use of Substances Affecting Cognitive Function"
+  },
+  "id": "SB 46",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-07",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://flsenate.gov/Session/Bill/2027/46/ByCategory"
+        }
+      ]
+    },
+    "bill_id": "SB 46"
+  },
+  "sources": {
+    "bill": "fl-2027/country:us/state:fl/sessions/2027/bills/SB46/metadata.json",
+    "log": "fl-2027/country:us/state:fl/sessions/2027/bills/SB46/action_logs.jsonl#20261207T000000Z_filed"
+  },
+  "timestamp": "20261207T000000Z",
+  "posted_text": "🏫 FL SB 46 — Florida Schools Now Required to Train Staff on Drug Effects\n\nFlorida schools will now require all staff, including teachers and school safety specialists, to receive specific training on the effects of ‘substances affecting cognitive function’ – drugs and other substances that can cause irrational behavior or violence.\n\nThis training, developed by the Office of Safe Schools, will cover identifying students under the influence, de-escalation techniques, and emergency procedures.\n\nImportantly, school safety specialists – who can be school administrators or sheriff’s office officers – will be responsible for overseeing school safety and security, conducting annual risk assessments, and reporting any noncompliance with school safety laws.\n\nThis new requirement focuses on addressing potential threats related to drug use and ensuring staff are prepared to respond effectively to student safety concerns.\n\nDec. 7, 2026: Filed.\n\n🔗 Read the full bill: https://flsenate.gov/Session/Bill/2027/46\n\n#Education #Florida #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://flsenate.gov/Session/Bill/2027/46",
+  "posted_url": "https://www.instagram.com/p/DhTQsVNmL_j/"
+}

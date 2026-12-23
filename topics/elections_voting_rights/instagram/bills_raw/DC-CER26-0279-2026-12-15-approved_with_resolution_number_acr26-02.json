@@ -1,0 +1,38 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "CER26-0279",
+    "legislative_session": "26",
+    "title": "Board of Elections and Office of Campaign Finance Recognition Resolution of 2026"
+  },
+  "id": "CER26-0279",
+  "log": {
+    "action": {
+      "classifications": [
+        "became-law"
+      ],
+      "description": "Approved with Resolution Number ACR26-0274",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-15T05:00:00+00:00",
+      "session_id": "26",
+      "sources": [
+        {
+          "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26"
+        },
+        {
+          "url": "https://lims.dccouncil.gov/Legislation/CER26-0279"
+        }
+      ]
+    },
+    "bill_id": "CER26-0279"
+  },
+  "sources": {
+    "bill": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0279/metadata.json",
+    "log": "dc-26/country:us/state:dc/sessions/26/bills/CER26-0279/action_logs.jsonl#20261215T050000Z.classification.became-law.legislature"
+  },
+  "timestamp": "20261215T050000Z",
+  "posted_text": "💰 DC CER26-0279 — D.C. Council Honors Election Officials and Campaign Finance Teams\n\nThe District of Columbia Council is formally recognizing the work of the Board of Elections and the Office of Campaign Finance.\n\nThe resolution highlights key achievements, including administering over 393,000 ballots in recent elections, expanding voting access through options like early and mail-in voting, and overseeing campaign finance regulations for candidates and committees.\n\nIt also acknowledges the Board’s efforts to ensure voter registration accuracy, combat voter intimidation, and implement ranked-choice voting.\n\nFinally, the Council expresses gratitude to the dedicated staff who work year-round to administer elections and support fair campaign practices within the District.\n\nDec. 15, 2026: Approved with Resolution Number ACR26-0274.\n\n🔗 Read the full bill: https://lims.dccouncil.gov/\n\n#ElectionsVotingRights #WashingtonDC #Legislation #StateLegislature #CivicTech",
+  "posted_link": "https://lims.dccouncil.gov/",
+  "posted_url": "https://www.instagram.com/p/DhTRbaKmO6h/"
+}
