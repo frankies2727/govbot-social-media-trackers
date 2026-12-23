@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "By Representative Cruz of Salem and Senator Lovely, a joint petition (accompanied by bill, House, No. 5584) of Manny Cruz (with the approval of the mayor and city council) that the city of Salem be authorized to use ranked choice voting for local elections in said city.  Election Laws.  [Local Approval Received.]",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "H5584",
+    "legislative_session": "194th",
+    "title": "An Act authorizing ranked choice voting for local elections in the city of Salem"
+  },
+  "id": "H5584",
+  "log": {
+    "action": {
+      "description": "Accompanied a study order, see  H5724 (under House Rule 27)",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-11-23",
+      "session_id": "194th",
+      "sources": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5584"
+        }
+      ]
+    },
+    "bill_id": "H5584"
+  },
+  "sources": {
+    "bill": "ma-194th/country:us/state:ma/sessions/194th/bills/H5584/metadata.json",
+    "log": "ma-194th/country:us/state:ma/sessions/194th/bills/H5584/action_logs.jsonl#20261123T000000Z_accompanied_a_study_order_see_h5724_under_house_rule_27"
+  },
+  "timestamp": "20261123T000000Z"
+}

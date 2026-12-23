@@ -1,0 +1,49 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Proposing to amend Section 2 of Article II, Sections 1, 3, 4, 5, 8, and 9 of Article XI, and Sections 1 and 2 of Article XIX and to repeal Section 6 of Article XI of the Constitution of the State of Ohio to increase the membership of the General Assembly and to modify the standards for General Assembly and congressional redistricting.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SJR 11",
+    "legislative_session": "136",
+    "subject": [
+      "Constitutional Amendment",
+      "Elections",
+      "General Assembly",
+      "Redistricting",
+      "State Government",
+      "State and Local Government"
+    ],
+    "title": "CA: Increase GA membership; revise redistricting standards"
+  },
+  "id": "SJR 11",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Offered",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-22T05:00:00+00:00",
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/sjr11"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sjr11/"
+        }
+      ]
+    },
+    "bill_id": "SJR 11"
+  },
+  "sources": {
+    "bill": "oh-136/country:us/state:oh/sessions/136/bills/SJR11/metadata.json",
+    "log": "oh-136/country:us/state:oh/sessions/136/bills/SJR11/action_logs.jsonl#20261222T050000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261222T050000Z"
+}

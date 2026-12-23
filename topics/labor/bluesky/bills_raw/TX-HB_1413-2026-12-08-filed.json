@@ -1,0 +1,42 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1413",
+    "legislative_session": "90R",
+    "subject": [
+      "City Government--General (I0060)",
+      "County Government--General (I0096)",
+      "Labor--Wages (I0485)",
+      "MINIMUM WAGE (S0029)",
+      "Political Subdivisions (I0588)"
+    ],
+    "title": "Relating to authorization for a county or municipality to establish a local minimum wage."
+  },
+  "id": "HB 1413",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-08",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1413.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1413"
+        }
+      ]
+    },
+    "bill_id": "HB 1413"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1413/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1413/action_logs.jsonl#20261208T000000Z_filed"
+  },
+  "timestamp": "20261208T000000Z"
+}
