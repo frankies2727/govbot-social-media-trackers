@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires the board of elections to check all registered voter's citizenship and lawful permanent resident status; requires all voters to show government issued identification to vote."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A2688",
+    "legislative_session": "2025-2026",
+    "title": "Requires the board of elections to check all registered voter's citizenship and lawful permanent resident status and requires all voters to show government issued identification to vote"
+  },
+  "id": "A2688",
+  "log": {
+    "action": {
+      "description": "ENACTING CLAUSE STRICKEN",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-14",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A2688?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/A2688"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=A02688&term=2025"
+        }
+      ]
+    },
+    "bill_id": "A2688"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A2688/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A2688/action_logs.jsonl#20261214T000000Z_enacting_clause_stricken"
+  },
+  "timestamp": "20261214T000000Z",
+  "posted_text": "🆔 Immigration\nNY A2688 — New York Could Require ID to Vote – Here’s What It Means For You\n\nNew York is considering a big change to how people vote. The state wants all boards of elections to check if registered voters are actually citizens and permanent residents using DMV records. It also wants every voter to show a government-issued ID at the polls – think driver’s license or passport. ...\n...",
+  "posted_link": "https://www.nysenate.gov/legislation/bills/2025/A2688",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhRXF3ulFe6"
+}
