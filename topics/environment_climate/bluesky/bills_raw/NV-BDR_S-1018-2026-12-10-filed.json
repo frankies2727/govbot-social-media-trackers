@@ -1,0 +1,32 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "BDR S-1018",
+    "legislative_session": "84",
+    "title": "Revises the Windsor Park Environmental Justice Act."
+  },
+  "id": "BDR S-1018",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-10",
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+        }
+      ]
+    },
+    "bill_id": "BDR S-1018"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/BDRS-1018/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/BDRS-1018/action_logs.jsonl#20261210T000000Z_filed"
+  },
+  "timestamp": "20261210T000000Z"
+}

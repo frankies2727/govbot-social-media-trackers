@@ -1,0 +1,62 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Authorizes a town, city, or county to establish or designate an agency to act for the town, city, or county as a local air pollution control agency (agency). Requires the commissioner of the department of environmental management (department) to enter into a contract with the agency of a town, city, or county if the agency is willing to enter into the contract. Provides that a contract between the department and the agency of a town, city, or county must: (1) require the department to advise, consult, cooperate with, and provide technical assistance to the agency; (2) authorize the agency to undertake air pollution control activities on behalf of the department or initiate enforcement of ordinances of the town, city, or county; and (3) provide for the payment of fair monetary compensation for the air pollution control activities performed by the agency. Provides that: (1) the compensation paid to an agency under a contract must be at least sufficient to cover the agency's staffing and operating costs; and (2) the rate of compensation must be adjusted each year according to changes in the Consumer Price Index.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB 27",
+    "legislative_session": "2027",
+    "subject": [
+      "AGENCIES; Department of Environmental Management (IDEM)",
+      "AGENCIES; Generally",
+      "CITIES AND TOWNS; Generally",
+      "COUNTY GOVERNMENT",
+      "ENVIRONMENT; Air Pollution",
+      "ENVIRONMENT; Generally",
+      "LOCAL GOVERNMENT; Contracts, Procurements, and Purchases",
+      "LOCAL GOVERNMENT; Generally",
+      "STATE GOVERNMENT; Contracts, Procurements, and Purchases",
+      "STATE GOVERNMENT; Federal Funding"
+    ],
+    "title": "Air quality."
+  },
+  "id": "SB 27",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Environmental Affairs",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2027-01-19",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Environmental Affairs",
+          "organization_id": "~{\"name\": \"Environmental Affairs\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/senate/27"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/sb0027"
+        }
+      ]
+    },
+    "bill_id": "SB 27"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/SB27/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/SB27/action_logs.jsonl#20270119T000000Z_first_reading_referred_to_committee_on_environmental_affairs"
+  },
+  "timestamp": "20270119T000000Z"
+}

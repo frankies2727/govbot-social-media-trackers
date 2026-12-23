@@ -1,0 +1,157 @@
+Air quality. Authorizes a town, city, or county to establish
+or designate an agency to act for the town, city, or county as a local air
+pollution control agency (agency). Requires the commissioner of the
+department of environmental management (department) to enter into
+a contract with the agency of a town, city, or county if the agency is
+willing to enter into the contract. Provides that a contract between the
+department and the agency of a town, city, or county must: (1) require
+the department to advise, consult, cooperate with, and provide
+technical assistance to the agency; (2) authorize the agency to
+undertake air pollution control activities on behalf of the department or
+initiate enforcement of ordinances of the town, city, or county; and (3)
+provide for the payment of fair monetary compensation for the air
+pollution control activities performed by the agency. Provides that: (1)
+the compensation paid to an agency under a contract must be at least
+sufficient to cover the agency's staffing and operating costs; and (2) the
+rate of compensation must be adjusted each year according to changes
+in the Consumer Price Index.
+Effective: July 1, 2027.
+
+Randolph Lonnie M
+January 19, 2027, read first time and referred to Committee on Environmental Affairs.
+
+IN 27—LS 6098/DI 150
+
+Introduced
+First Regular Session of the 125th General Assembly (2027)
+PRINTING CODE. Amendments: Whenever an existing statute (or a section of the Indiana
+Constitution) is being amended, the text of the existing provision will appear in this style type,
+additions will appear in this style type, and deletions will appear in this style type.
+Additions: Whenever a new statutory provision is being enacted (or a new constitutional
+provision adopted), the text of the new provision will appear in this style type. Also, the
+word NEW will appear in that style type in the introductory clause of each SECTION that adds
+a new provision to the Indiana Code or the Indiana Constitution.
+Conflict reconciliation: Text in a statute in this style type or this style type reconciles conflicts
+between statutes enacted by the 2026 Regular Session of the General Assembly.
+
+A BILL FOR AN ACT to amend the Indiana Code concerning
+environmental law.
+
+Be it enacted by the General Assembly of the State of Indiana:
+
+SECTION 1. IC 13-11-2-47.8 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+[EFFECTIVE JULY 1, 2027]: Sec. 47.8. "CPI-U", for purposes of
+IC 13-17-3-9.5, means the Consumer Price Index for All Urban
+Consumers, all items, as published monthly by the United States
+Bureau of Labor Statistics.
+SECTION 2. IC 13-17-3-9.5 IS ADDED TO THE INDIANA CODE
+AS A NEW SECTION TO READ AS FOLLOWS [EFFECTIVE JULY
+1, 2027]: Sec. 9.5. (a) The commissioner shall enter into a contract
+described in subsection (b) with a local air pollution control agency
+that is:
+(1) established or designated by a town, city, or county under
+IC 13-17-12-1(b); and
+(2) willing to enter into the contract.
+(b) A contract entered into under this section must do the
+following:
+(1) Require the department to:
+
+IN 27—LS 6098/DI 150
+
+(A) advise, consult, and cooperate with; and
+(B) provide technical assistance to;
+the local air pollution control agency.
+(2) Either authorize the local air pollution control agency:
+(A) to undertake air pollution control activities, including:
+(i) monitoring regional ambient air quality; and
+(ii) within the local air pollution control agency's
+jurisdiction, issuing operating permits and operating
+permit revisions, performing compliance inspections,
+responding to complaints and emergencies, and initiating
+enforcement actions;
+on behalf of the department; or
+(B) to:
+(i) issue operating permits and operating permit
+revisions;
+(ii) perform compliance inspections;
+(iii) respond to complaints and emergencies; and
+(iv) initiate enforcement actions;
+as authorized by ordinances of the town, city, or county, as
+applicable, that are consistent with or more restrictive
+than the air pollution control laws.
+(3) Provide that the local air pollution control agency must be
+paid fair monetary compensation for the activities described
+in subdivision (2) from funds available to the department for
+administration of the air pollution control laws, including the
+following:
+(A) United States Environmental Protection Agency
+federal grant funding for the purpose of air pollution
+control program support activities funded under Section
+of the federal Clean Air Act (42 U.S.C. 7405), as
+further described in federal assistance listing number
+66.001 (formerly Section 66.001 of the Catalog of Federal
+Domestic Assistance).
+(B) United States Environmental Protection Agency
+federal grant funding for the purpose of PM2.5 air
+monitoring activities funded under Section 103 of the
+federal Clean Air Act (42 U.S.C. 7403), as further
+described in federal assistance listing number 66.034
+(formerly Section 66.034 of the Catalog of Federal
+Domestic Assistance).
+(C) Revenue from annual operating fees established under
+IAC 2.
+
+IN 27—LS 6098/DI 150
+
+(D) The environmental management special fund
+established under IC 13-14-12.
+(E) Any other source of funds approved by the governor
+and the budget agency.
+(c) The monetary compensation provided to a local air pollution
+control agency under a contract entered into under this section:
+(1) must be at least sufficient to cover the staffing and
+operating costs incurred by the local air pollution control
+agency in performing activities described in subsection (b)(2);
+and
+(2) shall be adjusted each year according to the CPI-U.
+(d) An adjustment under subsection (c)(2):
+(1) must take place each year not later than thirty (30) days
+after the release of the CPI-U for January of that year; and
+(2) must adjust the rate of compensation to the local air
+pollution control agency in proportion to the difference
+between the CPI-U released for January of that year and the
+CPI-U released for January of the previous year.
+SECTION 3. IC 13-17-12-1 IS AMENDED TO READ AS
+FOLLOWS [EFFECTIVE JULY 1, 2027]: Sec. 1. (a) Air pollution
+control laws do not prevent towns, cities, or counties from:
+(1) enforcing local air pollution ordinances consistent with air
+pollution control laws; or
+(2) adopting or enforcing more restrictive ordinances to further
+the expressed purposes of air pollution control laws.
+(b) To enforce local air pollution ordinances under subsection
+(a), a town, city, or county must establish or designate an agency
+to act for the town, city, or county as a local air pollution control
+agency.
+(c) A local air pollution control agency established or designated
+by a town, city, or county under subsection (b) may:
+(1) enforce the air pollution ordinances of the town, city, or
+county;
+(2) undertake air pollution control efforts on behalf of the
+department under a contract entered into under
+IC 13-17-3-9.5; and
+(3) under section 3 of this chapter, administer the air pollution
+control program of the town, city, or county in cooperation
+with one (1) or more other towns, cities, or counties located
+within the same air quality basin.
+SECTION 4. IC 13-17-12-4.5 IS ADDED TO THE INDIANA
+CODE AS A NEW SECTION TO READ AS FOLLOWS
+
+IN 27—LS 6098/DI 150
+
+[EFFECTIVE JULY 1, 2027]: Sec. 4.5. A local air pollution control
+agency of a town, city, or county that has entered into a contract
+with the commissioner under IC 13-17-3-9.5 shall submit annual
+reports as requested by the department.
+
+IN 27—LS 6098/DI 150

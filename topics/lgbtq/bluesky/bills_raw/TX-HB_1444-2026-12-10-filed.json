@@ -1,0 +1,46 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1444",
+    "legislative_session": "90R",
+    "subject": [
+      "ATTORNEY GENERAL (V2811)",
+      "Disabilities, Persons with (I0380)",
+      "EDUCATION, COMMISSIONER OF (V9954)",
+      "Education--Primary & Secondary--Finance (I0250)",
+      "Family--Parent & Child (I0355)",
+      "GENDER IDENTITY & EXPRESSION (S0767)",
+      "Human Relations (I0410)",
+      "Minors--Health & Safety (I0533)",
+      "State Agencies, Boards & Commissions (I0749)"
+    ],
+    "title": "Relating to the prohibited provision of social transitioning assistance to minors by school districts, governmental entities, and health care facilities and employees of those districts, entities, and facilities; authorizing declaratory and injunctive relief."
+  },
+  "id": "HB 1444",
+  "log": {
+    "action": {
+      "classifications": [
+        "filing"
+      ],
+      "description": "Filed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-10",
+      "session_id": "90R",
+      "sources": [
+        {
+          "url": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1444.xml"
+        },
+        {
+          "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1444"
+        }
+      ]
+    },
+    "bill_id": "HB 1444"
+  },
+  "sources": {
+    "bill": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1444/metadata.json",
+    "log": "tx-90r/country:us/state:tx/sessions/90R/bills/HB1444/action_logs.jsonl#20261210T000000Z_filed"
+  },
+  "timestamp": "20261210T000000Z"
+}
