@@ -1,0 +1,40 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB99",
+    "legislative_session": "84",
+    "title": "Enacts provisions relating to artificial intelligence systems. (BDR 52-376)"
+  },
+  "id": "SB99",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction",
+        "referral-committee"
+      ],
+      "description": "Prefiled. Referred to Committee on Commerce and Labor. To printer.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-14T08:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Commerce and Labor",
+          "organization_id": "~{\"name\": \"Commerce and Labor\"}"
+        }
+      ],
+      "session_id": "84",
+      "sources": [
+        {
+          "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13302/Overview"
+        }
+      ]
+    },
+    "bill_id": "SB99"
+  },
+  "sources": {
+    "bill": "nv-84/country:us/state:nv/sessions/84/bills/SB99/metadata.json",
+    "log": "nv-84/country:us/state:nv/sessions/84/bills/SB99/action_logs.jsonl#20261214T080000Z.classification.introduction.upper"
+  },
+  "timestamp": "20261214T080000Z"
+}

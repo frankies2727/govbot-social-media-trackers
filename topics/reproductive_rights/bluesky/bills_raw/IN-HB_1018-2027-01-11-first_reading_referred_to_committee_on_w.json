@@ -1,0 +1,50 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Establishes the stillbirth adjusted gross income tax credit. Provides that an eligible individual who gives birth resulting in a stillbirth is entitled to a refundable income tax credit for each stillbirth that occurs in a taxable year.",
+        "note": "Digest"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 1018",
+    "legislative_session": "2027",
+    "title": "Income tax credit for stillbirth."
+  },
+  "id": "HB 1018",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-1",
+        "referral-committee"
+      ],
+      "description": "First reading: referred to Committee on Ways and Means",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2027-01-11",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Ways and Means",
+          "organization_id": "~{\"name\": \"Ways and Means\"}"
+        }
+      ],
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://iga.in.gov/legislative/2027/bills/house/1018"
+        },
+        {
+          "note": "API details",
+          "url": "https://api.iga.in.gov/2027/bills/hb1018"
+        }
+      ]
+    },
+    "bill_id": "HB 1018"
+  },
+  "sources": {
+    "bill": "in-2027/country:us/state:in/sessions/2027/bills/HB1018/metadata.json",
+    "log": "in-2027/country:us/state:in/sessions/2027/bills/HB1018/action_logs.jsonl#20270111T000000Z_first_reading_referred_to_committee_on_ways_and_means"
+  },
+  "timestamp": "20270111T000000Z"
+}
