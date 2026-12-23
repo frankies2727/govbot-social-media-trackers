@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Report of the Department of Public Health (pursuant to 105 CMR 451.403) submitting the inspection report for Suffolk County Jail, the Plan of Correction (POC) from the facility and the POC acceptance letter from the Division of Environmental Health Regulations and Standards (EHRS)",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SD4389",
+    "legislative_session": "194th",
+    "title": "Suffolk-Boston-Jail-Complete Inspection Package 11-24-26"
+  },
+  "id": "SD4389",
+  "log": {
+    "action": {
+      "description": "Placed on file",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-03",
+      "session_id": "194th",
+      "sources": [
+        {
+          "url": "https://malegislature.gov/Bills/194/SD4389"
+        }
+      ]
+    },
+    "bill_id": "SD4389"
+  },
+  "sources": {
+    "bill": "ma-194th/country:us/state:ma/sessions/194th/bills/SD4389/metadata.json",
+    "log": "ma-194th/country:us/state:ma/sessions/194th/bills/SD4389/action_logs.jsonl#20261203T000000Z_placed_on_file"
+  },
+  "timestamp": "20261203T000000Z"
+}

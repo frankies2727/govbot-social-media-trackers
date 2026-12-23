@@ -1,0 +1,73 @@
+SB553-FN-ASINTRODUCED
+2026SESSION
+09/08
+553-FN
+SENATEBILL
+ANACT relativetopenaltiesforattemptingtoeludepursuitbylawenforcement.
+Dist 14; Sen. Gannon, Dist 23; Rep. Roy, Rock. 31; Rep. Gorski, Hills. 2; Rep. N.
+Murphy,Hills.12;Rep.Crawford,Carr.3
+COMMITTEE: Judiciary
+─────────────────────────────────────────────────────────────────
+ANALYSIS
+This bill increases the penalties for willfully attempting to elude pursuit by a law enforcement
+officer by increasing speed, extinguishing headlamps while still in motion, or abandoning a vehicle
+whilebeingpursued.
+---------------------------------------------------------------------------
+Explanation: Matteraddedtocurrentlawappearsinbolditalics.
+Matterremovedfromcurrentlawappears[inbracketsandstruckthrough.]
+Matterwhichiseither(a)allnewor(b)repealedandreenactedappearsinregulartype.
+
+SB553-FN-ASINTRODUCED
+09/08
+STATEOFNEWHAMPSHIRE
+IntheYearofOurLordTwoThousandTwenty-Six
+ANACT relativetopenaltiesforattemptingtoeludepursuitbylawenforcement.
+BeitEnactedbytheSenateandHouseofRepresentativesinGeneralCourtconvened:
+1 DisobeyinganOfficer;Penalty. AmendRSA265:4,IItoreadasfollows:
+II. Any person who violates any provision of paragraph I of this section may have his or her
+license or privilege to drive and any registrations issued in his or her name suspended. Any person
+who violates the provision of subparagraph I(c) by willfully attempting to elude pursuit by
+a law enforcement officer by increasing speed, extinguishing headlamps while still in
+motion, or abandoning a vehicle while being pursued shall have such license or privilege
+to drive and any registrations issued in his or her name suspended for a period of not less
+than 6 months. In addition, any person who violates the provisions of subparagraphs I(a), (b), (d),
+(e),or(f)ofthissectionshallbeguiltyofaclassAmisdemeanor.
+2 New Paragraph; Disobeying an Officer; Penalty. Amend RSA 265:4 by inserting after
+paragraphIIIthefollowingnewparagraph:
+IV. In addition to the penalties listed in paragraphs II and III, any person who violates the
+provision of subparagraph I(c) by willfully attempting to elude pursuit by a law enforcement officer
+by increasing speed, extinguishing headlamps while still in motion, or abandoning a vehicle while
+being pursued shall be sentenced to a term of at least 5 consecutive days in the house of corrections,
+whichmaynotbesuspendedordeferred.
+3 EffectiveDate. ThisactshalltakeeffectJanuary1,2027.
+
+LBA
+10/14/25
+SB553-FN-FISCALNOTE
+ASINTRODUCED
+ANACT relativetopenaltiesforattemptingtoeludepursuitbylawenforcement.
+FISCALIMPACT:
+Estimated State Impact
+FY2026 FY2027 FY2028 FY2029
+Revenue $0 $0 $0 $0
+RevenueFund None
+Expenditures* Indeterminable
+FundingSource GeneralFund
+Appropriations* $0 $0 $0 $0
+FundingSource None
+*Expenditure=Costofbill *Appropriation=Authorizedfundingtocovercostofbill
+Estimated Political Subdivision Impact
+FY2026 FY2027 FY2028 FY2029
+CountyRevenue $0 $0 $0 $0
+CountyExpenditures Indeterminable
+LocalRevenue $0 $0 $0 $0
+LocalExpenditures Indeterminable
+METHODOLOGY:
+This bill adds, deletes, or modifies a criminal penalty, or changes statute to which there is a
+penalty for violation. Therefore, this bill may have an impact on the judicial and correctional
+systems, which could affect prosecution, incarceration, probation, and parole costs, for the state,
+as well as county and local governments. A summary of such costs can be found at:
+https://gencourt.state.nh.us/lba/Budget/Fiscal_Notes/JudicialCorrectionalCosts.pdf
+AGENCIESCONTACTED:
+Judicial Branch, Judicial Council, Department of Justice, Department of Corrections, New
+HampshireAssociationofCounties,andNewHampshireMunicipalAssociation
