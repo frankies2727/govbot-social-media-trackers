@@ -1,0 +1,83 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "To create the Data Center Study Commission, and to declare an emergency.",
+        "note": "long title"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 646",
+    "legislative_session": "136",
+    "subject": [
+      "Commerce",
+      "Electric Utilities",
+      "Environment and Natural Resources",
+      "Local Government",
+      "Public Records",
+      "State and Local Government",
+      "Taxation",
+      "Technology",
+      "Utilities"
+    ],
+    "title": "Create the Data Center Study Commission"
+  },
+  "id": "HB 646",
+  "log": {
+    "action": {
+      "description": "Reported - Substitute",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-16T05:00:00+00:00",
+      "related_entities": [
+        {
+          "entity_type": "organization",
+          "name": "Senate Energy Committee",
+          "organization_id": "~{\"name\": \"Senate Energy Committee\"}"
+        }
+      ],
+      "session_id": "136",
+      "sources": [
+        {
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb646"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb646/"
+        }
+      ]
+    },
+    "bill_id": "HB 646"
+  },
+  "sources": {
+    "bill": "oh-136/country:us/state:oh/sessions/136/bills/HB646/metadata.json",
+    "log": "oh-136/country:us/state:oh/sessions/136/bills/HB646/action_logs.jsonl#20261216T050000Z_reported_substitute"
+  },
+  "timestamp": "20261216T050000Z",
+  "posted_text": "🏢 OH HB 646 — Ohio Could Charge Data Centers for Water & Wastewater\n\nOhio is creating a Data Center Study Commission to determine how data centers should be taxed. The commission will allocate and recover costs for infrastructure – including water and wastewater – solely from data center operators. It also establishes a definition of a ‘data center’ focusing on buildings using digital information services and requires data centers to maintain a certain level of Ohio employee payroll. ...\n...",
+  "posted_link": "https://www.legislature.ohio.gov/legislation/136/hb646",
+  "posted_url": "https://x.com/i/web/status/2136100554443010368"
+}

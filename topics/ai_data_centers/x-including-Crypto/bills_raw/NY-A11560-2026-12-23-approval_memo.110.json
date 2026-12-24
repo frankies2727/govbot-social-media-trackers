@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Places a one year moratorium on the issuance of data center permits; requires utilities to establish an independent classification of service for large data centers; sets energy efficiency goals for data centers; provides for benefits for host communities; sets labor standards for the construction of data centers."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A11560",
+    "legislative_session": "2025-2026",
+    "title": "Enacts the responsible data center development act"
+  },
+  "id": "A11560",
+  "log": {
+    "action": {
+      "description": "APPROVAL MEMO.110",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-23",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A11560?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/A11560"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=A11560&term=2025"
+        }
+      ]
+    },
+    "bill_id": "A11560"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A11560/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A11560/action_logs.jsonl#20261223T000000Z_approval_memo110"
+  },
+  "timestamp": "20261223T000000Z",
+  "posted_text": "🏢 NY A11560 — New York Pauses Big Data Center Projects\n\nThe state is putting a hold on permits for large data centers. Starting one year after this law takes effect, no new permits can be issued. This doesn't affect existing data centers or those already under construction. The law forces data centers to conduct detailed environmental impact studies, examining water usage, pollution, and potential effects on nearby communities – including disadvantaged areas. ...\n...",
+  "posted_link": "https://www.nysenate.gov/legislation/bills/2025/A11560",
+  "posted_url": "https://x.com/i/web/status/2136098817007038516"
+}
