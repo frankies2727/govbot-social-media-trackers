@@ -1,0 +1,422 @@
+A BILL FOR AN ACT
+To enhance economic opportunities for small businesses and
+local farmers by establishing new gross revenue tax exemptions,
+clarifying export treatment, simplifying tax administration in the
+CNMI; providing for phased implementation to ensure
+administrative feasibility and fiscal stability; and for other
+purposes.
+
+BE IT ENACTED BY THE 24TH NORTHERN MARIANAS
+COMMONWEALTH LEGISLATURE:
+
+Section 1. Findings and Purpose.
+
+The Legislature finds that small
+
+businesses, including emerging "pop-ups," micro-businesses, and local farmers, are
+
+critical drivers of the Commonwealth's economy, providing essential goods,
+
+services, and employment opportunities. Many of these enterprises operate on
+
+limited revenue margins, and the burden of certain taxes, coupled with complex
+
+filing requirements, disproportionately impacts their viability. This burden can
+
+impede their ability to grow, expand, and reinvest in their operations, thereby
+
+limiting overall economic diversification and resilience within the Commonwealth.
+
+The Legislature finds that allowing small businesses and local farmers to
+
+retain a greater portion of their earnings will encourage them to reinvest in their
+
+Ag-9C
+
+operations, foster innovation, support the establishment of new ventures, and
+
+stimulate local economic circulation. Therefore, it is the intent of this Act to provide
+
+targeted economic relief and simplify administrative processes for eligible small
+
+businesses and local farmers, enabling them to reinvest capital, create jobs, and
+
+contribute more robustly to the Commonwealth's prosperity. The Legislature
+
+further finds that for these benefits to be realized sustainably, the implementation
+
+of these tax reforms must be carefully managed, allowing the Department of
+
+Revenue and Taxation (DRT) sufficient time and resources to develop clear
+
+guidance, establish effective systems, and ensure fiscal responsibility. Clear
+
+statutory definitions and robust dispute resolution mechanisms are essential to
+
+minimize ambiguity and potential litigation.
+
+The Legislature finds that it has come to the attention of the CNMI
+
+Legislature that the Commonwealth Department of Revenue and Taxation has
+
+misconstrued the taxation imposed on goods produced or manufactured in the
+
+Commonwealth solely for export to destinations outside of the Commonwealth. In
+
+this time of economic hardship, as the Commonwealth attempts to attract new
+
+foreign investment with the creation of a Free Trade Zone and the offering of
+
+various tax incentives, the actions taken by the Department of Revenue and
+
+Taxation have the potential to damage investment attraction efforts. Notably, the
+
+Department has imposed double taxation on companies producing and
+
+manufacturing goods for export, by assessing both the Gross Revenue Tax of 4
+
+2%.
+
+CMC §1301 and the Customs Certification User Fee of 4 CMC §1421 on export
+
+goods.
+
+The Legislature wishes to clarify that the production or manufacture of
+
+goods in the Commonwealth intended for shipment to buyers outside of the
+
+Commonwealth does not, and has never, subjected the producer or manufacturer to
+
+the Gross Revenue Tax or any similar flat tax under CNMI tax statutes.
+
+Section 2. Repeal and Re-enactment. Title 4, Division 1, Chapter 3,
+Section 1301 is hereby repealed and enacted to read as follows:
+"§ 1301. Tax on Gross Revenue.
+
+(a) Except as otherwise provided, there is imposed on every person, a
+
+yearly tax on the person's total gross revenue. The tax shall be determined
+
+in accordance with the following schedule:
+
+If the yearly total
+
+The tax on the yearly
+
+gross revenue is between:
+
+total gross revenue is:
+
+(1) $0 to $50,000
+
+No tax
+
+(2) $50,001 to $100,000
+
+1.5 percent of the amount over $0.
+
+(3) $100,001 to $250,000
+
+Two percent of the amount over $0.
+
+(4) $250,001 to $500,000
+
+2.5 percent of the amount over $0.
+
+(5) $500,001 to $750,000
+
+Three percent of the amount over $0.
+
+(6) $750,001 and over
+
+Five percent of the amount over $0.
+
+vi
+
+dir
+
+Provided, that the 'No tax' exemption for $0 to $50,000 of yearly total gross
+
+revenue shall apply only to persons whose total gross annual revenue did not exceed
+
+Five Hundred Thousand Dollars ($500,000) in the most recent CNMI government
+
+fiscal year unless otherwise provided by rule. For purposes of this subsection, a
+
+person without a prior year of operation shall be deemed to have met the preceding-
+
+year revenue test unless the Department determines otherwise based on available
+
+records. The Department of Revenue and Taxation may adopt rules for verification
+
+of the preceding fiscal year revenue.
+
+(b) Aggregation. A person who during the year conducts two or more
+
+separate and distinct businesses, sells more than one property, or is entitled to
+
+distributive shares from more than one partnership shall include the combined
+
+total gross revenue of all such businesses, sales, and distributive shares in
+
+computing the yearly tax under this section. The Department shall adopt rules
+
+to determine aggregation, including treatment of related parties and entities,
+
+and to prevent avoidance.
+
+(c) Notwithstanding subsection (a), the production or manufacture in the
+
+Commonwealth of goods that are exported and for which export is
+
+documented under subsection (d) shall not be subject to the gross revenue
+
+tax imposed under this section with respect to such production or
+
+manufacture. This subsection does not exempt gross revenue derived from
+
+sales or services performed within the Commonwealth that are not exported.
+
+HOUSE BILL 24'
+
+gkr
+
+(d) To claim the exemption in subsection (c), a person must maintain
+
+and provide upon request records demonstrating that the goods were
+
+exported, including but not limited to customs export declarations, bills of
+
+lading, commercial invoices showing non-Commonwealth buyers or
+
+shipping destinations outside the Commonwealth, and any other
+
+documentation required by Customs or the Department. The Department
+
+may issue administrative guidance specifying acceptable documentation
+
+and record retention periods.
+
+(e) The exemption under subsection (c) does not alter or repeal the
+
+Customs Certification User Fee enacted at 4 CMC §1421; however, the
+
+Department and the Department of Homeland Security — Customs shall
+
+coordinate to avoid duplicative taxation on the same economic activity.
+
+Where a person demonstrates that the same activity has been subject to both
+
+a gross revenue tax and the Customs Certification User Fee, the Department
+
+may provide administrative relief consistent with this Chapter and
+
+applicable law, including credit or refund where appropriate.
+
+Department shall not assess gross revenue tax on activity for which the
+
+Customs Certification user fee has been imposed on the same transaction.
+
+(1) Effective date. The amendments made by this Act shall take effect
+
+The
+
+upon enactment into law."
+
+Section 3. Repeal and Re-enactment. Title 4, Division 1, Chapter 3,
+
+Section 1302 (a) is hereby repealed and enacted to read as follows:
+
+"§ 1302. Tax on Agriculture Producers and Fishing.
+
+(a) In lieu of the tax rates of 4 CMC § 1301(a), the tax imposed on
+persons:
+(1) registered or otherwise recognized
+
+by rule with the
+
+Commonwealth Council for Arts and Culture as artists; or
+
+(2) engaged in the business of producing agricultural products in the
+
+Commonwealth, or fishing in the Commonwealth, or its waters,
+
+for dietary consumption, shall be determined in accordance with
+
+the following schedule:
+
+If the yearly total
+
+The tax on the yearly
+
+gross revenue is between:
+
+total gross revenue is:
+
+(i) $0 to $50,000
+
+No tax.
+
+(ii) Over $50,000
+
+One percent of total gross revenues
+
+in excess of $50,000.
+
+(b) 4 CMC § 1301(b) shall apply in determining the yearly total gross
+
+revenue of persons subject to subsection (a) of this section. The Department
+
+shall issue rules governing qualification, documentation, and aggregation
+
+for person claiming benefits under this section.
+
+(c) All persons subject to this section must file returns under 4 CMC §
+
+whether or not any tax is due. The Department shall provide a
+
+simplified zero-return form for persons with no tax liability under this
+
+section."
+
+Section 4. Enactment. Notwithstanding any laws or regulations to the
+
+contrary and subject to proper codification by the CNMI Law Revision
+
+Commission, under Title 4, Division 1, Chapter 3, a new Section 1314 is hereby
+
+enacted:
+
+"§ 1314. Fiscal Impact Statement and Sustainability Review.
+
+(a) Fiscal Impact Statement. Prior to the effective date of any tax rate
+
+changes or new exemptions detailed in this Act, the Department of Finance
+
+shall prepare and submit to the Legislature a comprehensive fiscal impact
+
+statement, projecting the estimated revenue loss or gain over the next five
+
+(5) fiscal years. This statement shall include an assessment of the potential
+
+impacts on the Commonwealth's budget and essential public services.
+
+(b) Sustainability Review. The Legislature shall review the fiscal
+
+impact statement and assess the Commonwealth's fiscal capacity to absorb
+
+the revenue changes proposed by this Act. Based on this review, the
+
+Legislature may, by subsequent concurrent resolution, adjust the phased
+
+implementation timelines or specific tax rates/exemptions as deemed
+
+necessary to maintain fiscal stability."
+
+Section 5. Enactment. Notwithstanding any laws or regulations to the
+
+contrary and subject to proper codification by the CNMI Law Revision
+
+2.4.qr
+
+Commission, under Title 4, Division 1, Chapter 3, a new Section 1315 is hereby
+
+enacted:
+
+"§ 1315. Transitional provisions; claims for refund.
+
+(a) Transition and guidance. The Department shall adopt temporary and
+
+final rules, forms, and written guidance necessary to implement the
+
+amendments
+
+documentation requirements for export exemptions, and simplified zero-
+
+return procedures. The Department shall publish transitional guidance
+
+within 45 days after this Act's effective date and provide at least one public
+
+webinar or in-person outreach session in the first 90 days.
+
+in
+
+§§1300-1302,
+
+including
+
+rules
+
+verification,
+
+(b) Procedural claims for refund. A person who paid gross revenue tax
+
+for any taxable period prior to the effective date of this Act and who believes
+
+such tax was erroneously imposed on production or manufacture of goods
+
+exported from the Commonwealth may file an administrative claim for
+
+refund with the Department within 180 days of the effective date of this Act.
+
+The claimant bears the burden of demonstrating eligibility for a refund. The
+
+Department may deny claims lacking required documentation; denials shall
+
+inform claimants of appeal rights. Appeals shall be reviewed de novo based
+
+on the administrative record.
+
+(c) No retroactive impairment of vested rights. This Chapter shall not
+
+be construed to impair vested contractual rights or to affect any proceeding
+
+24- gS"
+
+lawfully pending on the effective date; provided, however, that nothing in
+
+this subsection shall prevent a claimant from pursuing a refund as provided
+
+in subsection (b)."
+
+Section 6. Severability. If any provisions of this Act or the application of
+
+any such provision to any person or circumstance should be held invalid by a court
+
+of competent jurisdiction, the remainder of this Act or the application of its
+
+provisions to persons or circumstances other than those to which it is held invalid
+
+shall not be affected thereby.
+
+Section 7. Savings Clause. This Act and any repealer contained herein
+
+shall not be construed as affecting any existing right acquired under contract or
+
+acquired under statutes repealed or under any rule, regulation, or order adopted
+
+under the statutes. Repealers contained in this Act shall not affect any proceeding
+
+instituted under or pursuant to prior law. The enactment of the Act shall not have
+
+the effect of terminating, or in any way modifying, any liability, civil or criminal,
+
+which shall already be in existence on the date this Act becomes effective.
+
+Section 8. Effective Date. This Act shall take effect upon its approval by
+the Governor, or its becoming law without such approval.
+
+Prefiled: q(47 (Qatio
+
+Date:
+
+Rep. Thomas J. DLC. Manglona
+
+Rev.7ed for
+
+fieiency by:
+
+e Legai _gunsel
+Date:
+
+1q-q(t

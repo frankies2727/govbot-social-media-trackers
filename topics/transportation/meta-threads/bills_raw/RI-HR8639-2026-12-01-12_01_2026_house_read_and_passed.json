@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR8639",
+    "legislative_session": "2026",
+    "title": "HOUSE RESOLUTION RECOGNIZING NICOLE F. MCCARTY, ESQ., FOR HER MANY YEARS OF SERVICE TO THE GENERAL ASSEMBLY AND CONGRATULATING NICOLE ON THE OCCASION OF HER APPOINTMENT AS MAGISTRATE OF THE RHODE ISLAND TRAFFIC TRIBUNAL"
+  },
+  "id": "HR8639",
+  "log": {
+    "action": {
+      "classifications": [
+        "passage"
+      ],
+      "description": "12/01/2026 House read and passed",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-01",
+      "session_id": "2026",
+      "sources": [
+        {
+          "url": "https://status.rilegislature.gov/"
+        }
+      ]
+    },
+    "bill_id": "HR8639"
+  },
+  "sources": {
+    "bill": "ri-2026/country:us/state:ri/sessions/2026/bills/HR8639/metadata.json",
+    "log": "ri-2026/country:us/state:ri/sessions/2026/bills/HR8639/action_logs.jsonl#20261201T000000Z.classification.passage.lower"
+  },
+  "timestamp": "20261201T000000Z",
+  "posted_text": "🚗 Transportation\nRI HR8639 — Rhode Island Honors Nicole McCarty’s 30+ Years of Service\n\nThe Rhode Island House of Representatives is formally recognizing Nicole F. McCarty, Esq., for her extensive service to the General Assembly and Congratulating her on her appointment as Magistrate of the Rhode Island Traffic Tribunal. ...\n...",
+  "posted_link": "https://webserver.rilegislature.gov/BillText26/HouseText26/H8639.htm",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhWiSIhjeCt"
+}

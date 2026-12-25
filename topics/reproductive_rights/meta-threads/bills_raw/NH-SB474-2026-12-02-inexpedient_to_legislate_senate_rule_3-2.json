@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"upper\"}",
+    "identifier": "SB474",
+    "legislative_session": "2026",
+    "title": "relative to the effective date of the law regarding collection and reporting of abortion statistics."
+  },
+  "id": "SB474",
+  "log": {
+    "action": {
+      "classifications": [
+        "failure"
+      ],
+      "description": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"upper\"}",
+      "occurred_at": "2026-12-02",
+      "session_id": "2026",
+      "sources": [
+        {
+          "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1222&inflect=2"
+        }
+      ]
+    },
+    "bill_id": "SB474"
+  },
+  "sources": {
+    "bill": "nh-2026/country:us/state:nh/sessions/2026/bills/SB474/metadata.json",
+    "log": "nh-2026/country:us/state:nh/sessions/2026/bills/SB474/action_logs.jsonl#20261202T000000Z_inexpedient_to_legislate_senate_rule_323_adjournment_12022026"
+  },
+  "timestamp": "20261202T000000Z",
+  "posted_text": "🩺 Reproductive Rights\nNH SB474 — NH Sets July 1, 2027, for Abortion Data Reporting\n\nNew Hampshire is delaying the start date for collecting and reporting abortion statistics. The bill shifts the effective date from January 1, 2027, to July 1, 2027, a change requested by the Department of Health and Human Services. This means the state’s new law on abortion data collection won’t go into effect until next summer. ...\n...",
+  "posted_link": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1222&inflect=2",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhWhMdeDWNG"
+}

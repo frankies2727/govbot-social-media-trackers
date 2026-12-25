@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HB 24-95",
+    "legislative_session": "24",
+    "title": "To enhance economic opportunities for small businesses and local farmers by establishing new gross revenue tax exemptions, clarifying export treatment, simplifying tax administration in the CNMI; providing for phased implementation to ensure administrative feasibility and fiscal stability; and for other purposes."
+  },
+  "id": "HB 24-95",
+  "log": {
+    "action": {
+      "classifications": [
+        "reading-2"
+      ],
+      "description": "House Final Reading",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-07",
+      "session_id": "24",
+      "sources": [
+        {
+          "url": "https://cnmileg.net/leg_sts.asp?legID=20075&secID=1"
+        }
+      ]
+    },
+    "bill_id": "HB 24-95"
+  },
+  "sources": {
+    "bill": "mp-24/country:us/state:mp/sessions/24/bills/HB24-95/metadata.json",
+    "log": "mp-24/country:us/state:mp/sessions/24/bills/HB24-95/action_logs.jsonl#20261207T000000Z_house_final_reading"
+  },
+  "timestamp": "20261207T000000Z",
+  "posted_text": "💰 Taxation\nMP HB 24-95 — CNMI Businesses Could Get New Tax Breaks\n\nThe Commonwealth of Northern Mariana Islands could soon see simplified tax rules for small businesses and farmers. This bill would create new gross revenue tax exemptions for businesses and local farmers, clarifying how export sales are treated. It also aims to streamline tax administration within the CNMI. ...\n...",
+  "posted_link": "https://cnmileg.net/leg_sts.asp?legID=20075&secID=1",
+  "posted_url": "https://www.threads.com/@legislationtracker.govbot/post/DhWhuOBDWI5"
+}
