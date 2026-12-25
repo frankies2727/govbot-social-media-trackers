@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11604",
+    "legislative_session": "119",
+    "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes."
+  },
+  "id": "HR 11604",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Introduced in House",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-21T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11604.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11604"
+        }
+      ]
+    },
+    "bill_id": "HR 11604"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/HR11604/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/HR11604/action_logs.jsonl#20261221T050000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261221T050000Z"
+}

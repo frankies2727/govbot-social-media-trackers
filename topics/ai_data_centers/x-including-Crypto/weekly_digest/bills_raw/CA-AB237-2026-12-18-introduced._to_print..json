@@ -1,0 +1,41 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Existing law requires the State Energy Resources Conservation and Development Commission to establish a process for the owner or operator of a data center, as defined, to submit specified information to the commission, including, among other information, the data center's location and size, the data center's power usage effectiveness, as defined, and the quantity of fuel consumed by onsite generators or other fuel-based energy systems, as specified.\n\nThis bill would state the intent of the Legislature to enact subsequent legislation to require regulatory and planning agencies operating in all 58 California counties to oversee the development and construction of data centers in California.",
+        "note": "summary"
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "AB237",
+    "legislative_session": "20272028",
+    "subject": [
+      "Datacenters"
+    ],
+    "title": "Data centers."
+  },
+  "id": "AB237",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Introduced. To print.",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-18",
+      "session_id": "20272028",
+      "sources": [
+        {
+          "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB237"
+        }
+      ]
+    },
+    "bill_id": "AB237"
+  },
+  "sources": {
+    "bill": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB237/metadata.json",
+    "log": "ca-20272028/country:us/state:ca/sessions/20272028/bills/AB237/action_logs.jsonl#20261218T000000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261218T000000Z"
+}

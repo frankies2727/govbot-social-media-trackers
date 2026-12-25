@@ -1,0 +1,96 @@
+AN
+
+ACT to amend the general business law, in relation to enacting the
+"New York fundamental artificial intelligence requirements in (FAIR)
+news act"
+
+The People of the State of New York, represented in Senate and Assembly, do enact as follows:
+
+Section 1. Short title. This act shall be known and may be cited as
+the "New York fundamental artificial intelligence requirements in (FAIR)
+news act".
+§ 2. The general business law is amended by adding a new article 48 to
+read as follows:
+ARTICLE 48
+ARTIFICIAL INTELLIGENCE IN NEWS MEDIA
+Section 1800. Legislative intent.
+1801. Definitions.
+1802. Transparency requirements.
+1803. Enforcement.
+§ 1800. Legislative intent. The legislature hereby finds that:
+1. New York is the center of the American news industry and journalists are a key part of the state's workforce.
+2. Artificial intelligence can quickly generate articles, summaries,
+news scripts, audio/visual and other media content that may seem professionally done to a lay observer. However, there is ample evidence that
+EXPLANATION--Matter in italics (underscored) is new; matter in brackets
+[ ] is old law to be omitted.
+LBD13419-03-6
+
+S. 8451--B
+
+content created by generative artificial intelligence: (a) contains
+false or misleading content; and (b) plagiarizes by deriving its content
+from original source material without permission or proper citation.
+These failures are a disservice to the public who relies on the news for
+accurate information about the world.
+3. As such, the government has a strong interest in the preservation
+of human news work. There is an urgent need to prevent news companies
+from using artificial intelligence at the expense of both the broader
+public and of news workers, including human reporters, editors, news
+writers, directors, producers, voice actors, graphic designers and other
+newsroom professionals.
+4. It is therefore the intent of the legislature to establish clear,
+meaningful protections for both journalists and the broader public to
+ensure that the integrity of the news and its workforce are safeguarded.
+§ 1801. Definitions. For the purposes of this article, the following
+terms shall have the following meanings:
+1. "Artificial intelligence model" shall have the same meaning as
+defined by section fourteen hundred twenty of this chapter.
+2. "Generative artificial intelligence" means a class of artificial
+intelligence models that are self-supervised and emulate the structure
+and characteristics of input data to generate derived synthetic content,
+including, but not limited to, images, videos, audio, text, and other
+digital content.
+3. "News media" shall mean any publication or programming, regardless
+of the medium or method of distribution, that provides news, weather,
+traffic, sports, or entertainment reports or programming. This includes
+but is not limited to newspapers, magazines, journals, periodicals,
+websites, newsletters, television or cable programming, radio or podcast
+programming, and internet or satellite-based content.
+§ 1802. Transparency requirements. Any news media content published,
+broadcast, or otherwise disseminated or accessible within the state of
+New York, which was substantially composed, authored, or otherwise
+created through the use of generative artificial intelligence shall
+conspicuously imprint on the top of the page, webpage, image, graphic,
+video or other visual or audio/visual content, or verbally orate at the
+onset of audio content, that such content was substantially created by
+generative artificial intelligence. If the content is eligible for copyright registration such disclosure requirement shall not apply.
+§ 1803. Enforcement. 1. Whenever there shall be a violation of this
+article, an application may be made by the attorney general in the name
+of the people of the state of New York to a court or justice having
+jurisdiction by a special proceeding to issue an injunction, and upon
+notice to the defendant of not less than five days, to enjoin and
+restrain the continuance of such violation; and if it shall appear to
+the satisfaction of the court or justice that the defendant has, in
+fact, violated this article, an injunction may be issued by such court
+or justice, enjoining and restraining any further violation, without
+requiring proof that any person has, in fact, been injured or damaged
+thereby.
+2. Whenever the court shall determine that a violation of this article
+has occurred, the court may impose a civil penalty of one thousand
+dollars for the first offense, and five thousand dollars for each subsequent offense. In connection with any such proposed application, the
+attorney general is authorized to take proof and make a determination of
+the relevant facts and to issue subpoenas in accordance with the civil
+practice law and rules.
+
+S. 8451--B
+
+§ 3. Severability clause. If any clause, sentence, paragraph, subdivision or section of this act shall be adjudged by any court of competent
+jurisdiction to be invalid, such judgment shall not affect, impair, or
+invalidate the remainder thereof, but shall be confined in its operation
+to the clause, sentence, paragraph, subdivision or section thereof
+directly involved in the controversy in which such judgment shall have
+been rendered. It is hereby declared to be the intent of the legislature
+that this act would have been enacted even if such invalid provisions
+had not been included herein.
+§ 4. This act shall take effect on the sixtieth day after it shall
+have become a law.

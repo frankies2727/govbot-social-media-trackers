@@ -1,0 +1,37 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"legislature\"}",
+    "identifier": "LC0235",
+    "legislative_session": "2027",
+    "subject": [
+      "City Finance",
+      "County Finance",
+      "Information Technology",
+      "Local Government",
+      "Taxation",
+      "Taxation--Property"
+    ],
+    "title": "Prohibit data centers in areas that use tax increment financing"
+  },
+  "id": "LC0235",
+  "log": {
+    "action": {
+      "description": "(LC) Draft in Final Drafter Review",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"legislature\"}",
+      "occurred_at": "2026-12-24T21:31:47+00:00",
+      "session_id": "2027",
+      "sources": [
+        {
+          "url": "https://bills.legmt.gov/#/lc/bill/3/LC0235"
+        }
+      ]
+    },
+    "bill_id": "LC0235"
+  },
+  "sources": {
+    "bill": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0235/metadata.json",
+    "log": "mt-2027/country:us/state:mt/sessions/2027/bills/LC0235/action_logs.jsonl#20261224T213147Z_lc_draft_in_final_drafter_review"
+  },
+  "timestamp": "20261224T213147Z"
+}

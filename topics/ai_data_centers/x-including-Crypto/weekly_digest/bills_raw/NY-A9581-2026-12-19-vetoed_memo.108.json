@@ -1,0 +1,43 @@
+{
+  "bill": {
+    "abstracts": [
+      {
+        "abstract": "Requires covered businesses to annually report to the department of labor regarding the impact of artificial intelligence on hiring and the nature of artificial intelligence use for the previous year; requires the department of labor to file an annual report on the impact of artificial intelligence on hiring and the nature of artificial intelligence use in the state; establishes penalties for covered business that fail to submit such reports."
+      }
+    ],
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "A9581",
+    "legislative_session": "2025-2026",
+    "title": "Requires covered businesses to annually report to the department of labor regarding the impact of artificial intelligence on hiring and the nature of artificial intelligence use"
+  },
+  "id": "A9581",
+  "log": {
+    "action": {
+      "classifications": [
+        "executive-veto"
+      ],
+      "description": "VETOED MEMO.108",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-19",
+      "session_id": "2025-2026",
+      "sources": [
+        {
+          "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9581?summary=&detail="
+        },
+        {
+          "url": "http://www.nysenate.gov/legislation/bills/2025/A9581"
+        },
+        {
+          "url": "https://nyassembly.gov/leg/?bn=A09581&term=2025"
+        }
+      ]
+    },
+    "bill_id": "A9581"
+  },
+  "sources": {
+    "bill": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A9581/metadata.json",
+    "log": "ny-2025-2026/country:us/state:ny/sessions/2025-2026/bills/A9581/action_logs.jsonl#20261219T000000Z_vetoed_memo108"
+  },
+  "timestamp": "20261219T000000Z"
+}

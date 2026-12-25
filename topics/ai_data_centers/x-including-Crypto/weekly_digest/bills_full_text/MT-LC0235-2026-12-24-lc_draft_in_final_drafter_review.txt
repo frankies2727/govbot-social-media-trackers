@@ -1,0 +1,442 @@
+A BILL FOR AN ACT ENTITLED: “AN ACT PROHIBITING A DATA CENTER FROM LOCATING IN AN AREA
+
+THAT USES TAX INCREMENT FINANCING; PROVIDING A RESTRICTION FOR AN URBAN RENEWAL
+
+AREA AND A TARGETED ECONOMIC DEVELOPMENT DISTRICT; AMENDING SECTIONS 7-15-4206 AND
+
+7-15-4279, MCA; AND PROVIDING AN IMMEDIATE EFFECTIVE DATE AND AN APPLICABILITY DATE.”
+
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MONTANA:
+
+Section 1. Section 7-15-4206, MCA, is amended to read:
+
+"7-15-4206.
+
+Definitions. The following terms, wherever used or referred to in part 43 or this part,
+
+have the following meanings unless a different meaning is clearly indicated by the context:
+
+(1)
+
+"Agency" or "urban renewal agency" means a public agency created by 7-15-4232.
+
+(2)
+
+"Blighted area" means an area that is determined to be detrimental to public health, safety, or
+
+welfare due to the presence of at least three of the following characteristics or conditions:
+(a)
+
+an advanced state of disrepair or neglect of necessary repairs to the primary structural
+
+components of buildings or improvements in such a combination that a documented building condition analysis
+
+determines that major repair is required, or the defects are so serious and so extensive that the buildings must
+
+be removed;
+
+(b)
+
+structures that have become ill-suited for their original use;
+
+(c)
+
+deterioration of building structure components or infrastructure, such as roadways, alleys,
+
+curbs, gutters, and sidewalks;
+(d)
+
+buildings or structures that endanger the life, limb, health, property, or safety of the general
+
+public or their occupants;
+(e)
+
+inadequate utilities and infrastructure, such as storm sewers and storm drainage, sanitary
+
+sewers, water lines, power, roadways, alleys, curbs, gutters, sidewalks, and communication services, that are
+
+shown to be lacking, of insufficient capacity to serve the uses in the area, deteriorated, antiquated, obsolete, or
+
+Authorized Print Version – ****
+
+70th Legislature 2027
+
+in disrepair;
+
+(f)
+
+real property in the area that has incurred or may incur future planned Montana department of
+
+environmental quality or United States environmental protection agency remediation costs;
+
+(g)
+
+improvements; or
+
+(h)
+
+tax or special assessment delinquency exceeding the fair value of a majority of the land and
+
+excessive vacancies occurring in buildings that are unoccupied and underutilized and that
+
+represent an adverse influence on the area because of the frequency, extent, or duration of the vacancies.
+(3)
+
+"Bonds" means any bonds, notes, or debentures, including refunding obligations, authorized to
+
+be issued pursuant to part 43 or this part.
+(4)
+
+"Clerk" means the clerk or other official of the municipality who is the custodian of the official
+
+records of the municipality.
+
+(5)
+
+elected position.
+
+(6)
+
+"Elected" means chosen by vote or acclamation or appointed to a vacancy in an otherwise
+
+"Federal government" means the United States of America or any agency or instrumentality,
+
+corporate or otherwise, of the United States of America.
+(7)
+
+"Local governing body" means the elected members of a council or other elected members of a
+
+legislative body charged with governing a municipality or consolidated city-county.
+
+(8)
+
+"Mayor" means the chief executive of a city or town.
+
+(9)
+
+"Municipality" means any incorporated city or town in the state.
+
+(10)
+
+"Neighborhood development program" means the yearly activities or undertakings of a
+
+municipality in an urban renewal area or areas if the municipality elects to undertake activities on an annual
+
+increment basis.
+
+(11)
+
+"Obligee" means any bondholder or agent or trustee for any bondholder or lessor conveying to
+
+the municipality property used in connection with an urban renewal project or any assignee or assignees of the
+
+lessor's interest or any part of the interest and the federal government when it is a party to any contract with the
+
+municipality.
+
+(12)
+
+"Person" means any individual, firm, partnership, corporation, company, association, joint-stock
+
+association, or school district and includes any trustee, receiver, assignee, or other person acting in a similar
+
+Authorized Print Version – ****
+
+70th Legislature 2027
+
+representative capacity.
+(13)
+
+"Public body" means the state or any municipality, township, board, commission, district, or
+
+other subdivision or public body of the state.
+(14)
+
+"Public officer" means any officer who is in charge of any department or branch of the
+
+government of the municipality relating to health, fire, building regulations, or other activities concerning
+
+dwellings in the municipality.
+
+(15)
+
+"Public use" means:
+
+(a)
+
+a public use enumerated in 70-30-102; or
+
+(b)
+
+a project financed by the method provided for in 7-15-4288.
+
+(16)
+
+"Qualified data center" has the same meaning as provided in 15-6-162.
+
+(16) (17)
+
+"Real property" means all lands, including improvements and fixtures on the land, all
+
+property of any nature appurtenant to the land or used in connection with the land, and every estate, interest,
+
+right, and use, legal or equitable, in the land, including terms for years and liens by way of judgment, mortgage,
+
+or otherwise.
+
+(17) (18)
+
+"Redevelopment" may include:
+
+(a)
+
+acquisition of a blighted area or portion of the area;
+
+(b)
+
+demolition and removal of buildings and improvements;
+
+(c)
+
+installation, construction, or reconstruction of streets, utilities, parks, playgrounds, and other
+
+improvements necessary for carrying out in the area the urban renewal provisions of this part in accordance
+
+with the urban renewal plan; and
+
+(d)
+
+making the land available for development or redevelopment by private enterprise or public
+
+agencies, including sale, initial leasing, or retention by the municipality itself, at its fair value for uses in
+
+accordance with the urban renewal plan. If the property is condemned pursuant to Title 70, chapter 30, the
+
+private enterprise or public agencies may not develop the condemned area in a way that is not for a public use.
+
+(18) (19)
+
+(a) "Rehabilitation" may include the restoration and renewal of a blighted area or
+
+portion of the area in accordance with an urban renewal plan by:
+(i)
+
+carrying out plans for a program of voluntary or compulsory repair and rehabilitation of
+
+buildings or other improvements;
+
+Authorized Print Version – ****
+
+70th Legislature 2027
+
+(ii)
+
+acquisition of real property and demolition or removal of buildings and improvements on the
+
+property when necessary to eliminate unhealthful, unsanitary, or unsafe conditions, to lessen density, to reduce
+
+traffic hazards, to eliminate obsolete or other uses detrimental to the public welfare, to otherwise remove or
+
+prevent the spread of blight or deterioration, or to provide land for needed public facilities;
+
+(iii)
+
+installation, construction, or reconstruction of streets, utilities, parks, playgrounds, and other
+
+improvements necessary for carrying out in the area the urban renewal provisions of this part; and
+(iv)
+
+subject to 7-15-4259(4), the disposition of any property acquired in the urban renewal area,
+
+including sale, initial leasing, or retention by the municipality itself, at its fair value for uses in accordance with
+
+the urban renewal plan.
+
+(b)
+
+Rehabilitation may not include the development of:
+
+(i)
+
+the condemned area in a way that is not for a public use if the property is condemned pursuant
+
+to Title 70, chapter 30; or
+
+(ii)
+
+(19) (20)
+
+any property that is used for a qualified data center.
+
+designates as appropriate for an urban renewal project or projects.
+
+(b)
+
+(20) (21)
+
+(a) "Urban renewal area" means a blighted area that the local governing body
+
+The term does not include any property that is used for a qualified data center.
+"Urban renewal plan" means a plan for one or more urban renewal areas or for an
+
+urban renewal project. The plan:
+
+(a)
+
+must conform to the growth policy if one has been adopted pursuant to Title 76, chapter 1; and
+
+(b)
+
+must be sufficiently complete to indicate, on a yearly basis or otherwise:
+
+(i)
+
+any land acquisition, demolition, and removal of structures; redevelopment; improvements; and
+
+rehabilitation that is proposed to be carried out in the urban renewal area;
+(ii)
+
+zoning and planning changes, if any, including changes to the growth policy if one has been
+
+adopted pursuant to Title 76, chapter 1;
+
+(iii)
+
+land uses, maximum densities, building requirements; and
+
+(iv)
+
+the plan's relationship to definite local objectives respecting appropriate land uses, improved
+
+traffic, public transportation, public utilities, recreational and community facilities, and other public
+
+improvements.
+
+Authorized Print Version – ****
+
+70th Legislature 2027
+
+(21) (22)
+
+(a) "Urban renewal project" may include undertakings or activities of a municipality in
+
+an urban renewal area for the elimination and for the prevention of the development or spread of blight and may
+
+involve redevelopment in an urban renewal area, rehabilitation or conservation in an urban renewal area, or any
+
+combination or part of redevelopment, rehabilitation, or conservation in accordance with an urban renewal plan.
+
+(b)
+
+An urban renewal project may not:
+
+(i)
+
+include using property that was condemned pursuant to Title 70, chapter 30, for anything other
+
+than a public use; or
+
+(ii)
+
+be comprised of any property that is used for a qualified data center."
+
+Section 2. Section 7-15-4279, MCA, is amended to read:
+
+"7-15-4279.
+
+Targeted economic development districts. (1) A local government may, by ordinance
+
+and following a public hearing, authorize the creation of a targeted economic development district in support of
+
+value-adding economic development projects. The purpose of the district is the development of infrastructure to
+
+encourage the location and retention of value-adding projects in the state.
+
+(2)
+
+A targeted economic development district:
+
+(a)
+
+must consist of a continuous area with an accurately described boundary that is large enough
+
+to host a diversified tenant base of multiple independent tenants;
+(b)
+
+must be zoned to permit the supported value-adding economic development uses for which the
+
+district is intended or unzoned, provided development of the district is:
+(i)
+
+for uses by a local government under Title 76, chapter 2, part 2 or 3, in accordance with the
+
+area growth policy, as defined in 76-1-103; or
+(ii)
+
+if a county has not adopted a growth policy, then for uses in accordance with the development
+
+pattern and zoning regulations or the development district adopted under Title 76, chapter 2, part 1;
+
+(c)
+
+may not comprise any property included within an existing tax increment financing district;
+
+(d)
+
+must, prior to its creation, be found to be deficient in infrastructure improvements as stated in
+
+the resolution of necessity adopted under 7-15-4280;
+(e)
+
+must, prior to its creation, have in place a comprehensive development plan adopted by the
+
+local governments that ensures that the district can host a diversified tenant base of multiple independent
+
+Authorized Print Version – ****
+
+70th Legislature 2027
+
+tenants; and
+(f)
+
+may not be designed to serve the needs of a single district tenant or group of nonindependent
+
+tenants; and
+
+(g)
+
+may not comprise any property that is used for a qualified data center.
+
+(3)
+
+The local government may use tax increment financing pursuant to the provisions of 7-15-4282
+
+through 7-15-4294 for the targeted economic development district. If the local government uses tax increment
+
+financing, the use of and purpose for tax increment financing must be specified in the comprehensive
+
+development plan required in subsection (2)(e). The plan must also describe how the expenditure of tax
+
+increment will promote the development of infrastructure to encourage the location and retention of value-
+
+adding projects in the targeted economic development district."
+
+NEW SECTION. Section 3.
+
+Saving clause. [This act] does not affect rights and duties that matured,
+
+penalties that were incurred, or proceedings that were begun before [the effective date of this act].
+
+NEW SECTION. Section 4.
+
+Effective date. [This act] is effective on passage and approval.
+
+NEW SECTION. Section 5.
+
+Applicability. [This act] applies to the development of a qualified data
+
+center on or after [the effective date of this act].
+
+- END -
+
+Authorized Print Version – ****

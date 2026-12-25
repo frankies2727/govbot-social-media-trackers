@@ -1,0 +1,35 @@
+{
+  "bill": {
+    "from_organization": "~{\"classification\": \"lower\"}",
+    "identifier": "HR 11607",
+    "legislative_session": "119",
+    "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes."
+  },
+  "id": "HR 11607",
+  "log": {
+    "action": {
+      "classifications": [
+        "introduction"
+      ],
+      "description": "Introduced in House",
+      "entity_type": "bill",
+      "jurisdiction_id": "~{\"classification\": \"lower\"}",
+      "occurred_at": "2026-12-21T05:00:00+00:00",
+      "session_id": "119",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11607.xml"
+        },
+        {
+          "url": "https://congress.gov/bill/119th-congress/house-bill/11607"
+        }
+      ]
+    },
+    "bill_id": "HR 11607"
+  },
+  "sources": {
+    "bill": "usa-119/country:us/state:usa/sessions/119/bills/HR11607/metadata.json",
+    "log": "usa-119/country:us/state:usa/sessions/119/bills/HR11607/action_logs.jsonl#20261221T050000Z.classification.introduction.lower"
+  },
+  "timestamp": "20261221T050000Z"
+}
